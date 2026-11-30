@@ -3,7 +3,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import {
   Trophy, Users, Calendar, MapPin, ShieldCheck, CheckCircle2,
   ChevronRight, ArrowRight, AlertCircle, Shirt, Clock, Award,
-  Activity, Sparkles, FileText, Footprints, Layers, ChevronLeft,
+  Activity, FileText, Footprints, Layers, ChevronLeft,
   Flame, Eye, CheckSquare
 } from 'lucide-react';
 import { TOURNAMENTS_DATA, TOURNAMENTS_LIST } from '../data/tournamentsData';
@@ -181,7 +181,6 @@ export default function TournamentDetailPage() {
 
                     {/* Brochure Rule Callout */}
                     <div className="p-3.5 rounded-2xl bg-blue-50/70 border border-blue-200 flex items-start gap-2.5 pt-3">
-                      <Sparkles className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
                       <p className="text-xs text-slate-700 leading-relaxed">
                         <strong className="text-[#0F3D8C]">Tournament Rule:</strong> One participant can participate in a maximum of one game per category (maximum 2 games apart from cricket). Female participants can play all games.
                       </p>

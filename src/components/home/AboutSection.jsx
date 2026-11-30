@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
   Building2, MapPin, Award, Users, Globe, ExternalLink, 
-  ArrowRight, ShieldCheck, Compass, Sparkles, Trophy, Heart, Target,
+  ArrowRight, ShieldCheck, Compass, Trophy, Heart, Target,
   Calendar, CheckCircle2, ChevronRight
 } from 'lucide-react';
 import itpiHqImg from '../../assets/images/itpi_hq_building_hd.jpg';
@@ -55,7 +55,7 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about-itpi" className="relative w-full bg-white text-slate-900 py-14 sm:py-20 border-b border-slate-200 overflow-hidden font-sans">
+    <section id="about-itpi" className="relative w-full bg-white text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300 overflow-hidden font-sans">
       {/* Decorative subtle background accents */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-50/60 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-red-50/50 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
@@ -68,7 +68,7 @@ export default function AboutSection() {
         <div className="flex flex-col items-center text-center mb-10 sm:mb-14">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest shadow-2xs">
             <Building2 className="w-3.5 h-3.5 text-[#DC2626]" />
-            <span>Apex National Planning Institute &bull; National Sports Meet 2027</span>
+            <span> National Sports Meet 2027</span>
           </div>
 
           <h2 className="mt-3 font-sans text-2xl sm:text-4xl lg:text-[46px] font-black text-slate-900 tracking-tight leading-tight">

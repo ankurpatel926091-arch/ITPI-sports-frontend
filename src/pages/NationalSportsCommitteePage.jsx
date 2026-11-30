@@ -2,10 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Trophy, Users, ChevronRight, ShieldCheck, CheckCircle2,
-  Building2, Landmark, ArrowRight, Award, Compass, Sparkles, MapPin
+  Building2, Landmark, ArrowRight, Award, Compass, MapPin
 } from 'lucide-react';
 import leaderAnoopKumar from '../assets/images/leader_anoop_kumar.jpg';
 import leaderPushpendraKumar from '../assets/images/leader_pushpendra_kumar.jpg';
+import sportsCommitteeHero from '../assets/images/cricket_stadium_action.jpg';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function NationalSportsCommitteePage() {
@@ -34,7 +35,16 @@ export default function NationalSportsCommitteePage() {
           HERO BANNER
       ======================================================== */}
       <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="absolute inset-0 pointer-events-none">
+          <img
+            src={sportsCommitteeHero}
+            alt=""
+            className="h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#081A3A]/90 via-[#081A3A]/75 to-[#081A3A]/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-[#081A3A]/15" />
+        </div>
+        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
           
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm flex-wrap">

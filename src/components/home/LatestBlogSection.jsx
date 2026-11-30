@@ -102,7 +102,7 @@ export default function LatestBlogSection() {
   };
 
   return (
-    <section id="blogs" className="py-12 sm:py-16 lg:py-20 bg-slate-50 border-b border-slate-200 relative overflow-hidden">
+    <section id="blogs" className="py-14 sm:py-20 bg-white border-b-2 border-slate-300 relative overflow-hidden">
       {/* Background Subtle Accent Circles */}
       <div className="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl" />
       <div className="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 bg-red-100/30 rounded-full blur-3xl" />

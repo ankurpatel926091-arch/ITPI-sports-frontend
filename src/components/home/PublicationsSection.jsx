@@ -41,7 +41,7 @@ export default function PublicationsSection() {
   return (
     <section
       id="publications"
-      className="relative overflow-hidden border-b border-slate-200 bg-white py-12 sm:py-16 lg:py-20"
+      className="relative overflow-hidden border-b-2 border-slate-300 bg-white py-14 sm:py-20"
     >
       <div className="pointer-events-none absolute -left-24 top-10 h-64 w-64 rounded-full bg-blue-100/50 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-64 w-64 rounded-full bg-red-100/40 blur-3xl" />

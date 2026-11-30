@@ -23,6 +23,7 @@ import {
   Building2,
   Camera,
   Landmark,
+  BookOpen,
 } from "lucide-react";
 import { LUCKNOW_MAP_URL } from "../../constants/contactLinks";
 import logo from "../../assets/images/logo.png";
@@ -228,10 +229,10 @@ export default function Navbar() {
       icon: Camera,
     },
     {
-      key: "experience",
-      name: "Experience Lucknow",
-      path: "/experience-lucknow",
-      icon: Compass,
+      key: "publications",
+      name: "Publications",
+      path: "/publications",
+      icon: BookOpen,
     },
    
   ];
@@ -414,77 +415,132 @@ export default function Navbar() {
                     {isDropdownOpen && (
                       <div
                         className={`absolute left-0 top-full mt-0 ${
-                          item.key === "team"
-                            ? "w-80"
-                            : item.submenus.length > 5
-                            ? "w-72 max-h-[500px] overflow-y-auto"
-                            : "w-64"
-                        } bg-[#081A3A] border border-blue-900/80 rounded-b-2xl shadow-2xl p-2 z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150`}
+                          item.key === "tournaments"
+                            ? "w-[640px] p-3"
+                            : item.key === "team"
+                            ? "w-80 p-2"
+                            : "w-64 p-2"
+                        } bg-[#081A3A] border border-blue-900/80 rounded-b-2xl shadow-2xl z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150`}
                         onMouseEnter={() => handleMouseEnter(item.key)}
                         onMouseLeave={handleMouseLeave}
                       >
-                        <div className="space-y-1">
-                          {item.submenus.map((sub) => {
-                            const SubIcon = sub.icon;
-                            const [subPathBase, subHash] = sub.path.split("#");
-                            const isSubActive = subHash
-                              ? location.pathname === subPathBase && location.hash === `#${subHash}`
-                              : location.pathname === subPathBase && (!location.hash || location.hash === "");
+                        {item.key === "tournaments" ? (
+                          <>
+                            {/* 3 Items Per Line Grid (Eliminates Scrollbar) */}
+                            <div className="grid grid-cols-3 gap-1.5">
+                              {item.submenus.map((sub) => {
+                                const SubIcon = sub.icon;
+                                const [subPathBase, subHash] = sub.path.split("#");
+                                const isSubActive = subHash
+                                  ? location.pathname === subPathBase && location.hash === `#${subHash}`
+                                  : location.pathname === subPathBase && (!location.hash || location.hash === "");
 
-                            return (
-                              <Link
-                                key={sub.name}
-                                to={sub.path}
-                                onClick={() => setActiveDropdown(null)}
-                                className={`group flex items-center gap-3 p-2 rounded-xl transition-all ${
-                                  isSubActive
-                                    ? "bg-blue-900/70 border border-blue-800/80"
-                                    : "hover:bg-blue-900/60 border border-transparent"
-                                }`}
-                              >
-                                {sub.image ? (
-                                  <div
-                                    className={`w-7 h-7 rounded-lg overflow-hidden shrink-0 transition-all border border-white/20 shadow-xs ${
-                                      isSubActive ? "ring-2 ring-amber-300 scale-105" : "group-hover:scale-105"
-                                    }`}
-                                  >
-                                    <img src={sub.image} alt={sub.name} className="w-full h-full object-cover object-center" />
-                                  </div>
-                                ) : (
-                                  <div
-                                    className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all bg-[#DC2626] text-white shadow-md shadow-red-950/40 ${
+                                return (
+                                  <Link
+                                    key={sub.name}
+                                    to={sub.path}
+                                    onClick={() => setActiveDropdown(null)}
+                                    className={`group flex items-center gap-2.5 p-2 rounded-xl transition-all ${
                                       isSubActive
-                                        ? "ring-2 ring-white/40"
-                                        : "group-hover:bg-red-500 group-hover:scale-105"
+                                        ? "bg-blue-900/80 border border-blue-700"
+                                        : "hover:bg-blue-900/60 border border-transparent"
                                     }`}
                                   >
-                                    <SubIcon className="w-3.5 h-3.5" />
-                                  </div>
-                                )}
-                                <div className="flex-1 min-w-0">
-                                  <div className="flex items-center">
-                                    <span className="text-xs font-bold text-white transition-colors leading-snug">
-                                      {sub.name}
-                                    </span>
-                                  </div>
-                                </div>
-                              </Link>
-                            );
-                          })}
+                                    {sub.image ? (
+                                      <div
+                                        className={`w-7 h-7 rounded-lg overflow-hidden shrink-0 transition-all border border-white/20 shadow-xs ${
+                                          isSubActive ? "ring-2 ring-white/60 scale-105" : "hover:scale-105"
+                                        }`}
+                                      >
+                                        <img src={sub.image} alt={sub.name} className="w-full h-full object-cover object-center" />
+                                      </div>
+                                    ) : (
+                                      <div
+                                        className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all bg-[#DC2626] text-white shadow-md shadow-red-950/40 ${
+                                          isSubActive
+                                            ? "ring-2 ring-white/40"
+                                            : "hover:bg-red-500 hover:scale-105"
+                                        }`}
+                                      >
+                                        <SubIcon className="w-3.5 h-3.5" />
+                                      </div>
+                                    )}
+                                    <div className="flex-1 min-w-0">
+                                      <span className="text-xs font-bold text-white transition-colors truncate block">
+                                        {sub.name}
+                                      </span>
+                                    </div>
+                                  </Link>
+                                );
+                              })}
+                            </div>
 
-                          {item.key === "tournaments" && (
-                            <div className="pt-2 mt-1 border-t border-white/10">
+                            {/* Bottom Hub Bar */}
+                            <div className="pt-2.5 mt-2 border-t border-white/10 flex items-center justify-between px-1.5">
                               <Link
                                 to="/tournaments"
                                 onClick={() => setActiveDropdown(null)}
-                                className="flex items-center justify-between px-3 py-2 rounded-xl bg-blue-950/90 hover:bg-[#DC2626] text-amber-300 hover:text-white text-xs font-black uppercase tracking-wider transition-all"
+                                className="flex items-center gap-1.5 text-white hover:text-red-400 text-xs font-black uppercase tracking-wider transition-colors"
                               >
-                                <span>All Tournaments Hub</span>
+                                <span>All Tournaments Hub &amp; Rules</span>
                                 <ChevronRight className="w-3.5 h-3.5" />
                               </Link>
+                              <span className="text-[11px] font-semibold text-blue-200/80">
+                                8th–10th Jan 2027 &bull; Lucknow
+                              </span>
                             </div>
-                          )}
-                        </div>
+                          </>
+                        ) : (
+                          <div className="space-y-1">
+                            {item.submenus.map((sub) => {
+                              const SubIcon = sub.icon;
+                              const [subPathBase, subHash] = sub.path.split("#");
+                              const isSubActive = subHash
+                                ? location.pathname === subPathBase && location.hash === `#${subHash}`
+                                : location.pathname === subPathBase && (!location.hash || location.hash === "");
+
+                              return (
+                                <Link
+                                  key={sub.name}
+                                  to={sub.path}
+                                  onClick={() => setActiveDropdown(null)}
+                                  className={`group flex items-center gap-3 p-2 rounded-xl transition-all ${
+                                    isSubActive
+                                      ? "bg-blue-900/70 border border-blue-800/80"
+                                      : "hover:bg-blue-900/60 border border-transparent"
+                                  }`}
+                                >
+                                  {sub.image ? (
+                                    <div
+                                      className={`w-7 h-7 rounded-lg overflow-hidden shrink-0 transition-all border border-white/20 shadow-xs ${
+                                        isSubActive ? "ring-2 ring-white/60 scale-105" : "hover:scale-105"
+                                      }`}
+                                    >
+                                      <img src={sub.image} alt={sub.name} className="w-full h-full object-cover object-center" />
+                                    </div>
+                                  ) : (
+                                    <div
+                                      className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all bg-[#DC2626] text-white shadow-md shadow-red-950/40 ${
+                                        isSubActive
+                                          ? "ring-2 ring-white/40"
+                                          : "group-hover:bg-red-500 group-hover:scale-105"
+                                      }`}
+                                    >
+                                      <SubIcon className="w-3.5 h-3.5" />
+                                    </div>
+                                  )}
+                                  <div className="flex-1 min-w-0">
+                                    <div className="flex items-center">
+                                      <span className="text-xs font-bold text-white transition-colors leading-snug">
+                                        {sub.name}
+                                      </span>
+                                    </div>
+                                  </div>
+                                </Link>
+                              );
+                            })}
+                          </div>
+                        )}
                       </div>
                     )}
                   </div>
@@ -648,7 +704,7 @@ export default function Navbar() {
                       <Link
                         to="/tournaments"
                         onClick={() => setMobileMenuOpen(false)}
-                        className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold bg-blue-900/60 text-amber-300 hover:bg-[#DC2626] hover:text-white transition-all mt-1"
+                        className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold bg-blue-900/60 text-white hover:bg-[#DC2626] transition-all mt-1"
                       >
                         <span>View All Tournaments Hub</span>
                         <ChevronRight className="w-3.5 h-3.5" />

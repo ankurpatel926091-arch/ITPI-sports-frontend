@@ -34,7 +34,7 @@ export default function SportsGridSection() {
     : SPORTS_LIST.filter(sport => sport.category === filter);
 
   return (
-    <section id="sports" className="bg-slate-50 text-slate-900 py-10 sm:py-14 border-b border-slate-200">
+    <section id="sports" className="bg-slate-100/70 text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
         
         {/* Header */}

@@ -21,6 +21,7 @@ import RegistrationPage from './pages/RegistrationPage';
 import GuidelinesPage from './pages/GuidelinesPage';
 import ContactPage from './pages/ContactPage';
 import GalleryPage from './pages/GalleryPage';
+import PublicationsPage from './pages/PublicationsPage';
 import NationalOfficeBearersPage from './pages/NationalOfficeBearersPage';
 import NationalSportsCommitteePage from './pages/NationalSportsCommitteePage';
 import OrganisingCommitteePage from './pages/OrganisingCommitteePage';
@@ -76,6 +77,8 @@ export default function App() {
             <Route path="/guidelines" element={<GuidelinesPage />} />
             <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/photos" element={<GalleryPage />} />
+            <Route path="/publications" element={<PublicationsPage />} />
+            <Route path="/resources" element={<PublicationsPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

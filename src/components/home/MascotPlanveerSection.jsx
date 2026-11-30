@@ -54,7 +54,7 @@ export default function MascotPlanveerSection() {
   ];
 
   return (
-    <section className="relative bg-gradient-to-br from-slate-50 via-white to-blue-50/30 text-slate-900 py-8 sm:py-16 lg:py-20 border-b border-slate-200 overflow-hidden">
+    <section className="relative bg-slate-100/70 text-slate-900 py-12 sm:py-16 lg:py-20 border-b-2 border-slate-300 overflow-hidden">
 
       {/* Decorative Background Blobs */}
       <div className="pointer-events-none absolute -top-24 -left-24 w-80 h-80 bg-blue-200/25 rounded-full blur-3xl" />

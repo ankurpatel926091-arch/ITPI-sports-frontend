@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { 
   ShieldCheck, AlertCircle, Building2, CreditCard, Users, 
   CheckCircle2, ArrowRight, FileText, ChevronRight, Landmark,
-  Sparkles, Trophy, Activity, Award, Check, Shirt, AlertTriangle,
+  Trophy, Activity, Award, Check, Shirt, AlertTriangle,
   HeartPulse, UserCheck, Utensils, Ban
 } from 'lucide-react';
 import { EVENT_DETAILS } from '../data/eventData';
@@ -104,7 +104,7 @@ export default function GuidelinesPage() {
               {/* Right Column: Key Directive Highlights */}
               <div className="lg:col-span-7 space-y-4">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-wider">
-                  <Sparkles className="w-3.5 h-3.5" />
+                  <ShieldCheck className="w-3.5 h-3.5" />
                   <span>Fair Play &amp; Compliance Charter</span>
                 </div>
 
@@ -242,7 +242,7 @@ export default function GuidelinesPage() {
                   {/* EXACT BLUE CALLOUT BOX FROM PHOTO */}
                   <div className="p-5 rounded-2xl bg-[#0F3D8C] text-white shadow-md space-y-1.5 border border-blue-900">
                     <div className="flex items-center gap-2 text-amber-300 text-xs font-extrabold uppercase tracking-wider">
-                      <Sparkles className="w-4 h-4" />
+                      <ShieldCheck className="w-4 h-4" />
                       <span>Participation Rule &amp; Women Exemption</span>
                     </div>
                     <p className="text-xs sm:text-sm font-semibold leading-relaxed">

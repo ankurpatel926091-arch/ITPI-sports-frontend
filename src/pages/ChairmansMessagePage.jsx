@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   Quote, Award, MapPin, Calendar, Mail, Phone,
   ArrowRight, ChevronRight, CheckCircle2, ShieldCheck,
-  Building2, Users, HeartHandshake, Sparkles, FileText
+  Building2, Users, HeartHandshake, FileText
 } from 'lucide-react';
 import leaderAnoop from '../assets/images/leader_anoop_kumar.jpg';
 import chairmanHeroBanner from '../assets/images/chairman_hero_banner.jpg';
@@ -50,7 +50,7 @@ export default function ChairmansMessagePage() {
       description: 'The meet is a chance to renew old friendships, build connections across regional chapters, and enjoy the fellowship of our profession. Compete with dignity and respect for fellow participants.',
     },
     {
-      icon: Sparkles,
+      icon: HeartHandshake,
       title: 'Thanks to everyone who makes it possible',
       description: 'The Chairman extends his appreciation to the organising team, volunteers, and supporters, and wishes everyone spirited competition, warm conversations, and lasting memories.',
     },

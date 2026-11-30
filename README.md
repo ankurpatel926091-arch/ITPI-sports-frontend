@@ -15,7 +15,7 @@ Official Frontend Web Application for the **Second National Sports Meet for Urba
 
 ---
 
-## ✨ Key Features & Pages
+## Key Features & Pages
 
 The application is structured into a dedicated multi-page architecture powered by **React Router Dom (v7)**:
 

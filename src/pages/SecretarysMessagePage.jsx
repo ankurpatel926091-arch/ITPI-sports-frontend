@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   Quote, Award, MapPin, Calendar, Mail, Phone,
   ArrowRight, ChevronRight, CheckCircle2, ShieldCheck,
-  Building2, Users, Trophy, Activity, Footprints, Sparkles,
+  Building2, Users, Trophy, Activity, Footprints,
   HeartPulse, Compass, Smile
 } from 'lucide-react';
 import leaderPushpendra from '../assets/images/leader_pushpendra_kumar.jpg';

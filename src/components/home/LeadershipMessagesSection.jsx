@@ -39,7 +39,7 @@ export default function LeadershipMessagesSection() {
   ];
 
   return (
-    <section className="relative bg-gradient-to-b from-white via-slate-50/70 to-white text-slate-900 py-12 sm:py-16 lg:py-20 border-b border-slate-200 overflow-hidden">
+    <section className="relative bg-white text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300 overflow-hidden">
       {/* Decorative background blurs */}
       <div className="pointer-events-none absolute top-0 left-1/4 w-80 h-80 bg-blue-100/35 rounded-full blur-3xl" />
       <div className="pointer-events-none absolute bottom-0 right-1/4 w-96 h-96 bg-red-100/25 rounded-full blur-3xl" />

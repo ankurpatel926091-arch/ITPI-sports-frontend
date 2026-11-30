@@ -155,7 +155,7 @@ const PROGRAM_SCHEDULE = [
 
 export default function ScheduleTimelineSection() {
   return (
-    <section id="timeline" className="bg-[#FAF9F6] text-slate-900 py-12 sm:py-16 border-b border-slate-200">
+    <section id="timeline" className="bg-white text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
         
         {/* Section Header */}

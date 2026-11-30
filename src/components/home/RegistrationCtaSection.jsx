@@ -41,7 +41,7 @@ export default function RegistrationCtaSection() {
   return (
     <section
       id="register"
-      className="relative py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-slate-50/60 to-white text-slate-900 border-b border-slate-200 overflow-hidden"
+      className="relative py-14 sm:py-20 bg-slate-100/70 text-slate-900 border-b-2 border-slate-300 overflow-hidden"
     >
       {/* Decorative Background Elements */}
       <div className="pointer-events-none absolute top-0 left-1/4 w-72 h-72 bg-blue-100/40 rounded-full blur-3xl" />

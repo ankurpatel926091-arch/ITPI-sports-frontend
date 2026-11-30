@@ -73,7 +73,7 @@ export default function GalleryPreviewSection() {
   }, [activeImageIndex]);
 
   return (
-    <section id="gallery" className="py-12 sm:py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+    <section id="gallery" className="py-14 sm:py-20 bg-slate-100/70 border-b-2 border-slate-300">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-10 sm:mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-[#0F3D8C] text-[11px] font-bold uppercase tracking-widest shadow-sm">

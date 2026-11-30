@@ -7,7 +7,7 @@ export default function ExperienceLucknowSection() {
   return (
     <section
       id="lucknow"
-      className="relative text-white min-h-[380px] xs:min-h-[420px] sm:min-h-[540px] lg:min-h-[640px] flex flex-col justify-end pt-16 sm:pt-36 pb-6 sm:pb-12 overflow-hidden border-b border-slate-200"
+      className="relative text-white min-h-[380px] xs:min-h-[420px] sm:min-h-[540px] lg:min-h-[640px] flex flex-col justify-end pt-16 sm:pt-36 pb-6 sm:pb-12 overflow-hidden border-b-2 border-slate-300"
     >
       
       {/* Background Panorama Image - Top completely unobstructed for monuments */}

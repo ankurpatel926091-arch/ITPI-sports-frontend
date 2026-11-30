@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Building2, MapPin, Award, Users, Globe, ExternalLink,
-  ArrowRight, ShieldCheck, Compass, Sparkles, CheckCircle2,
+  ArrowRight, ShieldCheck, Compass, CheckCircle2,
   Calendar, FileText, ChevronRight, Landmark, BookOpen
 } from 'lucide-react';
 import itpiHqImg from '../assets/images/itpi_hq_building_hd.jpg';
@@ -203,7 +203,7 @@ export default function OriginPage() {
               <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-blue-50/80 via-slate-50 to-red-50/60 border-l-4 border-l-[#0F3D8C] border border-slate-200">
                 <div className="flex items-start gap-3">
                   <div className="w-9 h-9 rounded-xl bg-[#0F3D8C] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
-                    <Sparkles className="w-4 h-4 text-amber-300" />
+                    <Award className="w-4 h-4 text-amber-300" />
                   </div>
                   <div>
                     <h4 className="text-xs sm:text-sm font-extrabold text-[#0F3D8C] uppercase tracking-wide">
