@@ -20,7 +20,7 @@ export default function Footer() {
           {/* COLUMN 1: IDENTITY & HISTORY */}
           <div className="lg:col-span-4 space-y-3">
             <div className="flex items-center gap-3">
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0">
                 <img
                   src={logo}
                   alt="ITPI Logo"
@@ -54,13 +54,15 @@ export default function Footer() {
             </h4>
             <ul className="space-y-1.5 text-xs sm:text-[13px] text-slate-300">
               <li><Link to="/" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Home</span></Link></li>
-              <li><Link to="/invitation" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Invitation Letter</span></Link></li>
-              <li><Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Sports &amp; Rules</span></Link></li>
+              <li><Link to="/about/origin" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Origin of ITPI</span></Link></li>
+              <li><Link to="/about/chairmans-message" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Chairman's Message</span></Link></li>
+              <li><Link to="/about/secretarys-message" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Secretary's Message</span></Link></li>
+              <li><Link to="/guidelines" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Championship Guidelines</span></Link></li>
+              <li><Link to="/tournaments" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Tournaments Hub</span></Link></li>
               <li><Link to="/experience-lucknow" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Experience Lucknow</span></Link></li>
+              <li><Link to="/team-itpi/national-office-bearers" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Team ITPI Leadership</span></Link></li>
               <li><Link to="/contingents" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>State Contingents</span></Link></li>
               <li><Link to="/gallery" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Photo Gallery</span></Link></li>
-              <li><Link to="/timeline" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Timeline</span></Link></li>
-              <li><Link to="/guidelines" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Championship Guidelines</span></Link></li>
               <li><Link to="/contact" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Contact Secretariat</span></Link></li>
               <li><Link to="/register" className="hover:text-[#DC2626] font-bold transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-[#DC2626]" /><span className="text-white hover:text-[#DC2626]">Register Team</span></Link></li>
             </ul>
@@ -72,39 +74,39 @@ export default function Footer() {
               <span className="w-1.5 h-1.5 rounded bg-[#0F3D8C] border border-blue-400" />
               Sports Disciplines
             </h4>
-            <ul className="space-y-1.5 text-xs sm:text-[13px] text-slate-300">
+            <ul className="space-y-3 sm:space-y-3.5 text-xs sm:text-[13px] text-slate-300">
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/cricket-men" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <Trophy className="w-4 h-4 text-[#DC2626] shrink-0 group-hover:scale-110 transition-transform" />
-                  <span>Cricket (T20 Championship)</span>
+                  <span>Cricket (Men &amp; Women)</span>
                 </Link>
               </li>
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/badminton" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <Activity className="w-4 h-4 text-blue-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span>Badminton (Singles/Doubles)</span>
+                  <span>Badminton (7 Categories)</span>
                 </Link>
               </li>
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/table-tennis" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <CircleDot className="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span>Table Tennis (Singles/Pairs)</span>
+                  <span>Table Tennis (Singles/Doubles)</span>
                 </Link>
               </li>
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/chess" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <Crown className="w-4 h-4 text-purple-400 shrink-0 group-hover:scale-110 transition-transform" />
                   <span>Chess (FIDE Rapid 6-Round)</span>
                 </Link>
               </li>
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/carrom" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <Target className="w-4 h-4 text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span>Carrom &amp; Golf Tournament</span>
+                  <span>Carrom &amp; Golf Invitational</span>
                 </Link>
               </li>
               <li>
-                <Link to="/sports" className="hover:text-amber-300 transition-colors flex items-center gap-2 group">
+                <Link to="/tournaments/marathon" className="hover:text-amber-300 transition-colors flex items-center gap-2.5 py-0.5 group">
                   <Footprints className="w-4 h-4 text-rose-400 shrink-0 group-hover:scale-110 transition-transform" />
                   <span>Heritage 5K Marathon &amp; Tug of War</span>
                 </Link>
@@ -165,7 +167,7 @@ export default function Footer() {
       {/* ========================================================
           BOTTOM COPYRIGHT & CREDITS BAR
       ======================================================== */}
-      <div className="border-t border-blue-900/80 bg-[#051024] py-3 text-xs text-slate-400">
+      <div className="border-t border-blue-900/80 bg-gradient-to-r from-[#081A3A] via-[#0B2446] to-[#123B70] py-3 text-xs text-slate-400">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
           <p className="text-center md:text-left">
             &copy; 2027 <strong>Institute of Town Planners, India (ITPI UP Chapter)</strong>. All Rights Reserved.
@@ -192,8 +194,6 @@ export default function Footer() {
           </div>
 
           <div className="flex items-center gap-3 text-xs text-blue-200">
-            <Link to="/invitation" className="hover:text-white transition-colors">Invitation</Link>
-            <span>•</span>
             <Link to="/sports" className="hover:text-white transition-colors">Rules</Link>
             <span>•</span>
             <Link to="/contingents" className="hover:text-white transition-colors">16 States</Link>

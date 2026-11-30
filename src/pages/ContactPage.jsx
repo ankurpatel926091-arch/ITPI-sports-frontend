@@ -123,7 +123,7 @@ export default function ContactPage() {
       return;
     }
 
-    const randomTicket = `ITPI-2027-${Math.floor(1000 + Math.random() * 9000)}`;
+    const randomTicket = `ITPI-TKT-${Math.floor(1000 + Math.random() * 9000)}`;
     setTicketNo(randomTicket);
     setSubmitted(true);
   };
@@ -333,9 +333,9 @@ export default function ContactPage() {
                     >
                       <option value="General Inquiry">General Inquiry</option>
                       <option value="Registration Help">Registration Help</option>
-                      <option value="Sports Rules & Eligibility">Sports Rules &amp; Discipline Regulations</option>
-                      <option value="Accommodation & Hospitality in Lucknow">Accommodation &amp; Hotel Bookings</option>
-                      <option value="Travel, Transit & Arrivals">Airport / Station Transit Assistance</option>
+                      <option value="Sports Rules & Discipline Regulations">Sports Rules &amp; Discipline Regulations</option>
+                      <option value="Accommodation & Hotel Bookings">Accommodation &amp; Hotel Bookings</option>
+                      <option value="Airport / Station Transit Assistance">Airport / Station Transit Assistance</option>
                       <option value="Sponsorship & Exhibition Stalls">Sponsorship &amp; Exhibition Stalls</option>
                     </select>
                     <p className="text-[10px] text-slate-500">

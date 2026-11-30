@@ -33,11 +33,9 @@ export default function EventOverviewSection() {
         
         {/* Top Header */}
         <div className="max-w-3xl mx-auto text-center space-y-2.5 mb-8 sm:mb-10">
-          <div className="inline-flex items-center px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest">
-            <span>Event at a Glance</span>
-          </div>
+          
 
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900">
+          <h2 className="text-2xl sm:text-4xl lg:text-[48px] font-extrabold text-slate-900 tracking-tight leading-tight">
             {EVENT_DETAILS.title}
           </h2>
 
@@ -48,7 +46,7 @@ export default function EventOverviewSection() {
             {EVENT_DETAILS.motto}
           </p>
 
-          <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
+          <p className="text-left sm:text-center text-slate-600 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
             Hosted by the <strong>ITPI Uttar Pradesh Regional Chapter</strong> under the theme <span className="text-[#DC2626] font-semibold italic">"Same Spirit, Different Fields"</span>. Bringing together city planners to celebrate fellowship and athletic excellence beyond the workplace.
           </p>
         </div>

@@ -67,7 +67,7 @@ export default function RegistrationCtaSection() {
             <span>Official Delegation Nomination Portal</span>
           </div>
 
-          <h2 className="text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-slate-900 leading-tight">
+          <h2 className="text-2xl sm:text-4xl lg:text-[48px] font-extrabold text-slate-900 leading-tight tracking-tight">
             Ready to Represent Your State Chapter?
           </h2>
 

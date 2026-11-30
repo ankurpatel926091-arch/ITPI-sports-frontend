@@ -2,7 +2,6 @@ import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import MainLayout from '../layouts/MainLayout';
 import HomePage from '../pages/HomePage';
-import InvitationPage from '../pages/InvitationPage';
 import SportsRulesPage from '../pages/SportsRulesPage';
 import RegistrationPage from '../pages/RegistrationPage';
 import ContingentsPage from '../pages/ContingentsPage';
@@ -15,7 +14,6 @@ export default function AppRoutes() {
     <Routes>
       <Route path="/" element={<MainLayout />}>
         <Route index element={<HomePage />} />
-        <Route path="invitation" element={<InvitationPage />} />
         <Route path="sports-rules" element={<SportsRulesPage />} />
         <Route path="register" element={<RegistrationPage />} />
         <Route path="contingents" element={<ContingentsPage />} />

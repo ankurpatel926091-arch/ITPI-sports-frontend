@@ -88,11 +88,7 @@ export default function MascotPlanveerSection() {
 
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent opacity-40 pointer-events-none" />
 
-                  {/* Corner Badge */}
-                  <div className="absolute top-2.5 left-2.5 bg-[#DC2626] text-white text-[9px] sm:text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 sm:py-1 rounded-full shadow-md">
-                    <span>Official Mascot</span>
-                  </div>
-
+                  
                 </div>
 
                 {/* Mascot Name Banner */}
@@ -148,7 +144,7 @@ export default function MascotPlanveerSection() {
                 <span className="sm:hidden">Meet The Mascot • Lucknow 2027</span>
               </div>
 
-              <h2 className="text-xl sm:text-3xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
+              <h2 className="text-2xl sm:text-4xl lg:text-[48px] font-extrabold text-slate-900 leading-tight tracking-tight">
                 Meet <span className="text-[#0F3D8C]">“Planveer”</span>{' '}
                 <span className="block sm:inline text-xs sm:text-lg font-medium text-slate-500 sm:ml-2">
                   (The Urban Planner Athlete)

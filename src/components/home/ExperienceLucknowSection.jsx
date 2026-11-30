@@ -15,10 +15,10 @@ export default function ExperienceLucknowSection() {
         <img
           src={lucknowBanner}
           alt="Lucknow Heritage Landmarks - Rumi Darwaza, Bara Imambara, and Clock Tower"
-          className="w-full h-full object-cover object-[center_35%] sm:object-center filter brightness-115 contrast-105"
+          className="w-full h-full object-cover object-[center_35%] sm:object-center filter brightness-120 contrast-105"
         />
-        {/* Natural gradient: rich readable contrast behind text while keeping monument arches clear */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 via-50% to-transparent sm:from-black/75 sm:via-black/35 sm:to-transparent" />
+        {/* Softened gradient: reduced darkness so monuments, sky, and golden lights shine brightly while keeping text readable */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 via-45% to-transparent sm:from-black/50 sm:via-black/15 sm:to-transparent" />
       </div>
 
       {/* High-Impact Foreground Content Positioned at Bottom (Phone Scaled) */}
@@ -33,7 +33,7 @@ export default function ExperienceLucknowSection() {
         </h2>
 
         {/* Scaled-up Iconic Awadhi Tagline - High Contrast Glass Badge */}
-        <div className="mt-2 sm:mt-3.5 inline-flex items-center px-4 sm:px-6 py-1 sm:py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 shadow-2xl">
+        <div className="mt-2 sm:mt-3.5 inline-flex items-center px-4 sm:px-6 py-1 sm:py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/25 shadow-xl">
           <p className="text-white font-serif italic text-sm xs:text-base sm:text-xl lg:text-2xl font-bold tracking-wide drop-shadow-md">
             “Muskuraiye, Aap Lucknow Mein Hain!”
           </p>

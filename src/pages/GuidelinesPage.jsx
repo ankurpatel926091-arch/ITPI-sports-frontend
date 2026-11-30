@@ -1,214 +1,486 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, AlertCircle, Building2, CreditCard, Users, CheckCircle2, ArrowRight, FileText } from 'lucide-react';
+import { 
+  ShieldCheck, AlertCircle, Building2, CreditCard, Users, 
+  CheckCircle2, ArrowRight, FileText, ChevronRight, Landmark,
+  Sparkles, Trophy, Activity, Award, Check, Shirt, AlertTriangle,
+  HeartPulse, UserCheck, Utensils, Ban
+} from 'lucide-react';
 import { EVENT_DETAILS } from '../data/eventData';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
+import guidelinesHeroBanner from '../assets/images/guidelines_hero_banner.jpg';
+import guidelinesSpotlight from '../assets/images/guidelines_spotlight.jpg';
 
 export default function GuidelinesPage() {
   const bank = EVENT_DETAILS.bankDetails;
   const fees = EVENT_DETAILS.fees;
 
   return (
-    <div className="py-10 sm:py-16 bg-slate-50 text-slate-900">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
-        
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-100 border border-red-200 text-[#DC2626] text-xs font-bold uppercase tracking-widest">
-            Official Regulations
-          </div>
-          <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
-            Championship Guidelines & Fees
-          </h1>
-          <div className="h-1.5 w-24 bg-gradient-to-r from-[#DC2626] to-[#0F3D8C] rounded-full mx-auto" />
-          <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Approved tournament eligibility, jersey norms, accommodation rules, and official bank remittance information extracted directly from the official meet brochure.
-          </p>
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+      
+      {/* ========================================================
+          PAGE HERO / BREADCRUMB
+      ======================================================== */}
+      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+        {/* Cinematic Background Image Container */}
+        <div className="absolute inset-0 pointer-events-none">
+          <img
+            src={guidelinesHeroBanner}
+            alt="Common Championship Guidelines Stadium Arena Background"
+            className="w-full h-full object-cover object-center filter brightness-110 contrast-105"
+          />
+          {/* Lighter Gradient: Reduced darkness so stadium lights and trophy shine brightly */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#081A3A]/85 via-[#081A3A]/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-black/15" />
         </div>
 
-        {/* 2-Column Core Sections */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-14">
-          
-          {/* Left: General Championship Guidelines (Page 14 of Brochure) */}
-          <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-            <div className="border-b border-slate-100 pb-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#0F3D8C]">
-                Official Directive • Page 14
-              </span>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900 mt-1">
-                Common Championship Guidelines
-              </h2>
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+          {/* Breadcrumbs */}
+          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm">
+            <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
+            <ChevronRight className="w-3.5 h-3.5" />
+            <span className="text-white font-bold">Championship Guidelines</span>
+          </nav>
+
+          <div className="max-w-3xl drop-shadow-md">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest mb-3 shadow-md">
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>Official Brochure Regulations</span>
             </div>
+            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+              Common Championship Guidelines
+            </h1>
+            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+              Mandatory tournament regulations, eligibility criteria, category quotas, sponsor rules, and fee structures issued by the Organizing Committee.
+            </p>
+          </div>
+        </div>
+      </section>
 
-            <ul className="space-y-3.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Eligibility:</strong> Participation is intended for eligible members of the town planning fraternity representing their respective state contingents. All participants must be ITPI members in good standing.
-                </span>
-              </li>
+      {/* ========================================================
+          MAIN GUIDELINES CONTENT (Strictly from Official Brochure)
+      ======================================================== */}
+      <div className="py-12 sm:py-16">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 space-y-10">
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Team Names & Colored Jerseys:</strong> Each Chapter team shall have an official name and designated colored jerseys for each sporting discipline.
-                </span>
-              </li>
+          {/* Official Document Header Badge */}
+          <div className="text-center max-w-2xl mx-auto">
+            <div className="inline-block bg-[#DC2626] text-white px-6 py-2 rounded-xl font-extrabold uppercase tracking-wider text-sm sm:text-base shadow-md">
+              COMMON CHAMPIONSHIP GUIDELINES
+            </div>
+            <p className="text-xs sm:text-sm text-slate-500 mt-2 font-medium">
+              Second National Sports Meet for Urban Planners of India • Lucknow 2027
+            </p>
+          </div>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Contingent Leadership:</strong> Every state contingent shall nominate a Team Manager / Captain and submit verified participant details.
-                </span>
-              </li>
+          {/* Spotlight Directive Feature Card with 3D Visual */}
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md overflow-hidden">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              
+              {/* Left Column: Mascot PlanVeer Directive Image */}
+              <div className="lg:col-span-5 flex flex-col items-center">
+                <div className="relative w-full max-w-[340px] aspect-square rounded-2xl overflow-hidden bg-slate-900 shadow-md border-2 border-slate-100 group">
+                  <img
+                    src={guidelinesSpotlight}
+                    alt="PlanVeer Mascot with Championship Guidelines & Rules"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  />
+                  
+                  {/* Floating Badge */}
+                  <div className="absolute top-3 left-3 bg-[#0F3D8C]/90 backdrop-blur-md text-white border border-white/20 px-3 py-1 rounded-full text-[10px] font-extrabold tracking-wider uppercase flex items-center gap-1.5 shadow-md">
+                    <ShieldCheck className="w-3.5 h-3.5 text-amber-300" />
+                    <span>Official Page 14 Directive</span>
+                  </div>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Authorised Submissions:</strong> Applications must be submitted through the Chapter Chairperson only, duly signed by both Chairperson and Sports Coordinator.
-                </span>
-              </li>
+                  {/* Bottom Caption Pill */}
+                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/85 via-black/40 to-transparent text-white text-center">
+                    <span className="text-xs font-bold text-amber-300">
+                      Mascot PlanVeer • Fair Play Ambassador
+                    </span>
+                  </div>
+                </div>
+              </div>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Small Chapters Combined Teams:</strong> Teams have the flexibility to form a single combined team from more than one regional chapter only in cases where a chapter has fewer than 30 registered members.
-                </span>
-              </li>
+              {/* Right Column: Key Directive Highlights */}
+              <div className="lg:col-span-7 space-y-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-wider">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Fair Play &amp; Compliance Charter</span>
+                </div>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Hospitality Period:</strong> The organiser will provide all meals and hospitality as per the itinerary from <strong>8th January 2027 to 11th January 2027</strong>.
-                </span>
-              </li>
+                <h2 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 tracking-tight leading-snug">
+                  Rules of Engagement for All State Delegations
+                </h2>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Participation Quotas:</strong> Sports are divided into three groups: Cricket, Team Games (Badminton & Table Tennis), and Individual Games (Chess & Carrom). One participant can participate in a maximum of 1 game per category (max 2 games apart from cricket). <em>Female participants can play all games.</em>
-                </span>
-              </li>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify">
+                  The Organizing Committee of the 2nd ITPI National Sports Meet 2027 in Lucknow has established comprehensive tournament directives to ensure fair competition, ethical sportsmanship, seamless hospitality, and athlete well-being across all 16 participating State Chapters.
+                </p>
 
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Disciplinary Code:</strong> Misconduct, abusive behavior, or interference with referees/umpires is strictly forbidden. ITPI UP Chapter Sports Committee is authorized to take strong disciplinary action.
-                </span>
-              </li>
-            </ul>
+                {/* 4 Quick Stat Pills */}
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+                    <span className="text-lg font-black text-[#0F3D8C] block">16</span>
+                    <span className="text-[10px] font-bold text-slate-500 uppercase">State Chapters</span>
+                  </div>
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+                    <span className="text-lg font-black text-[#DC2626] block">9</span>
+                    <span className="text-[10px] font-bold text-slate-500 uppercase">Disciplines</span>
+                  </div>
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+                    <span className="text-lg font-black text-emerald-600 block">₹ 2,360</span>
+                    <span className="text-[10px] font-bold text-slate-500 uppercase">Fee per Head</span>
+                  </div>
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+                    <span className="text-lg font-black text-amber-600 block">4 Days</span>
+                    <span className="text-[10px] font-bold text-slate-500 uppercase">Hospitality</span>
+                  </div>
+                </div>
+              </div>
 
-            {/* Medical Disclaimer Callout */}
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600 space-y-1.5">
-              <span className="font-bold text-slate-900 block">Medical Responsibility & Precautions:</span>
-              <p>
-                ITPI UP Chapter does not hold responsibility for sports injuries during matches. All cautionary arrangements and required medical care must be ensured by individual teams. First aid will be available on-site.
-              </p>
             </div>
           </div>
 
-          {/* Right: Fees Structure & Bank Details */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* 2-Column Responsive Layout */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             
-            {/* Fees Card */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
-              <div className="border-b border-slate-100 pb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
-                  Official Fee Structure
-                </span>
-                <h3 className="text-xl font-bold text-slate-900 mt-1">
-                  Registration & Accommodation
-                </h3>
-              </div>
-
-              <div className="space-y-3">
-                <div className="p-4 rounded-2xl bg-red-50/70 border border-red-200/80">
-                  <span className="text-xs font-bold text-[#DC2626] uppercase block">
-                    Participant Registration Fee
-                  </span>
-                  <div className="text-3xl font-black text-slate-900 mt-1">
-                    {fees.registrationPerPerson}
-                    <span className="text-xs font-normal text-slate-500 ml-1">/ person</span>
+            {/* ========================================================
+                LEFT COLUMN (7 COLS): CORE SPORTING & DISCIPLINARY RULES
+            ======================================================== */}
+            <div className="lg:col-span-7 space-y-8">
+              
+              {/* BLOCK 1: Contingent Eligibility & Application Submission */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                <div className="flex items-center gap-2.5 pb-3 border-b border-slate-100">
+                  <div className="w-9 h-9 rounded-xl bg-blue-50 text-[#0F3D8C] flex items-center justify-center shrink-0">
+                    <UserCheck className="w-5 h-5" />
                   </div>
-                  <p className="text-[11px] text-slate-600 mt-1">
-                    Breakdown: <strong>{fees.registrationBreakdown}</strong>. Covers meet entry, official sports kit/jersey, banquet access, and all daily meals from 8th to 11th Jan.
-                  </p>
+                  <div>
+                    <h3 className="font-extrabold text-base sm:text-lg text-slate-900 leading-tight">
+                      Eligibility &amp; Contingent Nominations
+                    </h3>
+                    <span className="text-[11px] text-slate-500 font-medium">Official Chapter Guidelines</span>
+                  </div>
                 </div>
 
-                <div className="p-4 rounded-2xl bg-blue-50/70 border border-blue-200/80">
-                  <span className="text-xs font-bold text-[#0F3D8C] uppercase block">
-                    Hotel Accommodation (Optional)
-                  </span>
-                  <div className="text-3xl font-black text-slate-900 mt-1">
-                    {fees.hotelAccommodation}
-                    <span className="text-xs font-normal text-slate-500 ml-1">/ person / day</span>
+                <ul className="space-y-3.5 text-xs sm:text-[13px] text-slate-700 leading-relaxed text-justify">
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Eligibility:</strong> Participation is intended for eligible members of the town planning fraternity representing their respective state contingents; the organising committee must confirm the precise eligibility criteria.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Team Names &amp; Colored Jerseys:</strong> Each CHAPTER team shall have a name and Colored Jerseys for the game.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Contingent Leadership:</strong> Every contingent shall nominate a team manager / captain and provide verified participant details.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Authorised Submissions:</strong> Applications must be submitted through the chapter chairperson only duly signed by chairperson and sports coordinator.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Small Chapters Joint Teams:</strong> Teams have the flexibility to form a single team comprising members from more than one regional chapter, only in case the chapter whose registered members are less than 30.
+                    </span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* BLOCK 2: Sports Categories & Participation Quotas (With Exact Brochure Blue Box) */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+                <div className="flex items-center gap-2.5 pb-3 border-b border-slate-100">
+                  <div className="w-9 h-9 rounded-xl bg-red-50 text-[#DC2626] flex items-center justify-center shrink-0">
+                    <Trophy className="w-5 h-5" />
                   </div>
-                  <p className="text-[11px] text-slate-600 mt-1">
-                    {fees.hotelTerms}. Booked through host chapter arrangements in verified partner hotels.
+                  <div>
+                    <h3 className="font-extrabold text-base sm:text-lg text-slate-900 leading-tight">
+                      Sports Categorization &amp; Participation Quotas
+                    </h3>
+                    <span className="text-[11px] text-slate-500 font-medium">3 Core Disciplines &amp; Limits</span>
+                  </div>
+                </div>
+
+                <div className="space-y-3">
+                  <p className="text-xs sm:text-[13px] font-bold text-slate-800">
+                    All the sports are divided into three categories:
                   </p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                      <span className="text-[10px] font-extrabold text-slate-400 block uppercase">Category 1</span>
+                      <h4 className="font-bold text-sm text-slate-900 mt-0.5">1. Cricket</h4>
+                      <p className="text-[11px] text-slate-500 mt-1">T20 Men &amp; Women Matches</p>
+                    </div>
+
+                    <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                      <span className="text-[10px] font-extrabold text-slate-400 block uppercase">Category 2</span>
+                      <h4 className="font-bold text-sm text-slate-900 mt-0.5">2. Team Games</h4>
+                      <p className="text-[11px] text-slate-500 mt-1">Badminton &amp; Table Tennis</p>
+                    </div>
+
+                    <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                      <span className="text-[10px] font-extrabold text-slate-400 block uppercase">Category 3</span>
+                      <h4 className="font-bold text-sm text-slate-900 mt-0.5">3. Individual Games</h4>
+                      <p className="text-[11px] text-slate-500 mt-1">Chess &amp; Carom</p>
+                    </div>
+                  </div>
+
+                  {/* EXACT BLUE CALLOUT BOX FROM PHOTO */}
+                  <div className="p-5 rounded-2xl bg-[#0F3D8C] text-white shadow-md space-y-1.5 border border-blue-900">
+                    <div className="flex items-center gap-2 text-amber-300 text-xs font-extrabold uppercase tracking-wider">
+                      <Sparkles className="w-4 h-4" />
+                      <span>Participation Rule &amp; Women Exemption</span>
+                    </div>
+                    <p className="text-xs sm:text-sm font-semibold leading-relaxed">
+                      One Participant can participate in maximum one game per category. I.e. One participant cannot play more than 2 games apart from cricket. Female participants can play all games.
+                    </p>
+                  </div>
+
+                  <ul className="space-y-3 pt-2 text-xs sm:text-[13px] text-slate-700 leading-relaxed text-justify">
+                    <li className="flex items-start gap-2.5">
+                      <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                      <span>
+                        <strong>Informal Games:</strong> Informal games will only be meant as fillers and points will not be counted for the Championship trophy.
+                      </span>
+                    </li>
+
+                    <li className="flex items-start gap-2.5">
+                      <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                      <span>
+                        <strong>Sport-wise Announcements:</strong> Equipment provision, playing surfaces, clothing requirements, reporting times and match formats will be announced sport-wise.
+                      </span>
+                    </li>
+
+                    <li className="flex items-start gap-2.5">
+                      <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                      <span>
+                        <strong>Schedule &amp; Fixture Changes:</strong> Fixture changes due to weather, safety, venue conditions or registration volume may be made by the tournament committee.
+                      </span>
+                    </li>
+
+                    <li className="flex items-start gap-2.5">
+                      <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0 mt-0.5" />
+                      <span>
+                        <strong>Official Directions:</strong> All participants must follow event-specific competition rules and directions issued by authorised officials.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
               </div>
+
+              {/* BLOCK 3: Sportsmanship, Conduct & Zero-Tolerance Disciplinary Rules */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                <div className="flex items-center gap-2.5 pb-3 border-b border-slate-100">
+                  <div className="w-9 h-9 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+                    <AlertTriangle className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-extrabold text-base sm:text-lg text-slate-900 leading-tight">
+                      Code of Conduct &amp; Disciplinary Authority
+                    </h3>
+                    <span className="text-[11px] text-slate-500 font-medium">Strict Compliance Protocol</span>
+                  </div>
+                </div>
+
+                <ul className="space-y-3.5 text-xs sm:text-[13px] text-slate-700 leading-relaxed text-justify">
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Sportsmanship &amp; Fair Play:</strong> Sportsmanship, respectful conduct and fair play are mandatory. Harassment, abusive behaviour and interference with officials may lead to disciplinary review.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2.5">
+                    <AlertCircle className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Zero Tolerance for Misconduct:</strong> Misconduct by anyone against Organizers / ITPI UP Chapter sports committee / Umpires and Referees, is strictly forbidden and ITPI UP Chapter Sports Committee is authorized to take strong action against members / participants / accompanying members or teams in case of any misbehavior.
+                    </span>
+                  </li>
+                </ul>
+              </div>
+
             </div>
 
-            {/* Bank Details Card */}
-            <div className="bg-gradient-to-br from-[#081A3A] to-[#0F3D8C] text-white rounded-3xl p-6 sm:p-8 shadow-md space-y-5">
-              <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
-                  Direct Bank Remittance
-                </span>
-                <Building2 className="w-5 h-5 text-amber-300" />
+            {/* ========================================================
+                RIGHT COLUMN (5 COLS): REGISTRATION, FEES, SPONSORS & MEDICAL
+            ======================================================== */}
+            <div className="lg:col-span-5 space-y-8">
+              
+              {/* BLOCK 4: Official Registration Charges & Hotel Accommodation */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+                <div className="border-b border-slate-100 pb-3">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
+                    Financial Directive
+                  </span>
+                  <h3 className="text-xl font-bold text-slate-900 mt-1">
+                    Registration &amp; Accommodation Charges
+                  </h3>
+                </div>
+
+                <div className="space-y-3">
+                  <div className="p-4 rounded-2xl bg-red-50/70 border border-red-200/80">
+                    <span className="text-xs font-bold text-[#DC2626] uppercase block">
+                      ITPI Member Registration Fee
+                    </span>
+                    <div className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
+                      ₹ 2,360/-
+                      <span className="text-xs font-normal text-slate-500 ml-1">/ person</span>
+                    </div>
+                    <p className="text-[11px] text-slate-700 mt-1.5 leading-relaxed text-justify">
+                      <strong>All Playing / Non Playing ITPI members</strong> accompanying the team must register for the event with a charge of <strong>Rs 2000/- plus 18% GST which is 2360/-</strong>. This will not include hotel accommodation on double sharing basis and all meals.
+                    </p>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-blue-50/70 border border-blue-200/80">
+                    <span className="text-xs font-bold text-[#0F3D8C] uppercase block">
+                      Hotel Accommodation Charge
+                    </span>
+                    <div className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
+                      ₹ 2,500/-
+                      <span className="text-xs font-normal text-slate-500 ml-1">/ person / day</span>
+                    </div>
+                    <p className="text-[11px] text-slate-700 mt-1.5 leading-relaxed text-justify">
+                      The hotel accommodation charge will be <strong>2500/- per person per day on twin sharing basis</strong>.
+                    </p>
+                  </div>
+
+                  {/* Hospitality Period Callout */}
+                  <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 flex items-start gap-2.5">
+                    <Utensils className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
+                    <p className="text-xs text-slate-800 leading-relaxed text-justify">
+                      <strong>Hospitality Period:</strong> The organizer will provide all meals and hospitality as per the itinerary from <strong>8th January 2027 to 11th January 2027</strong>.
+                    </p>
+                  </div>
+                </div>
               </div>
 
-              <div className="space-y-2 text-xs">
-                <div>
-                  <span className="text-white/60 block text-[10px] uppercase">Account Name</span>
-                  <span className="font-extrabold text-sm block">{bank.accountName}</span>
+              {/* BLOCK 5: Official Bank Remittance Account */}
+              <div className="bg-gradient-to-br from-[#081A3A] to-[#0F3D8C] text-white rounded-3xl p-6 sm:p-8 shadow-md space-y-4">
+                <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                  <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
+                    Official Remittance Account
+                  </span>
+                  <Building2 className="w-5 h-5 text-amber-300" />
                 </div>
 
-                <div className="grid grid-cols-2 gap-3 pt-2">
+                <div className="space-y-2.5 text-xs">
                   <div>
-                    <span className="text-white/60 block text-[10px] uppercase">Account Number</span>
-                    <span className="font-mono font-bold text-sm text-amber-300">{bank.accountNo}</span>
+                    <span className="text-white/60 block text-[10px] uppercase">Account Name</span>
+                    <span className="font-extrabold text-xs sm:text-sm block leading-snug">{bank.accountName}</span>
                   </div>
-                  <div>
-                    <span className="text-white/60 block text-[10px] uppercase">IFSC Code</span>
-                    <span className="font-mono font-bold text-sm text-amber-300">{bank.ifsc}</span>
+
+                  <div className="grid grid-cols-2 gap-3 pt-1">
+                    <div>
+                      <span className="text-white/60 block text-[10px] uppercase">Account Number</span>
+                      <span className="font-mono font-bold text-sm text-amber-300">{bank.accountNo}</span>
+                    </div>
+                    <div>
+                      <span className="text-white/60 block text-[10px] uppercase">IFSC Code</span>
+                      <span className="font-mono font-bold text-sm text-amber-300">{bank.ifsc}</span>
+                    </div>
+                  </div>
+
+                  <div className="pt-1">
+                    <span className="text-white/60 block text-[10px] uppercase">Bank &amp; Branch</span>
+                    <span className="font-semibold text-slate-200">{bank.bank}, {bank.branch}</span>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-3 pt-1">
+                    <div>
+                      <span className="text-white/60 block text-[10px] uppercase">GSTIN / UAN</span>
+                      <span className="font-mono text-[11px] text-slate-200">{bank.gstUan}</span>
+                    </div>
+                    <div>
+                      <span className="text-white/60 block text-[10px] uppercase">Receipt Submission</span>
+                      <span className="font-mono text-[11px] text-slate-200">{bank.emailForReceipts}</span>
+                    </div>
                   </div>
                 </div>
 
-                <div className="pt-2">
-                  <span className="text-white/60 block text-[10px] uppercase">Bank & Branch</span>
-                  <span className="font-semibold">{bank.bank}, {bank.branch}</span>
-                </div>
-
-                <div className="grid grid-cols-2 gap-3 pt-2">
-                  <div>
-                    <span className="text-white/60 block text-[10px] uppercase">GSTIN / UAN</span>
-                    <span className="font-mono text-[11px]">{bank.gstUan}</span>
-                  </div>
-                  <div>
-                    <span className="text-white/60 block text-[10px] uppercase">Receipt Submission</span>
-                    <span className="font-mono text-[11px]">{bank.emailForReceipts}</span>
-                  </div>
+                <div className="pt-3 border-t border-white/10">
+                  <Link
+                    to="/register"
+                    className="w-full py-2.5 rounded-xl bg-[#DC2626] hover:bg-red-700 text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition"
+                  >
+                    <span>Nominate State Contingent</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-white/10">
-                <Link
-                  to="/register"
-                  className="w-full py-2.5 rounded-xl bg-[#DC2626] hover:bg-red-700 text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition"
-                >
-                  <span>Proceed to Online Nomination</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+              {/* BLOCK 6: Sponsor Regulations & Penalties (From Photo) */}
+              <div className="bg-white rounded-3xl p-6 sm:p-7 border border-red-200 shadow-sm space-y-3.5">
+                <div className="flex items-center gap-2 text-[#DC2626]">
+                  <Ban className="w-4 h-4 shrink-0" />
+                  <h4 className="font-extrabold text-sm uppercase tracking-wide">
+                    Sponsor Guidelines &amp; Team Disqualification
+                  </h4>
+                </div>
+
+                <ul className="space-y-3 text-xs sm:text-[13px] text-slate-700 leading-relaxed text-justify">
+                  <li className="flex items-start gap-2">
+                    <AlertCircle className="w-3.5 h-3.5 text-slate-500 shrink-0 mt-0.5" />
+                    <span>
+                      Sponsors accompanying individual teams shall not be provided any facility, accommodation, food and advertisement etc. by the Host Chapter.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2 text-red-900 bg-red-50 p-3 rounded-xl border border-red-200">
+                    <AlertCircle className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Strict Penalty:</strong> Sponsors accompanying teams, if found guilty of any misconduct, bad behavior against any organizing committee team, ITPI Sports committee members, ITPI Members etc. <strong>the respective team accompanying that sponsor shall be disqualified at all levels and all sports games</strong>.
+                    </span>
+                  </li>
+                </ul>
               </div>
+
+              {/* BLOCK 7: Medical Responsibility & Accessibility */}
+              <div className="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm space-y-3">
+                <div className="flex items-center gap-2 text-[#0F3D8C]">
+                  <HeartPulse className="w-4 h-4 shrink-0" />
+                  <h4 className="font-extrabold text-sm uppercase tracking-wide">
+                    Medical Responsibility &amp; Disclosures
+                  </h4>
+                </div>
+
+                <ul className="space-y-3 text-xs sm:text-[13px] text-slate-700 leading-relaxed text-justify">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0 mt-0.5" />
+                    <span>
+                      Participants should disclose any relevant medical or accessibility requirements to the designated organiser through the appropriate private channel.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-2 text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                    <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                    <span>
+                      <strong>Injury Disclaimer:</strong> ITPI UP Chapter does not hold any responsibility for any injury caused to any player during the game. All cautionary arrangements and necessary medical care in case of accidents must be ensured by individual team and shall be their sole responsibility.
+                    </span>
+                  </li>
+                </ul>
+              </div>
+
             </div>
 
           </div>
 
         </div>
-
       </div>
+
       <HeritageCtaSection />
     </div>
   );

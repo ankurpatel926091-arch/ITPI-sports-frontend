@@ -43,7 +43,7 @@ export default function SportsGridSection() {
             <div className="inline-flex items-center px-3.5 py-1 rounded-full bg-blue-100 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest">
               <span>Championship Events</span>
             </div>
-            <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900">
+            <h2 className="text-2xl sm:text-4xl lg:text-[48px] font-extrabold text-slate-900 tracking-tight leading-tight">
               Sports & Competitions
             </h2>
             <div className="h-1.5 w-20 bg-gradient-to-r from-[#DC2626] to-[#0F3D8C] rounded-full" />
@@ -77,29 +77,19 @@ export default function SportsGridSection() {
               key={sport.id}
               className="group bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-[#DC2626]/40 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              {/* 1. Cinematic Sport Visual Header Banner */}
-              <div className="relative h-36 sm:h-40 w-full overflow-hidden bg-slate-900">
+              {/* 1. Cinematic Sport Visual Header Banner (Taller, Brighter & Clean - No Tags) */}
+              <div className="relative h-44 sm:h-48 md:h-52 w-full overflow-hidden bg-slate-100">
                 <img
                   src={SPORT_IMAGES[sport.id]}
                   alt={sport.name}
-                  className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />
-                {/* Subtle dark vignette on image for pristine contrast */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-black/45 pointer-events-none" />
-
-                {/* Floating Badges */}
-                <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between pointer-events-none">
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-white border border-white/20 shadow-md">
-                    {sport.category}
-                  </span>
-                  <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#DC2626] text-white shadow-md border border-red-400/30">
-                    {sport.badge}
-                  </span>
-                </div>
+                {/* Subtle bottom shadow only for title readability */}
+                <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/60 to-transparent pointer-events-none" />
 
                 {/* Sport Name on Banner */}
-                <div className="absolute bottom-2.5 left-3 right-3 pointer-events-none">
+                <div className="absolute bottom-3 left-3.5 right-3.5 pointer-events-none">
                   <h3 className="text-xl sm:text-2xl font-extrabold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] tracking-tight">
                     {sport.name}
                   </h3>

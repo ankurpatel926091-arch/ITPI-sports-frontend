@@ -1,11 +1,13 @@
 import React from 'react';
 import HeroSection from '../components/home/HeroSection';
-import EventOverviewSection from '../components/home/EventOverviewSection';
+import AboutSection from '../components/home/AboutSection';
 import MascotPlanveerSection from '../components/home/MascotPlanveerSection';
 import LeadershipMessagesSection from '../components/home/LeadershipMessagesSection';
 import SportsGridSection from '../components/home/SportsGridSection';
 import ScheduleTimelineSection from '../components/home/ScheduleTimelineSection';
 import ExperienceLucknowSection from '../components/home/ExperienceLucknowSection';
+import GalleryPreviewSection from '../components/home/GalleryPreviewSection';
+import PublicationsSection from '../components/home/PublicationsSection';
 import LatestBlogSection from '../components/home/LatestBlogSection';
 import ChampionshipGuidelinesSection from '../components/home/ChampionshipGuidelinesSection';
 import ContingentsCounterSection from '../components/home/ContingentsCounterSection';
@@ -18,8 +20,8 @@ export default function HomePage() {
       {/* 1. HERO SECTION WITH CINEMATIC MASCOT BANNER & MARQUEE TICKER */}
       <HeroSection />
 
-      {/* 2. EVENT AT A GLANCE & 4 CORE OBJECTIVES */}
-      <EventOverviewSection />
+      {/* 2. UNIFIED ABOUT ITPI & 2ND NATIONAL SPORTS MEET 2027 SECTION */}
+      <AboutSection />
 
       {/* 3. MEET "PLANVEER" MASCOT */}
       <MascotPlanveerSection />
@@ -35,6 +37,12 @@ export default function HomePage() {
 
       {/* 7. EXPERIENCE LUCKNOW (HERITAGE, KATHAK & AWADHI CUISINE) */}
       <ExperienceLucknowSection />
+
+      {/* 8. PHOTO GALLERY PREVIEW */}
+      <GalleryPreviewSection />
+
+      {/* 9. OFFICIAL PUBLICATIONS & RESOURCES */}
+      <PublicationsSection />
 
       
       {/* 9. CHAMPIONSHIP GUIDELINES, FEES & BANK DETAILS */}

@@ -27,12 +27,7 @@ The application is structured into a dedicated multi-page architecture powered b
    * Lucknow cultural pillars (Architecture, Kathak, Awadhi Cuisine, Chikankari).
    * Direct nomination & registration call-to-action.
 
-2. **Official Invitation Letter (`/invitation`):**
-   * Ultra-HD (4K UHD WebP) official invitation letter document with authentic letterhead and gold seal.
-   * Full text from the Chairman (*TPr. Anoop Kumar Shrivastava*) and Secretary (*TPr. Pushpendra Kumar*).
-   * Printable and downloadable letterhead asset.
-
-3. **Sports Disciplines & Rules (`/sports`):**
+2. **Sports Disciplines & Rules (`/sports`):**
    * Comprehensive rulebook covering all **9 Championship Disciplines**:
      * **Formal Sports:** Cricket (15-over white leather ball), Badminton (BWF wooden court, gum-sole shoes), Table Tennis (ITTF rules), Chess (6-Round Swiss League Rapid), Carrom (Doubles knockout), Golf (18-hole stroke play).
      * **Community & Informal Events:** 5K Heritage Marathon / Walk, Tug of War, Sudoku & Logic.
@@ -40,23 +35,23 @@ The application is structured into a dedicated multi-page architecture powered b
    * Verbatim brochure tournament rules, age compositions (50+, 40–50, <40), footwear rules, and point systems.
    * Master at-a-glance comparison matrix table.
 
-4. **Experience Lucknow (`/experience-lucknow`):**
+3. **Experience Lucknow (`/experience-lucknow`):**
    * Host city guide exploring Bara Imambara, Rumi Darwaza, Lucknow Gharana Kathak, and Awadhi culinary heritage.
    * Travel advisory (flights to CCS Airport LKO, train stations, local transit, January winter weather).
 
-5. **State Contingents (`/contingents`):**
+4. **State Contingents (`/contingents`):**
    * Directory of all 16 participating ITPI Regional State Chapters.
    * National Sports Committee roster and ITPI National Office Bearers governance.
 
-6. **Program Timeline (`/timeline`):**
+5. **Program Timeline (`/timeline`):**
    * Complete 3-day chronological schedule (Day 1: Inauguration & Mashal Run; Day 2: League & Knockout stages; Day 3: Finals & Gala Dinner).
 
-7. **Guidelines & Fees (`/guidelines`):**
+6. **Guidelines & Fees (`/guidelines`):**
    * Official participation criteria, delegation nomination protocol, and code of conduct.
    * Fee structure: Delegate fee (₹2,000 + 18% GST = ₹2,360) and twin-sharing hotel accommodation (₹2,500/day).
    * Official Bank of Baroda NEFT/RTGS payment details.
 
-8. **Registration Portal (`/register`):**
+7. **Registration Portal (`/register`):**
    * Dual registration workflows for Chapter Official Nominations and Individual Delegate Attendee passes.
 
 ---
@@ -144,7 +139,6 @@ ITPI_Sport_Frontend/
     │   └── eventData.js         # Event schedule, sports list & contingents data
     └── pages/                   # Route page components
         ├── HomePage.jsx
-        ├── InvitationPage.jsx
         ├── SportsRulesPage.jsx
         ├── LucknowGuidePage.jsx
         ├── ContingentsPage.jsx

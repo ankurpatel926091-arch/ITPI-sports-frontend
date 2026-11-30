@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, FileText } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export default function HeritageCtaSection() {
   return (
@@ -40,12 +40,6 @@ export default function HeritageCtaSection() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
-              <Link
-                to="/invitation"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#0F3D8C] hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider px-7 py-2.5 sm:py-3 rounded-xl shadow-lg shadow-blue-950/40 hover:-translate-y-0.5 transition-all border border-blue-400/30"
-              >
-                <span>Read Official Invitation</span>
-              </Link>
             </div>
 
           </div>

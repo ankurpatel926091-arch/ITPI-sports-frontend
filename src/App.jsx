@@ -8,8 +8,12 @@ import ScrollToTopBar from './components/common/ScrollToTopBar';
 
 // Pages
 import HomePage from './pages/HomePage';
-import InvitationPage from './pages/InvitationPage';
+import OriginPage from './pages/OriginPage';
+import ChairmansMessagePage from './pages/ChairmansMessagePage';
+import SecretarysMessagePage from './pages/SecretarysMessagePage';
 import SportsRulesPage from './pages/SportsRulesPage';
+import TournamentsHubPage from './pages/TournamentsHubPage';
+import TournamentDetailPage from './pages/TournamentDetailPage';
 import LucknowGuidePage from './pages/LucknowGuidePage';
 import ContingentsPage from './pages/ContingentsPage';
 import TimelinePage from './pages/TimelinePage';
@@ -17,6 +21,9 @@ import RegistrationPage from './pages/RegistrationPage';
 import GuidelinesPage from './pages/GuidelinesPage';
 import ContactPage from './pages/ContactPage';
 import GalleryPage from './pages/GalleryPage';
+import NationalOfficeBearersPage from './pages/NationalOfficeBearersPage';
+import NationalSportsCommitteePage from './pages/NationalSportsCommitteePage';
+import OrganisingCommitteePage from './pages/OrganisingCommitteePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 export default function App() {
@@ -31,8 +38,35 @@ export default function App() {
         <main className="flex-1">
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/invitation" element={<InvitationPage />} />
-            <Route path="/sports" element={<SportsRulesPage />} />
+            
+            {/* About ITPI & Leadership Routes */}
+            <Route path="/about/origin" element={<OriginPage />} />
+            <Route path="/origin" element={<OriginPage />} />
+            <Route path="/about/chairmans-message" element={<ChairmansMessagePage />} />
+            <Route path="/chairmans-message" element={<ChairmansMessagePage />} />
+            <Route path="/about/secretarys-message" element={<SecretarysMessagePage />} />
+            <Route path="/secretarys-message" element={<SecretarysMessagePage />} />
+
+            
+            {/* Team ITPI Routes */}
+            <Route path="/team-itpi/national-office-bearers" element={<NationalOfficeBearersPage />} />
+            <Route path="/team/national-office-bearers" element={<NationalOfficeBearersPage />} />
+            <Route path="/national-office-bearers" element={<NationalOfficeBearersPage />} />
+            <Route path="/team-itpi/national-sports-committee" element={<NationalSportsCommitteePage />} />
+            <Route path="/team/national-sports-committee" element={<NationalSportsCommitteePage />} />
+            <Route path="/national-sports-committee" element={<NationalSportsCommitteePage />} />
+            <Route path="/team-itpi/organising-committee-uprc" element={<OrganisingCommitteePage />} />
+            <Route path="/team/organising-committee" element={<OrganisingCommitteePage />} />
+            <Route path="/organising-committee" element={<OrganisingCommitteePage />} />
+            <Route path="/team-itpi" element={<NationalOfficeBearersPage />} />
+            <Route path="/team" element={<NationalOfficeBearersPage />} />
+
+            {/* Tournaments Hub & Dedicated Sport Pages */}
+            <Route path="/tournaments" element={<TournamentsHubPage />} />
+            <Route path="/tournaments/:sportId" element={<TournamentDetailPage />} />
+            <Route path="/sports" element={<TournamentsHubPage />} />
+            <Route path="/sports-rules" element={<SportsRulesPage />} />
+            <Route path="/sports/rules" element={<SportsRulesPage />} />
             <Route path="/experience-lucknow" element={<LucknowGuidePage />} />
             <Route path="/experience_lucknow" element={<LucknowGuidePage />} />
             <Route path="/contingents" element={<ContingentsPage />} />

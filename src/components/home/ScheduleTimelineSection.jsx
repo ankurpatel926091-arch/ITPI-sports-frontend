@@ -1,5 +1,6 @@
 import React from 'react';
-import { Calendar, Clock, Trophy } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Calendar, Clock, Trophy, Download, UserPlus } from 'lucide-react';
 
 // Comprehensive 3-Day Program structured for the 3-column timeline format
 const PROGRAM_SCHEDULE = [
@@ -163,7 +164,7 @@ export default function ScheduleTimelineSection() {
             <span>Official Schedule</span>
           </div>
 
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <h2 className="text-2xl sm:text-4xl lg:text-[48px] font-extrabold text-slate-900 tracking-tight leading-tight">
             Proposed 3-Day Program
           </h2>
 
@@ -251,6 +252,74 @@ export default function ScheduleTimelineSection() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* ========================================================
+            ACTION CTA BAR (Exact Match to Reference Design)
+        ======================================================== */}
+        <div className="mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 items-center">
+          
+          {/* Button 1: Download Event Brochure */}
+          <a
+            href="/ITPI_Sports_Meet_Brochure_Edited_compressed%20(1).pdf"
+            download="ITPI_Sports_Meet_Brochure_Edited_compressed (1).pdf"
+            className="flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-[#18181B] hover:bg-[#27272A] border border-white/10 shadow-md hover:shadow-xl transition-all group cursor-pointer"
+          >
+            <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+              <Download className="w-5 h-5 text-red-500" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <span className="block text-xs sm:text-sm font-black text-white uppercase tracking-wider group-hover:text-amber-300 transition-colors">
+                DOWNLOAD EVENT BROCHURE
+              </span>
+              <span className="block text-[11px] text-slate-400 font-medium truncate mt-0.5">
+                Conclave Guide &amp; Official Schedule
+              </span>
+            </div>
+          </a>
+
+          {/* Button 2: Register Now (Center Red) */}
+          <Link
+            to="/register"
+            className="flex items-center justify-between gap-3 p-4 sm:p-5 rounded-2xl bg-[#DC2626] hover:bg-[#B70D2B] shadow-lg shadow-red-950/30 transition-all group cursor-pointer"
+          >
+            <div className="flex items-center gap-3.5 min-w-0">
+              <div className="w-12 h-12 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <UserPlus className="w-5 h-5 text-white" />
+              </div>
+              <div className="min-w-0">
+                <span className="block text-xs sm:text-sm font-black text-white uppercase tracking-wider">
+                  REGISTER NOW
+                </span>
+                <span className="block text-[11px] text-red-100 font-medium truncate mt-0.5">
+                  Secure Your Spot at ITPI Sports 2027
+                </span>
+              </div>
+            </div>
+
+            <div className="shrink-0 px-3 py-1.5 rounded-lg bg-white/15 border border-white/35 text-[10px] font-black text-white uppercase tracking-wider group-hover:bg-white group-hover:text-[#DC2626] transition-all">
+              CLICK HERE
+            </div>
+          </Link>
+
+          {/* Button 3: Download Layout */}
+          <Link
+            to="/guidelines"
+            className="flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-[#18181B] hover:bg-[#27272A] border border-white/10 shadow-md hover:shadow-xl transition-all group cursor-pointer"
+          >
+            <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+              <Download className="w-5 h-5 text-red-500" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <span className="block text-xs sm:text-sm font-black text-white uppercase tracking-wider group-hover:text-amber-300 transition-colors">
+                DOWNLOAD LAYOUT
+              </span>
+              <span className="block text-[11px] text-slate-400 font-medium truncate mt-0.5">
+                Exhibition Floorplan &amp; Stalls Map
+              </span>
+            </div>
+          </Link>
+
         </div>
 
       </div>

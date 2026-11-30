@@ -22,9 +22,20 @@ import {
   Footprints,
   Building2,
   Camera,
+  Landmark,
 } from "lucide-react";
 import { LUCKNOW_MAP_URL } from "../../constants/contactLinks";
 import logo from "../../assets/images/logo.png";
+import sportCricket from "../../assets/images/sport_cricket.webp";
+import galleryCricketAction from "../../assets/images/gallery_cricket_action.jpg";
+import sportBadminton from "../../assets/images/sport_badminton.webp";
+import sportTableTennis from "../../assets/images/sport_table_tennis.webp";
+import sportChess from "../../assets/images/sport_chess.webp";
+import sportCarrom from "../../assets/images/sport_carrom.webp";
+import sportGolf from "../../assets/images/sport_golf.webp";
+import sportTugOfWar from "../../assets/images/sport_tug_of_war.webp";
+import sportSudoku from "../../assets/images/sport_sudoku.webp";
+import sportMarathon from "../../assets/images/sport_marathon.webp";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -94,62 +105,119 @@ export default function Navbar() {
     },
     {
       key: "about",
-      name: "About Meet",
-      icon: FileText,
+      name: "About",
+      icon: Building2,
       submenus: [
         {
-          name: "Official Invitation Letter",
-          path: "/invitation",
-          icon: FileText,
+          name: "Origin of ITPI",
+          path: "/about/origin",
+          icon: Building2,
         },
         {
-          name: "3-Day Program Timeline",
-          path: "/timeline",
-          icon: Clock,
-        },
-        {
-          name: "Championship Guidelines",
-          path: "/guidelines",
-          icon: ShieldCheck,
-        },
-      ],
-    },
-    {
-      key: "sports",
-      name: "Sports & Rules",
-      icon: Trophy,
-      submenus: [
-        {
-          name: "All 9 Disciplines Rulebook",
-          path: "/sports",
-          icon: Trophy,
-        },
-        {
-          name: "Flagship & Racket Sports",
-          path: "/sports#cricket",
+          name: "Chairman's Message",
+          path: "/about/chairmans-message",
           icon: Award,
         },
         {
-          name: "Mind Games & Community Events",
-          path: "/sports#chess",
-          icon: Activity,
+          name: "Secretary's Message",
+          path: "/about/secretarys-message",
+          icon: FileText,
         },
       ],
     },
     {
-      key: "contingents",
-      name: "Contingents",
+      key: "guidelines",
+      name: "Championship Guidelines",
+      path: "/guidelines",
+      icon: ShieldCheck,
+    },
+    {
+      key: "tournaments",
+      name: "Tournaments",
+      icon: Trophy,
+      path: "/tournaments",
+      submenus: [
+        {
+          name: "Cricket (Men)",
+          path: "/tournaments/cricket-men",
+          image: galleryCricketAction,
+          icon: Trophy,
+        },
+        {
+          name: "Cricket (Women)",
+          path: "/tournaments/cricket-women",
+          image: sportCricket,
+          icon: Award,
+        },
+        {
+          name: "Badminton",
+          path: "/tournaments/badminton",
+          image: sportBadminton,
+          icon: Activity,
+        },
+        {
+          name: "Table Tennis",
+          path: "/tournaments/table-tennis",
+          image: sportTableTennis,
+          icon: Activity,
+        },
+        {
+          name: "Chess",
+          path: "/tournaments/chess",
+          image: sportChess,
+          icon: Award,
+        },
+        {
+          name: "Carrom",
+          path: "/tournaments/carrom",
+          image: sportCarrom,
+          icon: Trophy,
+        },
+        {
+          name: "Golf",
+          path: "/tournaments/golf",
+          image: sportGolf,
+          icon: Award,
+        },
+        {
+          name: "Tug of War",
+          path: "/tournaments/tug-of-war",
+          image: sportTugOfWar,
+          icon: Activity,
+        },
+        {
+          name: "Sudoku & Logic",
+          path: "/tournaments/sudoku",
+          image: sportSudoku,
+          icon: Award,
+        },
+        {
+          name: "5K Heritage Marathon",
+          path: "/tournaments/marathon",
+          image: sportMarathon,
+          icon: Footprints,
+        },
+      ],
+    },
+    {
+      key: "team",
+      name: "Team ITPI",
       icon: Users,
       submenus: [
         {
-          name: "16 State Chapters Directory",
-          path: "/contingents",
-          icon: Users,
+          name: "ITPI National Office Bearer",
+          path: "/team-itpi/national-office-bearers",
+          icon: Landmark,
         },
         {
-          name: "Nominate State Squad",
-          path: "/register",
-          icon: UserPlus,
+          name: "ITPI National Sports Committee",
+          path: "/team-itpi/national-sports-committee",
+          icon: Trophy,
+        },
+        {
+          name: "ITPI Organising Committee UP Regional Chapter",
+          path: "/team-itpi/organising-committee-uprc",
+          icon: Building2,
         },
       ],
     },
@@ -224,28 +292,26 @@ export default function Navbar() {
         }`}
       >
         {/* MIDDLE BRANDING BAR */}
-        <div className="bg-white border-b border-slate-200 py-2 sm:py-2.5">
+        <div className="bg-white border-b border-slate-200 py-1 sm:py-1.5">
           <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex items-center justify-between gap-2 sm:gap-4">
             {/* Logo & Institute Branding */}
-            <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-3 group">
-              <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0 border border-slate-200/80 group-hover:shadow-lg group-hover:border-slate-300 transition-all">
-                <img
-                  src={logo}
-                  alt="ITPI Logo"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div className="flex min-w-0 flex-col">
+            <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3.5 group">
+              <img
+                src={logo}
+                alt="ITPI Logo"
+                className="w-12 h-12 sm:w-16 sm:h-16 md:w-[68px] md:h-[68px] object-contain shrink-0 drop-shadow-sm group-hover:scale-105 transition-transform"
+              />
+              <div className="flex min-w-0 flex-col justify-center">
                 <div className="flex min-w-0 items-center gap-2">
-                  <span className="whitespace-nowrap font-black text-[#0F3D8C] tracking-tight leading-tight uppercase text-[13px] sm:text-xl">
+                  <span className="whitespace-nowrap font-black text-[#0F3D8C] tracking-tight leading-tight uppercase text-sm xs:text-base sm:text-2xl">
                     ITPI SPORTS MEET{" "}
                     <span className="text-[#DC2626]">2027</span>
                   </span>
-                  <span className="hidden sm:inline-block text-[9px] bg-red-50 text-[#DC2626] font-extrabold px-2 py-0.5 rounded-full border border-red-200">
+                  <span className="hidden sm:inline-block text-[10px] bg-red-50 text-[#DC2626] font-extrabold px-2.5 py-0.5 rounded-full border border-red-200">
                     UP Chapter Host
                   </span>
                 </div>
-                <span className="text-[9px] sm:text-[11px] font-semibold text-slate-500 tracking-wider uppercase leading-none truncate max-w-[210px] xs:max-w-xs sm:max-w-none">
+                <span className="text-[10px] sm:text-xs font-semibold text-slate-500 tracking-wider uppercase leading-snug truncate max-w-[210px] xs:max-w-xs sm:max-w-none mt-0.5">
                   <span className="hidden sm:inline">
                     Second National Sports Meet for Urban Planners of India
                   </span>
@@ -258,13 +324,6 @@ export default function Navbar() {
 
             {/* Right Action Buttons */}
             <div className="hidden lg:flex items-center gap-2.5">
-              <Link
-                to="/invitation"
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#0F3D8C]/30 text-xs font-bold text-[#0F3D8C] hover:bg-blue-50 transition"
-              >
-                <FileText className="w-3.5 h-3.5 text-[#0F3D8C]" />
-                <span>Official Invitation</span>
-              </Link>
               <Link
                 to="/register"
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-[#DC2626] to-[#B70D2B] hover:from-red-600 hover:to-red-700 text-white font-extrabold text-xs uppercase tracking-wider shadow-md shadow-red-950/20 transition hover:-translate-y-0.5"
@@ -354,7 +413,13 @@ export default function Navbar() {
                     {/* Desktop Dropdown Panel */}
                     {isDropdownOpen && (
                       <div
-                        className="absolute left-0 top-full mt-0 w-64 bg-[#081A3A] border border-blue-900/80 rounded-b-2xl shadow-2xl p-2 z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150"
+                        className={`absolute left-0 top-full mt-0 ${
+                          item.key === "team"
+                            ? "w-80"
+                            : item.submenus.length > 5
+                            ? "w-72 max-h-[500px] overflow-y-auto"
+                            : "w-64"
+                        } bg-[#081A3A] border border-blue-900/80 rounded-b-2xl shadow-2xl p-2 z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150`}
                         onMouseEnter={() => handleMouseEnter(item.key)}
                         onMouseLeave={handleMouseLeave}
                       >
@@ -371,24 +436,34 @@ export default function Navbar() {
                                 key={sub.name}
                                 to={sub.path}
                                 onClick={() => setActiveDropdown(null)}
-                                className={`group flex items-center gap-3 p-2.5 rounded-xl transition-all ${
+                                className={`group flex items-center gap-3 p-2 rounded-xl transition-all ${
                                   isSubActive
                                     ? "bg-blue-900/70 border border-blue-800/80"
                                     : "hover:bg-blue-900/60 border border-transparent"
                                 }`}
                               >
-                                <div
-                                  className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-all bg-[#DC2626] text-white shadow-md shadow-red-950/40 ${
-                                    isSubActive
-                                      ? "ring-2 ring-white/40"
-                                      : "group-hover:bg-red-500 group-hover:scale-105"
-                                  }`}
-                                >
-                                  <SubIcon className="w-4 h-4" />
-                                </div>
+                                {sub.image ? (
+                                  <div
+                                    className={`w-7 h-7 rounded-lg overflow-hidden shrink-0 transition-all border border-white/20 shadow-xs ${
+                                      isSubActive ? "ring-2 ring-amber-300 scale-105" : "group-hover:scale-105"
+                                    }`}
+                                  >
+                                    <img src={sub.image} alt={sub.name} className="w-full h-full object-cover object-center" />
+                                  </div>
+                                ) : (
+                                  <div
+                                    className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all bg-[#DC2626] text-white shadow-md shadow-red-950/40 ${
+                                      isSubActive
+                                        ? "ring-2 ring-white/40"
+                                        : "group-hover:bg-red-500 group-hover:scale-105"
+                                    }`}
+                                  >
+                                    <SubIcon className="w-3.5 h-3.5" />
+                                  </div>
+                                )}
                                 <div className="flex-1 min-w-0">
                                   <div className="flex items-center">
-                                    <span className="text-xs font-bold text-white transition-colors">
+                                    <span className="text-xs font-bold text-white transition-colors leading-snug">
                                       {sub.name}
                                     </span>
                                   </div>
@@ -396,6 +471,19 @@ export default function Navbar() {
                               </Link>
                             );
                           })}
+
+                          {item.key === "tournaments" && (
+                            <div className="pt-2 mt-1 border-t border-white/10">
+                              <Link
+                                to="/tournaments"
+                                onClick={() => setActiveDropdown(null)}
+                                className="flex items-center justify-between px-3 py-2 rounded-xl bg-blue-950/90 hover:bg-[#DC2626] text-amber-300 hover:text-white text-xs font-black uppercase tracking-wider transition-all"
+                              >
+                                <span>All Tournaments Hub</span>
+                                <ChevronRight className="w-3.5 h-3.5" />
+                              </Link>
+                            </div>
+                          )}
                         </div>
                       </div>
                     )}
@@ -437,20 +525,18 @@ export default function Navbar() {
       >
         {/* Drawer Header */}
         <div className="p-4 sm:p-5 border-b border-white/10 flex items-center justify-between bg-[#0B214A]">
-          <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
-              <img src={logo} alt="ITPI Logo" className="w-full h-full object-contain" />
-            </div>
+          <div className="flex items-center gap-3">
+            <img src={logo} alt="ITPI Logo" className="w-12 h-12 object-contain shrink-0 drop-shadow-sm" />
             <div>
               <div className="flex items-center gap-1.5">
-                <span className="font-black text-sm text-white tracking-tight leading-none uppercase">
+                <span className="font-black text-base text-white tracking-tight leading-none uppercase">
                   ITPI SPORTS <span className="text-[#DC2626]">2027</span>
                 </span>
-                <span className="text-[8px] bg-red-600 text-white font-extrabold px-1.5 py-0.5 rounded-full">
+                <span className="text-[9px] bg-red-600 text-white font-extrabold px-1.5 py-0.5 rounded-full">
                   UP Host
                 </span>
               </div>
-              <span className="text-[10px] text-slate-300 font-semibold block mt-0.5">
+              <span className="text-[11px] text-slate-300 font-semibold block mt-1">
                 Lucknow, Uttar Pradesh
               </span>
             </div>
@@ -543,14 +629,31 @@ export default function Navbar() {
                           }`}
                         >
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <div className="w-6 h-6 rounded-md bg-[#DC2626] text-white flex items-center justify-center shrink-0 shadow-xs">
-                              <SubIcon className="w-3.5 h-3.5" />
-                            </div>
-                            <span className="truncate">{sub.name}</span>
+                            {sub.image ? (
+                              <div className="w-6 h-6 rounded-md overflow-hidden shrink-0 border border-white/20 shadow-xs">
+                                <img src={sub.image} alt={sub.name} className="w-full h-full object-cover object-center" />
+                              </div>
+                            ) : (
+                              <div className="w-6 h-6 rounded-md bg-[#DC2626] text-white flex items-center justify-center shrink-0 shadow-xs">
+                                <SubIcon className="w-3.5 h-3.5" />
+                              </div>
+                            )}
+                            <span className="leading-snug">{sub.name}</span>
                           </div>
                         </Link>
                       );
                     })}
+
+                    {item.key === "tournaments" && (
+                      <Link
+                        to="/tournaments"
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold bg-blue-900/60 text-amber-300 hover:bg-[#DC2626] hover:text-white transition-all mt-1"
+                      >
+                        <span>View All Tournaments Hub</span>
+                        <ChevronRight className="w-3.5 h-3.5" />
+                      </Link>
+                    )}
                   </div>
                 )}
               </div>
