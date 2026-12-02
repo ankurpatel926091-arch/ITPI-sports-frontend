@@ -102,15 +102,15 @@ export default function LatestBlogSection() {
   };
 
   return (
-    <section id="blogs" className="py-14 sm:py-20 bg-white border-b-2 border-slate-300 relative overflow-hidden">
+    <section id="blogs" className="py-9 sm:py-12 bg-white border-b-2 border-slate-300 relative overflow-hidden">
       {/* Background Subtle Accent Circles */}
       <div className="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl" />
       <div className="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 bg-red-100/30 rounded-full blur-3xl" />
 
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 relative z-10">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-2.5 mb-10 sm:mb-14">
+        <div className="max-w-3xl mx-auto text-center space-y-2.5 mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest shadow-sm">
             <BookOpen className="w-3.5 h-3.5 text-[#DC2626]" />
             <span>News, Stories & Insights</span>
@@ -133,7 +133,7 @@ export default function LatestBlogSection() {
           {BLOG_POSTS.map((post) => (
             <article
               key={post.id}
-              className="group bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between hover:-translate-y-1"
+              className="group bg-white rounded-lg overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between hover:-translate-y-1"
             >
               {/* Image Container */}
               <div>
@@ -213,7 +213,7 @@ export default function LatestBlogSection() {
         </div>
 
         {/* Bottom Banner with Newsletter / Quick Link */}
-        <div className="mt-10 sm:mt-12 bg-white rounded-2xl p-5 sm:p-7 border border-slate-200/90 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-10 sm:mt-12 bg-white rounded-lg p-5 sm:p-7 border border-slate-200/90 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
             <h4 className="text-sm sm:text-base font-bold text-slate-900">
               Official Newsletter & Bulletin Dispatch
@@ -241,7 +241,7 @@ export default function LatestBlogSection() {
           onClick={() => setSelectedPost(null)}
         >
           <div
-            className="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 relative"
+            className="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 relative"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Image Header */}

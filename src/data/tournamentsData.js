@@ -65,10 +65,12 @@ export const TOURNAMENTS_DATA = {
       'Standard cricket spike shoes (rubber or metal as permitted by turf pitch authority) are required.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 6:00 PM', stage: 'Opening League Matches (Group Stages)' },
-      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 6:00 PM', stage: 'League Stage Clashes & Quarter-Finals' },
-      { day: 'Day 3 (10 Jan)', time: '8:00 AM – 12:30 PM', stage: 'Semi-Final 1 & Semi-Final 2' },
-      { day: 'Day 3 (10 Jan)', time: '1:30 PM – 5:00 PM', stage: 'Grand Final & Trophy Presentation' }
+      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 1:00 PM', stage: 'Opening Rounds of Cricket' },
+      { day: 'Day 1 (8 Jan)', time: '2:00 – 6:00 PM', stage: 'League & Preliminary Rounds' },
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Cricket Matches Continue' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Semi-Finals of Cricket' },
+      { day: 'Day 3 (10 Jan)', time: '1:30 – 5:00 PM', stage: 'Finals & Remaining Championship Fixtures' }
     ]
   },
 
@@ -80,42 +82,44 @@ export const TOURNAMENTS_DATA = {
     badge: 'Fast-Paced Tennis Ball',
     badgeColor: 'bg-rose-600',
     heroImage: sportCricket,
-    ballType: 'Heavy Tournament Tennis Ball',
-    format: '6-Over High-Speed Tennis Ball Format',
-    squadSize: '8 to 11 Players per Team',
+    ballType: 'Tennis Ball Tournament',
+    format: '6-Over Tennis Ball Innings Format',
+    squadSize: '15 Members (Playing XI: 11 Players)',
     dates: '8th – 10th January 2027',
     venue: 'Main Stadium / Cricket Grounds, Lucknow',
-    governingRules: 'ITPI Special Short-Format Tournament Rules',
-    matchDuration: '6 Overs per side; High-energy dynamic cricket',
-    bowlingQuota: 'Max 2 overs per bowler',
+    governingRules: 'ICC Rules with ITPI Special Directives',
+    matchDuration: '6 Overs per inning; no bowler allowed more than 2 overs',
+    bowlingQuota: 'Max 2 overs per bowler in an inning',
     tagline: 'Thrilling 6-over tennis ball cricket celebrating women planners and athletic spirit.',
-    overview: 'As per the official Championship Directives, female participants have the special privilege of participating across all games. The Women\'s Cricket Championship is organized in an exhilarating 6-over tennis ball format to maximize action, camaraderie, and spirited competition.',
+    overview: 'As per the official Championship Directives, all matches are played with tennis balls in 6-over innings. A team of total 15 members is nominated per State Chapter with a playing team of 11 players.',
     ageComposition: [
       {
-        category: 'All Age Groups (Open)',
-        count: '8–11 Players',
-        detail: 'Open to all registered female urban and regional planners representing their State Chapters. Age is no bar.'
+        category: 'Women Delegation Squad',
+        count: '15 Members (11 Playing)',
+        detail: 'Total 15 members shall be sent for the tournament; the playing team consists of 11 players. Eligible ITPI members in good standing.'
       }
     ],
     rules: [
-      'Matches are played with high-grade heavy tennis balls on curated cricket turf/mats.',
-      'Each innings consists of 6 overs per side, with strict time limits per over to ensure fast-paced action.',
-      'A maximum of 2 overs can be bowled by any single bowler.',
-      'Wide and No-Ball penalties: 1 extra run plus Free Hit awarded on front-foot no-balls.',
-      'Female participants can play in cricket and also participate in individual and team events without restriction.',
-      'Ties will be settled via a single Super-Over or sudden-death boundary countback.',
-      'Match referees and umpires maintain absolute authority for field decisions and sportsmanship.'
+      'Every match shall be held according to normal cricket rules (ICC) with ITPI Women\'s Championship conditions.',
+      'A team of total 15 members shall be sent for the tournament; the playing team consists of 11 players.',
+      'Matches shall be played with tennis ball; all matches will be of 6-over innings with no bowler allowed to bowl more than 2 overs in an inning (or as finalized by ITPI Sports Committee).',
+      'Points: Winner – 3, Loser – 0, Abandoned – 1 each.',
+      'Each Chapter team shall have a name and coloured sports dresses depicting the culture of their state and ITPI Logo.',
+      'Balls and Cricket Stumps for the matches will be provided by the Organizer/Host; teams must carry their own kit.',
+      'In case of a tie, the final decision will be through a Super-Over as per ICC rules; Umpire\'s decisions are final.'
     ],
     equipmentKit: [
-      'Team jerseys with State Chapter insignia and ITPI Logo.',
-      'Comfortable sports track wear / athletic sports kits with flat-sole sports shoes.',
-      'Match tennis balls will be provided by the Host Chapter.',
-      'Teams are encouraged to bring their own favorite bats, though standard bats will also be available.'
+      'Coloured sports dresses with State Chapter identity and ITPI Logo.',
+      'Comfortable athletic sports wear and sports shoes.',
+      'Balls and Cricket Stumps provided by Organizer/Host; teams must carry their own cricket kit.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '2:00 PM – 5:30 PM', stage: 'Round-Robin Group Fixtures' },
-      { day: 'Day 2 (9 Jan)', time: '10:00 AM – 3:00 PM', stage: 'Group Stage Eliminators & Semi-Finals' },
-      { day: 'Day 3 (10 Jan)', time: '11:00 AM – 1:00 PM', stage: 'Women\'s Championship Final' }
+      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 1:00 PM', stage: 'Opening Rounds of Cricket' },
+      { day: 'Day 1 (8 Jan)', time: '2:00 – 6:00 PM', stage: 'League & Preliminary Rounds' },
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Cricket Matches Continue' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Semi-Finals of Cricket' },
+      { day: 'Day 3 (10 Jan)', time: '1:30 – 5:00 PM', stage: 'Finals & Remaining Championship Fixtures' }
     ]
   },
 
@@ -158,9 +162,12 @@ export const TOURNAMENTS_DATA = {
       'Players must bring their own certified badminton rackets.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 6:00 PM', stage: 'Men\'s & Women\'s Preliminary Rounds' },
-      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 6:00 PM', stage: 'Quarter-Finals & Mixed Doubles' },
-      { day: 'Day 3 (10 Jan)', time: '8:30 AM – 1:00 PM', stage: 'Semi-Finals & Championship Finals' }
+      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 1:00 PM', stage: 'Opening Rounds of Badminton' },
+      { day: 'Day 1 (8 Jan)', time: '2:00 – 6:00 PM', stage: 'League & Preliminary Rounds' },
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Badminton Matches Continue' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Semi-Finals of Badminton' },
+      { day: 'Day 3 (10 Jan)', time: '1:30 – 5:00 PM', stage: 'Finals & Remaining Championship Fixtures' }
     ]
   },
 
@@ -203,9 +210,10 @@ export const TOURNAMENTS_DATA = {
       'Non-marking indoor sports shoes.'
     ],
     scheduleHighlights: [
-      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Group Matches & Singles Knockout' },
-      { day: 'Day 2 (9 Jan)', time: '2:00 PM – 6:00 PM', stage: 'Doubles & Mixed Doubles Rounds' },
-      { day: 'Day 3 (10 Jan)', time: '9:00 AM – 1:30 PM', stage: 'Semi-Finals & Grand Finals' }
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Table Tennis Competitions Commence' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League, Preliminary & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Semi-Finals of Table Tennis' },
+      { day: 'Day 3 (10 Jan)', time: '1:30 – 5:00 PM', stage: 'Finals & Remaining Championship Fixtures' }
     ]
   },
 
@@ -220,7 +228,7 @@ export const TOURNAMENTS_DATA = {
     ballType: 'Staunton Wooden Sets & DGT Digital Clocks',
     format: '6-Round Swiss League Rapid Chess',
     squadSize: 'Maximum 2 Players per State Chapter',
-    dates: '8th – 9th January 2027',
+    dates: '8th – 10th January 2027',
     venue: 'Convention Centre Chess Hall, Lucknow',
     governingRules: 'FIDE Laws of Chess (Rapid Chess Provisions)',
     matchDuration: '15 Minutes + 5 Seconds increment per move from move 1',
@@ -250,9 +258,11 @@ export const TOURNAMENTS_DATA = {
       'Quiet, air-conditioned hall setup.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 2:00 PM', stage: 'Rounds 1 & 2' },
-      { day: 'Day 1 (8 Jan)', time: '3:00 PM – 5:30 PM', stage: 'Rounds 3 & 4' },
-      { day: 'Day 2 (9 Jan)', time: '9:00 AM – 1:00 PM', stage: 'Rounds 5 & 6 (Final Rounds & Tie-Breaks)' }
+      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 1:00 PM', stage: 'Opening Rounds of Chess' },
+      { day: 'Day 1 (8 Jan)', time: '2:00 – 6:00 PM', stage: 'League & Preliminary Rounds' },
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Chess Matches Continue' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Concluding Rounds of Chess' }
     ]
   },
 
@@ -296,9 +306,12 @@ export const TOURNAMENTS_DATA = {
       'Chapter team sportswear or comfortable casuals.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '12:00 PM – 5:00 PM', stage: 'Preliminary Knockout Rounds' },
-      { day: 'Day 2 (9 Jan)', time: '10:00 AM – 4:00 PM', stage: 'Quarter-Finals & Semi-Finals' },
-      { day: 'Day 3 (10 Jan)', time: '10:00 AM – 12:30 PM', stage: 'Grand Final & Bronze Match' }
+      { day: 'Day 1 (8 Jan)', time: '11:30 AM – 1:00 PM', stage: 'Opening Rounds of Carrom' },
+      { day: 'Day 1 (8 Jan)', time: '2:00 – 6:00 PM', stage: 'League & Preliminary Rounds' },
+      { day: 'Day 2 (9 Jan)', time: '8:00 AM – 1:00 PM', stage: 'Carrom Matches Continue' },
+      { day: 'Day 2 (9 Jan)', time: '2:00 – 6:00 PM', stage: 'Continued League & Qualifying Rounds' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Semi-Finals of Carrom' },
+      { day: 'Day 3 (10 Jan)', time: '1:30 – 5:00 PM', stage: 'Finals & Remaining Championship Fixtures' }
     ]
   },
 
@@ -338,8 +351,9 @@ export const TOURNAMENTS_DATA = {
       'Players should carry their own clubs, balls, and gloves.'
     ],
     scheduleHighlights: [
-      { day: 'Day 2 (9 Jan)', time: '7:30 AM – 1:00 PM', stage: 'Round 1 Invitational Tee-Off' },
-      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Final Round & Putting Showcase' }
+      { day: 'Day 2 (9 Jan)', time: '6:30 – 7:30 AM', stage: 'Early Reporting for Golf Participants' },
+      { day: 'Day 2 (9 Jan)', time: '7:30 AM onwards', stage: 'Opening Round at the Designated Golf Course' },
+      { day: 'Day 3 (10 Jan)', time: '7:30 AM – 12:30 PM', stage: 'Championship Round of Golf' }
     ]
   },
 
@@ -354,13 +368,13 @@ export const TOURNAMENTS_DATA = {
     ballType: '32mm Natural Manila Regulation Rope',
     format: 'Inter-Chapter Power Contest (Best of 3 Pulls)',
     squadSize: '8 Active Pullers + 2 Reserves per Chapter',
-    dates: '9th January 2027 (Evening)',
+    dates: '9th January 2027 (4:00 – 5:00 PM)',
     venue: 'Main Sports Complex Lawns, Lucknow',
     governingRules: 'Tug of War International Federation (TWIF) Directives',
     matchDuration: 'Best of 3 pulls per knockout match',
     bowlingQuota: 'Open Delegation Team',
     tagline: 'Roaring cheers, sheer collective strength, and exhilarating chapter pride.',
-    overview: 'As twilight falls on Day 2, all 16 chapters gather on the main complex lawn for the high-energy Tug of War challenge. An informal event meant for maximum fellowship and laughter.',
+    overview: 'On Day 2 afternoon (4:00–5:00 PM), participating chapters gather between scheduled fixtures for the high-energy Tug of War informal activity designed for fellowship and camaraderie.',
     ageComposition: [
       {
         category: 'Mixed Delegation Squad',
@@ -381,7 +395,7 @@ export const TOURNAMENTS_DATA = {
       'Host chapter provides regulation 32mm Manila hemp rope and chalk grip.'
     ],
     scheduleHighlights: [
-      { day: 'Day 2 (9 Jan)', time: '4:00 PM – 5:00 PM', stage: 'Inter-Chapter Knockout Pulls & Grand Finale' }
+      { day: 'Day 2 (9 Jan)', time: '4:00 – 5:00 PM', stage: 'Informal Activity: Tug of War (Between Fixtures)' }
     ]
   },
 
@@ -396,7 +410,7 @@ export const TOURNAMENTS_DATA = {
     ballType: 'Official WPF Printed Grid Challenge Booklets',
     format: '45-Minute Timed Analytical Speed Contest',
     squadSize: 'Open to All Delegates & Accompanying Family',
-    dates: '9th January 2027 (Afternoon)',
+    dates: '9th January 2027 (4:00 – 5:00 PM)',
     venue: 'Convention Hall / Seminar Lounge, Lucknow',
     governingRules: 'World Puzzle Federation (WPF) Standards',
     matchDuration: 'Single 45-Minute Timed Paper Examination',
@@ -423,7 +437,7 @@ export const TOURNAMENTS_DATA = {
       'Smart casual wear.'
     ],
     scheduleHighlights: [
-      { day: 'Day 2 (9 Jan)', time: '4:00 PM – 5:00 PM', stage: 'Timed Championship & Score Auditing' }
+      { day: 'Day 2 (9 Jan)', time: '4:00 – 5:00 PM', stage: 'Informal Activity: Sudoku (Between Fixtures)' }
     ]
   },
 
@@ -438,7 +452,7 @@ export const TOURNAMENTS_DATA = {
     ballType: 'Official RFID Timing Bibs & Finisher Medals',
     format: '5K Scenic Run & Fellowship Walk with Torch Relay',
     squadSize: 'Open to All Delegates, Planners & Families',
-    dates: '8th January 2027 (10:30 AM)',
+    dates: '8th January 2027 (10:30 – 11:30 AM)',
     venue: 'Gomti Riverfront Promenade to Heritage Core, Lucknow',
     governingRules: 'AFI Mass Participation Guidelines with Chip Timing',
     matchDuration: '5.0 Kilometers Measured Scenic Course',
@@ -462,8 +476,8 @@ export const TOURNAMENTS_DATA = {
       'Race bib, timing chip, and hydration kit provided by host chapter.'
     ],
     scheduleHighlights: [
-      { day: 'Day 1 (8 Jan)', time: '10:00 AM – 10:20 AM', stage: 'Mashal Run (Ceremonial Torch Relay)' },
-      { day: 'Day 1 (8 Jan)', time: '10:30 AM – 11:30 AM', stage: '5K Heritage Run & Finisher Ceremony' }
+      { day: 'Day 1 (8 Jan)', time: '10:00 – 10:20 AM', stage: 'Mashal Run (Torch Relay) & Ceremonial Flame Lighting' },
+      { day: 'Day 1 (8 Jan)', time: '10:30 – 11:30 AM', stage: 'Marathon, Followed by Refreshments' }
     ]
   }
 };

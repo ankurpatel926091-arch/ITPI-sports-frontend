@@ -18,7 +18,7 @@ export default function PublicationsPage() {
       {/* ========================================================
           HERO BANNER
       ======================================================== */}
-      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         {/* Background Image with Rich Overlays */}
         <div className="absolute inset-0 pointer-events-none">
           <img
@@ -30,26 +30,26 @@ export default function PublicationsPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A] via-transparent to-black/30" />
         </div>
 
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm flex-wrap">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm flex-wrap">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">Publications &amp; Resources</span>
           </nav>
 
-          <div className="max-w-3xl drop-shadow-md space-y-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest shadow-md">
-              <BookOpen className="w-3.5 h-3.5" />
+          <div className="max-w-3xl drop-shadow-md space-y-2 sm:space-y-3">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#DC2626] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-md">
+              <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>Official Secretariat Documents &bull; 2027</span>
             </div>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               Publications &amp; Resources
             </h1>
             
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               The official brochure is the central guide to the 2nd ITPI National Sports Meet 2027 in Lucknow.
             </p>
           </div>
@@ -60,9 +60,9 @@ export default function PublicationsPage() {
       {/* ========================================================
           OFFICIAL BROCHURE
       ======================================================== */}
-      <section className="py-10 sm:py-16">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
-          <article className="grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl lg:grid-cols-2">
+      <section className="py-6 sm:py-9">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+          <article className="grid overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl lg:grid-cols-2">
             <div className="relative min-h-[280px] overflow-hidden bg-[#081A3A] sm:min-h-[380px] lg:min-h-[500px]">
               <img
                 src={brochureCover}
@@ -169,8 +169,8 @@ export default function PublicationsPage() {
       {/* ========================================================
           OFFICIAL SECRETARIAT ASSISTANCE BANNER
       ======================================================== */}
-      <section className="pb-16 max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
-        <div className="bg-gradient-to-br from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-blue-800">
+      <section className="pb-16 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-br from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white rounded-xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-blue-800">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-8 relative z-10">
             <div className="space-y-2 text-center lg:text-left max-w-xl">
               <span className="text-xs font-black uppercase tracking-wider text-amber-400">

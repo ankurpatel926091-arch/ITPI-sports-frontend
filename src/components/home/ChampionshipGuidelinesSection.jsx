@@ -15,7 +15,7 @@ export default function ChampionshipGuidelinesSection() {
 
   return (
     <section className="bg-slate-50 text-slate-900 py-10 sm:py-14 border-b border-slate-200">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="max-w-3xl mx-auto text-center space-y-2.5 mb-8">
@@ -41,7 +41,7 @@ export default function ChampionshipGuidelinesSection() {
             
             {/* Fee Cards Row (Side-by-side on mobile) */}
             <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
-              <div className="p-3.5 sm:p-5 rounded-xl sm:rounded-2xl bg-white border border-slate-200 shadow-xs space-y-1.5 sm:space-y-2">
+              <div className="p-3.5 sm:p-5 rounded-lg bg-white border border-slate-200 shadow-xs space-y-1.5 sm:space-y-2">
                 <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#0F3D8C]">
                   Registration Fee
                 </span>
@@ -56,7 +56,7 @@ export default function ChampionshipGuidelinesSection() {
                 </p>
               </div>
 
-              <div className="p-3.5 sm:p-5 rounded-xl sm:rounded-2xl bg-white border border-slate-200 shadow-xs space-y-1.5 sm:space-y-2">
+              <div className="p-3.5 sm:p-5 rounded-lg bg-white border border-slate-200 shadow-xs space-y-1.5 sm:space-y-2">
                 <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#DC2626]">
                   Hotel Stay
                 </span>
@@ -73,7 +73,7 @@ export default function ChampionshipGuidelinesSection() {
             </div>
 
             {/* Key Guidelines Bullet Points */}
-            <div className="p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2.5 sm:space-y-3">
+            <div className="p-4 sm:p-6 rounded-lg bg-white border border-slate-200 shadow-xs space-y-2.5 sm:space-y-3">
               <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-900">
                 Key Participation Terms
               </h4>
@@ -90,7 +90,7 @@ export default function ChampionshipGuidelinesSection() {
           </div>
 
           {/* Right Column: Bank of Baroda Account Details (Page 36 of PDF) */}
-          <div className="lg:col-span-5 rounded-xl sm:rounded-2xl bg-[#081A3A] text-white p-4 sm:p-7 space-y-3.5 sm:space-y-4 border-2 border-blue-900 shadow-xl">
+          <div className="lg:col-span-5 rounded-lg bg-[#081A3A] text-white p-4 sm:p-7 space-y-3.5 sm:space-y-4 border-2 border-blue-900 shadow-xl">
             
             <div className="flex items-center gap-3 pb-3 border-b border-blue-900/80">
               <div className="w-10 h-10 rounded-xl bg-blue-600/30 border border-blue-400/30 flex items-center justify-center text-amber-300">

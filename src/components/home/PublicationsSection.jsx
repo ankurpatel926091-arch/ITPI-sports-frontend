@@ -41,12 +41,12 @@ export default function PublicationsSection() {
   return (
     <section
       id="publications"
-      className="relative overflow-hidden border-b-2 border-slate-300 bg-white py-14 sm:py-20"
+      className="relative overflow-hidden border-b-2 border-slate-300 bg-white py-9 sm:py-12"
     >
       <div className="pointer-events-none absolute -left-24 top-10 h-64 w-64 rounded-full bg-blue-100/50 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-64 w-64 rounded-full bg-red-100/40 blur-3xl" />
 
-      <div className="relative mx-auto max-w-[1400px] px-4 sm:px-8 lg:px-14">
+      <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-3xl space-y-3 text-center sm:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-widest text-[#0F3D8C]">
             <BookOpen className="h-3.5 w-3.5 text-[#DC2626]" />
@@ -73,11 +73,11 @@ export default function PublicationsSection() {
             return (
               <article
                 key={publication.title}
-                className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:p-6"
+                className="group flex h-full flex-col rounded-lg border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:p-6"
               >
-                <div className="mb-5 flex items-start justify-between gap-3">
+                <div className="mb-3.5 flex items-start gap-3.5 sm:mb-4">
                   <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-xl border ${
+                    className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border sm:h-12 sm:w-12 ${
                       isRed
                         ? 'border-red-200 bg-red-50 text-[#DC2626]'
                         : 'border-blue-200 bg-blue-50 text-[#0F3D8C]'
@@ -85,28 +85,32 @@ export default function PublicationsSection() {
                   >
                     <Icon className="h-5 w-5" />
                   </div>
-                  <span className="font-mono text-sm font-bold text-slate-300">
+
+                  <div className="min-w-0 flex-1">
+                    <span
+                      className={`block text-[10px] font-extrabold uppercase tracking-widest ${
+                        isRed ? 'text-[#DC2626]' : 'text-[#0F3D8C]'
+                      }`}
+                    >
+                      {publication.category}
+                    </span>
+                    <h3 className="mt-0.5 text-base font-extrabold leading-snug text-slate-900 sm:text-lg">
+                      {publication.title}
+                    </h3>
+                  </div>
+
+                  <span className="shrink-0 font-mono text-xs font-bold text-slate-300 sm:text-sm">
                     0{index + 1}
                   </span>
                 </div>
 
-                <span
-                  className={`mb-2 text-[10px] font-extrabold uppercase tracking-widest ${
-                    isRed ? 'text-[#DC2626]' : 'text-[#0F3D8C]'
-                  }`}
-                >
-                  {publication.category}
-                </span>
-                <h3 className="text-base font-extrabold leading-snug text-slate-900 sm:text-lg">
-                  {publication.title}
-                </h3>
-                <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
+                <p className="flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                   {publication.description}
                 </p>
 
                 <Link
                   to={publication.to}
-                  className="mt-5 inline-flex items-center gap-2 border-t border-slate-100 pt-4 text-xs font-bold text-[#0F3D8C] transition-colors hover:text-[#DC2626] sm:text-sm"
+                  className="mt-4 inline-flex items-center gap-2 border-t border-slate-100 pt-3.5 text-xs font-bold text-[#0F3D8C] transition-colors hover:text-[#DC2626] sm:mt-5 sm:pt-4 sm:text-sm"
                 >
                   <span>View resource</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

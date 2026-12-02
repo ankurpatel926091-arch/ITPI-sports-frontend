@@ -62,7 +62,7 @@ export default function ChairmansMessagePage() {
       {/* ========================================================
           PAGE HERO / BREADCRUMB
       ======================================================== */}
-      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         {/* Cinematic Background Image Container */}
         <div className="absolute inset-0 pointer-events-none">
           <img
@@ -75,25 +75,25 @@ export default function ChairmansMessagePage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-black/15" />
         </div>
 
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">About</span>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">Chairman's Message</span>
           </nav>
 
           <div className="max-w-3xl drop-shadow-md">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-950/70 border border-red-500/40 text-amber-300 text-xs font-bold uppercase tracking-widest mb-3 backdrop-blur-xs">
-              <Award className="w-3.5 h-3.5 text-red-400" />
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-red-950/70 border border-red-500/40 text-amber-300 text-[10px] sm:text-xs font-bold uppercase tracking-widest mb-2 sm:mb-3 backdrop-blur-xs">
+              <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-red-400" />
               <span>Host Chapter Leadership Address</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               Chairman's Welcome Message
             </h1>
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               Official address by <strong>TPr. Anoop Kumar Srivastava</strong>, Chairman, ITPI Uttar Pradesh Regional Chapter, welcoming the urban planning fraternity of India to Lucknow.
             </p>
           </div>
@@ -103,17 +103,17 @@ export default function ChairmansMessagePage() {
       {/* ========================================================
           MAIN MESSAGE CONTENT SECTION
       ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="py-8 sm:py-10 bg-white border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
             
             {/* Left Column: Official Profile Card */}
             <div className="lg:col-span-5 lg:sticky lg:top-28 self-start flex flex-col items-center">
-              <div className="relative w-full max-w-[420px] rounded-3xl bg-gradient-to-b from-slate-100 to-white p-4 shadow-xl border border-slate-200 group">
+              <div className="relative w-full max-w-[420px] rounded-xl bg-gradient-to-b from-slate-100 to-white p-4 shadow-xl border border-slate-200 group">
                 
                 {/* Photo Container */}
-                <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-900 shadow-inner">
+                <div className="relative w-full aspect-square rounded-lg overflow-hidden bg-slate-900 shadow-inner">
                   <img
                     src={leaderAnoop}
                     alt="TPr. Anoop Kumar Srivastava - Chairman ITPI UPRC"
@@ -141,7 +141,7 @@ export default function ChairmansMessagePage() {
                 </div>
 
                 {/* Profile Details Card */}
-                <div className="mt-4 p-4 rounded-2xl bg-red-50/60 border border-red-200/80 space-y-2.5">
+                <div className="mt-4 p-4 rounded-lg bg-red-50/60 border border-red-200/80 space-y-2.5">
                   <div className="flex items-center justify-between text-xs font-bold text-slate-800">
                     <span className="text-slate-500">Designation:</span>
                     <span className="text-[#DC2626]">Chairman (UPRC)</span>
@@ -172,7 +172,7 @@ export default function ChairmansMessagePage() {
               </div>
 
               {/* Large Pull Quote */}
-              <div className="relative p-6 rounded-3xl bg-slate-900 text-white shadow-xl overflow-hidden">
+              <div className="relative p-6 rounded-xl bg-slate-900 text-white shadow-xl overflow-hidden">
                 <Quote className="absolute right-4 bottom-3 w-20 h-20 text-white/5 pointer-events-none" />
                 <p className="text-base sm:text-lg font-bold text-amber-300 italic leading-snug">
                   "Sports bring physical activity, renewed energy and balance into our lives. They strengthen qualities that serve us equally well in planning: teamwork, discipline, strategic thinking, and adaptability."
@@ -205,7 +205,7 @@ export default function ChairmansMessagePage() {
                 </p>
               </div>
 
-              <div className="rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50/80 via-white to-amber-50/70 p-5 sm:p-6">
+              <div className="rounded-xl border border-blue-100 bg-gradient-to-br from-blue-50/80 via-white to-amber-50/70 p-5 sm:p-6">
                 <div className="mb-4">
                   <span className="text-[10px] sm:text-xs font-extrabold uppercase tracking-widest text-[#DC2626]">
                     More from the welcome note
@@ -220,7 +220,7 @@ export default function ChairmansMessagePage() {
                     return (
                       <article
                         key={item.title}
-                        className="rounded-2xl border border-slate-200/80 bg-white/90 p-4 shadow-sm"
+                        className="rounded-lg border border-slate-200/80 bg-white/90 p-4 shadow-sm"
                       >
                         <div className="mb-2.5 flex items-center gap-2.5">
                           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#0F3D8C]">
@@ -240,7 +240,7 @@ export default function ChairmansMessagePage() {
               </div>
 
               {/* Official Sign-off Box */}
-              <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="p-5 rounded-lg bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <h4 className="font-extrabold text-slate-900 text-sm">
                     TPr. Anoop Kumar Srivastava
@@ -274,10 +274,10 @@ export default function ChairmansMessagePage() {
       {/* ========================================================
           CORE THEMES & VALUE PILLARS
       ======================================================== */}
-      <section className="py-12 sm:py-16 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="py-7 sm:py-10 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
             <span className="text-[11px] font-extrabold text-[#DC2626] uppercase tracking-widest bg-red-50 border border-red-200 px-3 py-1 rounded-full">
               Leadership Perspective
             </span>
@@ -287,20 +287,22 @@ export default function ChairmansMessagePage() {
             <div className="h-1 w-20 bg-gradient-to-r from-[#DC2626] to-[#0F3D8C] mx-auto rounded-full mt-2" />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {leadershipPoints.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-red-300 hover:shadow-md transition-all group"
+                  className="p-5 sm:p-6 rounded-lg bg-white border border-slate-200 shadow-xs hover:border-red-300 hover:shadow-md transition-all group"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-red-50 text-[#DC2626] flex items-center justify-center mb-4 group-hover:bg-[#DC2626] group-hover:text-white transition-colors">
-                    <Icon className="w-5 h-5" />
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-lg bg-red-50 text-[#DC2626] flex items-center justify-center shrink-0 group-hover:bg-[#DC2626] group-hover:text-white transition-colors">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-sm font-bold text-slate-900 leading-snug">
+                      {item.title}
+                    </h3>
                   </div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1.5 leading-snug">
-                    {item.title}
-                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed text-justify">
                     {item.desc}
                   </p>
@@ -316,7 +318,7 @@ export default function ChairmansMessagePage() {
           CALL TO ACTION FOOTER BANNER
       ======================================================== */}
       <section className="py-10 bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-lg sm:text-xl font-black text-white">
               Join Us at the 2nd ITPI National Sports Meet 2027

@@ -22,7 +22,7 @@ export default function AboutMeetSection() {
 
         {/* 3 Pillars Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          <div className="p-8 rounded-2xl bg-slate-950/70 border border-slate-800 hover:border-blue-500/40 transition-all space-y-4">
+          <div className="p-8 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-blue-500/40 transition-all space-y-4">
             <div className="w-12 h-12 rounded-xl bg-blue-600/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
               <Users className="w-6 h-6" />
             </div>
@@ -32,7 +32,7 @@ export default function AboutMeetSection() {
             </p>
           </div>
 
-          <div className="p-8 rounded-2xl bg-slate-950/70 border border-slate-800 hover:border-red-500/40 transition-all space-y-4">
+          <div className="p-8 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-red-500/40 transition-all space-y-4">
             <div className="w-12 h-12 rounded-xl bg-red-600/10 border border-red-500/20 flex items-center justify-center text-red-400">
               <Target className="w-6 h-6" />
             </div>
@@ -42,7 +42,7 @@ export default function AboutMeetSection() {
             </p>
           </div>
 
-          <div className="p-8 rounded-2xl bg-slate-950/70 border border-slate-800 hover:border-amber-500/40 transition-all space-y-4">
+          <div className="p-8 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-amber-500/40 transition-all space-y-4">
             <div className="w-12 h-12 rounded-xl bg-amber-600/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
               <Building2 className="w-6 h-6" />
             </div>
@@ -54,7 +54,7 @@ export default function AboutMeetSection() {
         </div>
 
         {/* Famous Slogan Quote Banner */}
-        <div className="relative rounded-2xl overflow-hidden p-8 sm:p-10 bg-gradient-to-r from-blue-950 via-slate-950 to-red-950 border border-slate-800 text-center">
+        <div className="relative rounded-lg overflow-hidden p-8 sm:p-10 bg-gradient-to-r from-blue-950 via-slate-950 to-red-950 border border-slate-800 text-center">
           <div className="max-w-2xl mx-auto space-y-3">
             <p className="text-2xl sm:text-3xl font-extrabold text-amber-300">
               "Muskuraiye, Aap Lucknow Mein Hain!"

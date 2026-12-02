@@ -5,9 +5,9 @@ import { ArrowRight } from 'lucide-react';
 export default function HeritageCtaSection() {
   return (
     <section className="w-full bg-white pt-2 sm:pt-3 pb-6 sm:pb-8">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Floating CTA Card in Royal Navy with Red & Blue Glows */}
-        <div className="relative rounded-2xl sm:rounded-3xl bg-[#081A3A] border-2 border-blue-900/60 p-5 sm:p-7 md:p-8 text-left sm:text-center shadow-xl overflow-hidden">
+        <div className="relative rounded-lg sm:rounded-xl bg-[#081A3A] border-2 border-blue-900/60 p-5 sm:p-7 md:p-8 text-left sm:text-center shadow-xl overflow-hidden">
           
           {/* Subtle Ambient Red on Left & Royal Blue on Right (Poster Track Theme) */}
           <div className="absolute top-0 left-0 w-72 h-72 bg-[#DC2626]/20 rounded-full blur-3xl pointer-events-none" />

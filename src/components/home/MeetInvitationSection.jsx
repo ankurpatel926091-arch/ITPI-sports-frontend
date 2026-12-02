@@ -24,12 +24,12 @@ export default function MeetInvitationSection() {
   }, []);
 
   return (
-    <section id="invitation" className="bg-white text-slate-900 py-10 sm:py-16 lg:py-20 border-b border-slate-200 relative overflow-hidden">
+    <section id="invitation" className="bg-white text-slate-900 py-6 sm:py-9 lg:py-20 border-b border-slate-200 relative overflow-hidden">
       {/* Background Soft Glows (Red & Blue) */}
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#DC2626]/5 blur-[150px] pointer-events-none rounded-full" />
       <div className="absolute bottom-10 left-0 w-[450px] h-[450px] bg-[#0F3D8C]/5 blur-[140px] pointer-events-none rounded-full" />
 
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 relative z-10">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Eyebrow */}
         <div className="mb-6 sm:mb-8 text-center sm:text-left">
@@ -42,7 +42,7 @@ export default function MeetInvitationSection() {
           
           {/* LEFT COLUMN: OFFICIAL INVITATION LETTER CARD */}
           <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative w-full max-w-[320px] sm:max-w-md bg-white p-2.5 sm:p-4 border-2 border-slate-200 shadow-xl rounded-2xl group">
+            <div className="relative w-full max-w-[320px] sm:max-w-md bg-white p-2.5 sm:p-4 border-2 border-slate-200 shadow-xl rounded-lg group">
               
               {/* Image Frame */}
               <div className="relative rounded-xl overflow-hidden bg-slate-950 border border-slate-200">

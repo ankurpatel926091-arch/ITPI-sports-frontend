@@ -161,7 +161,7 @@ export default function NationalOfficeBearersPage() {
       {/* ========================================================
           HERO BANNER
       ======================================================== */}
-      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <img
             src={officeBearersHero}
@@ -171,28 +171,28 @@ export default function NationalOfficeBearersPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#081A3A]/90 via-[#081A3A]/75 to-[#081A3A]/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-[#081A3A]/15" />
         </div>
-        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm flex-wrap">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm flex-wrap">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">Team ITPI</span>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">National Office Bearer</span>
           </nav>
 
-          <div className="max-w-3xl drop-shadow-md space-y-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest shadow-md">
-              <Landmark className="w-3.5 h-3.5" />
+          <div className="max-w-3xl drop-shadow-md space-y-2 sm:space-y-3">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#DC2626] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-md">
+              <Landmark className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>Apex National Leadership</span>
             </div>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               ITPI National Office Bearers
             </h1>
             
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               The national governance council of the Institute of Town Planners, India guiding statutory urban policies, academic rigor, and nationwide professional fraternity.
             </p>
           </div>
@@ -201,7 +201,7 @@ export default function NationalOfficeBearersPage() {
       </section>
 
       <section className="border-b border-slate-200 bg-slate-50 py-7 sm:py-10">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-8 lg:px-14">
+        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
           <div className="mb-5 text-center sm:mb-6">
             <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#DC2626]">
               ITPI at a glance
@@ -218,7 +218,7 @@ export default function NationalOfficeBearersPage() {
               return (
                 <div
                   key={item.label}
-                  className={`group relative isolate overflow-hidden rounded-2xl border bg-gradient-to-br p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5 ${tone.card}`}
+                  className={`group relative isolate overflow-hidden rounded-lg border bg-gradient-to-br p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5 ${tone.card}`}
                 >
                   <div className={`pointer-events-none absolute -right-7 -top-8 h-24 w-24 rounded-full blur-2xl ${tone.glow}`} />
                   <div className={`absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${tone.rail}`} />
@@ -246,15 +246,15 @@ export default function NationalOfficeBearersPage() {
       {/* ========================================================
           MAIN OFFICE BEARERS SHOWCASE (Strictly from Brochure Scan)
       ======================================================== */}
-      <div className="py-12 sm:py-16">
+      <div className="py-7 sm:py-10">
         <div className="max-w-[1100px] mx-auto px-4 sm:px-8">
           
           {/* Official Document Wrapper Card */}
-          <div className="bg-white rounded-3xl p-6 sm:p-10 border-2 border-slate-200 shadow-xl space-y-10">
+          <div className="bg-white rounded-xl p-6 sm:p-10 border-2 border-slate-200 shadow-xl space-y-10">
             
             {/* Top Official Banner Header */}
             <div className="text-center">
-              <div className="inline-block bg-[#0F3D8C] text-white px-8 py-3 rounded-2xl font-black uppercase tracking-wider text-base sm:text-lg shadow-md border-b-4 border-amber-400">
+              <div className="inline-block bg-[#0F3D8C] text-white px-8 py-3 rounded-lg font-black uppercase tracking-wider text-base sm:text-lg shadow-md border-b-4 border-amber-400">
                 ITPI National Office Bearer
               </div>
               <p className="text-xs sm:text-sm text-slate-500 mt-2 font-medium">
@@ -361,7 +361,7 @@ export default function NationalOfficeBearersPage() {
                   return (
                     <article
                       key={item.title}
-                      className="flex items-start gap-3 rounded-2xl border border-slate-200 bg-slate-50/80 p-4 transition-colors hover:border-blue-200 hover:bg-white"
+                      className="flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50/80 p-4 transition-colors hover:border-blue-200 hover:bg-white"
                     >
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-white text-[#0F3D8C] shadow-sm">
                         <Icon className="h-4 w-4" />
@@ -394,7 +394,7 @@ export default function NationalOfficeBearersPage() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 pt-2">
                 
                 {/* Column 1 */}
-                <div className="space-y-3 bg-slate-50/70 p-4 rounded-2xl border border-slate-100">
+                <div className="space-y-3 bg-slate-50/70 p-4 rounded-lg border border-slate-100">
                   {column1Members.map((name, idx) => (
                     <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-800 py-1.5 border-b border-slate-200/60 last:border-0 hover:text-[#0F3D8C] transition-colors">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626] shrink-0" />
@@ -404,7 +404,7 @@ export default function NationalOfficeBearersPage() {
                 </div>
 
                 {/* Column 2 */}
-                <div className="space-y-3 bg-slate-50/70 p-4 rounded-2xl border border-slate-100">
+                <div className="space-y-3 bg-slate-50/70 p-4 rounded-lg border border-slate-100">
                   {column2Members.map((name, idx) => (
                     <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-800 py-1.5 border-b border-slate-200/60 last:border-0 hover:text-[#0F3D8C] transition-colors">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626] shrink-0" />
@@ -414,7 +414,7 @@ export default function NationalOfficeBearersPage() {
                 </div>
 
                 {/* Column 3 */}
-                <div className="space-y-3 bg-slate-50/70 p-4 rounded-2xl border border-slate-100">
+                <div className="space-y-3 bg-slate-50/70 p-4 rounded-lg border border-slate-100">
                   {column3Members.map((name, idx) => (
                     <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-800 py-1.5 border-b border-slate-200/60 last:border-0 hover:text-[#0F3D8C] transition-colors">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626] shrink-0" />

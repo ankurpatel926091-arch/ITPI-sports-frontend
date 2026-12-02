@@ -100,7 +100,7 @@ export const SPORTS_LIST = [
     ageCategories: 'Open Individual Category',
     highlight: '15 Mins + 5 Secs increment per move, FIDE Rapid rules',
     badge: 'Mind Sport',
-    days: '8th – 9th Jan 2027',
+    days: '8th – 10th Jan 2027',
   },
   {
     id: 'carrom',
@@ -133,7 +133,7 @@ export const SPORTS_LIST = [
     ageCategories: 'Open Delegation Team',
     highlight: 'Best of 3 pulls, high camaraderie, filler event',
     badge: 'High Energy',
-    days: '9th Jan 2027 (Evening)',
+    days: '9th Jan 2027 (4:00 – 5:00 PM)',
   },
   {
     id: 'sudoku',
@@ -144,7 +144,7 @@ export const SPORTS_LIST = [
     ageCategories: 'Open',
     highlight: 'Accuracy & speed challenge for analytical minds',
     badge: 'Brain Teaser',
-    days: '9th Jan 2027',
+    days: '9th Jan 2027 (4:00 – 5:00 PM)',
   },
   {
     id: 'marathon',
@@ -155,7 +155,7 @@ export const SPORTS_LIST = [
     ageCategories: 'All Age Groups',
     highlight: 'Scenic route along Gomti Riverfront & Lucknow Monuments',
     badge: 'Community Pride',
-    days: '8th Jan 2027 (10:30 AM)',
+    days: '8th Jan 2027 (10:30 – 11:30 AM)',
   }
 ];
 
@@ -165,36 +165,46 @@ export const THREE_DAY_PROGRAM = [
     date: 'Friday, 8 January 2027',
     tagline: 'Welcome, Inauguration & Opening Competitions',
     schedule: [
-      { time: '6:30 – 8:00 AM', title: 'Reporting & Kit Distribution', desc: 'Registration desk, welcome kit & badge handover' },
-      { time: '9:00 – 10:00 AM', title: 'Opening Ceremony', desc: 'Contingents march-past, sports oath & meet declaration' },
-      { time: '10:00 – 10:20 AM', title: 'Mashal Run (Torch Relay)', desc: 'Ceremonial lighting of the ITPI sports flame' },
-      { time: '10:30 – 11:30 AM', title: '5K Marathon', desc: 'Scenic morning marathon followed by refreshments' },
-      { time: '11:30 AM – 6:00 PM', title: 'League Rounds', desc: 'Cricket, Chess, Carrom & Badminton opening matches' },
-      { time: '7:30 – 9:00 PM', title: 'Welcome Dinner & Fellowship', desc: 'Nawabi welcome dinner for visiting state contingents' }
+      { time: '6:30 – 8:00 AM', title: 'Registration & Kit Distribution', desc: 'Registration, reporting of contingents and distribution of participant kits' },
+      { time: '8:00 – 9:00 AM', title: 'Breakfast', desc: 'Morning breakfast as per official itinerary' },
+      { time: '9:00 – 10:00 AM', title: 'Opening Ceremony', desc: 'Welcome address, introduction of contingents, sports oath & declaration open' },
+      { time: '10:00 – 10:20 AM', title: 'Mashal Run (Torch Relay)', desc: 'Ceremonial lighting of the sports flame' },
+      { time: '10:30 – 11:30 AM', title: 'Marathon', desc: 'Followed by refreshments' },
+      { time: '11:30 AM – 1:00 PM', title: 'Opening Rounds', desc: 'Cricket, Chess, Carrom and Badminton' },
+      { time: '1:00 – 2:00 PM', title: 'Lunch', desc: 'Official fellowship lunch' },
+      { time: '2:00 – 6:00 PM', title: 'League & Preliminary Rounds', desc: 'Cricket, Chess, Carrom and Badminton' },
+      { time: '6:00 – 7:00 PM', title: 'Tea & Day Briefing', desc: 'Tea, fellowship and briefing for the following day' },
+      { time: '7:30 – 9:00 PM', title: 'Dinner', desc: 'Evening dinner for state contingents' }
     ]
   },
   {
     day: 'Day 2',
     date: 'Saturday, 9 January 2027',
-    tagline: 'Competitions, Brain Games & Awadhi Evening',
+    tagline: 'Competitions & Fellowship',
     schedule: [
-      { time: '7:30 AM onwards', title: 'Golf Tournament', desc: 'Opening round at the designated Golf Course' },
-      { time: '8:00 AM – 1:00 PM', title: 'Cricket, Chess, Badminton & Table Tennis', desc: 'Continuation of matches; TT competition commences' },
-      { time: '2:00 – 6:00 PM', title: 'Qualifying & Knockout Matches', desc: 'Quarter-finals across team and individual sports' },
-      { time: '4:00 – 5:00 PM', title: 'Tug of War & Sudoku', desc: 'High energy informal activities between fixtures' },
-      { time: '7:30 – 9:00 PM', title: 'Cultural Evening & Dinner', desc: 'Awadhi dinner & informal interaction among state chapters' }
+      { time: '6:30 – 7:30 AM', title: 'Breakfast & Golf Reporting', desc: 'Breakfast; early reporting for Golf participants' },
+      { time: '7:30 AM onwards', title: 'Golf Tournament', desc: 'Opening round at the designated golf course' },
+      { time: '8:00 AM – 1:00 PM', title: 'League Continuation & TT Start', desc: 'Cricket, Chess, Carrom and Badminton continue; Table Tennis competitions commence' },
+      { time: '1:00 – 2:00 PM', title: 'Lunch', desc: 'Official fellowship lunch' },
+      { time: '2:00 – 6:00 PM', title: 'Qualifying & Preliminary Rounds', desc: 'Continued league, preliminary and qualifying rounds across scheduled sports' },
+      { time: '4:00 – 5:00 PM', title: 'Tug of War & Sudoku', desc: 'Informal activities for participants available between fixtures' },
+      { time: '6:00 – 7:00 PM', title: 'Tea & Day 3 Fixtures', desc: 'Tea and announcement of qualifying results and Day 3 fixtures' },
+      { time: '7:30 – 9:00 PM', title: 'Dinner & Interaction', desc: 'Dinner and informal interaction among state contingents' }
     ]
   },
   {
     day: 'Day 3',
     date: 'Sunday, 10 January 2027',
-    tagline: 'Championships, Professional Meet & Grand Gala',
+    tagline: 'Championships, Professional Meet & Celebrations',
     schedule: [
-      { time: '7:30 AM – 12:30 PM', title: 'Semi-Finals & Golf Finals', desc: 'Semifinals of Cricket, Badminton, TT & Carrom; final round of Golf' },
-      { time: '1:30 – 5:00 PM', title: 'Championship Grand Finals', desc: 'Gold medal matches across Cricket, Badminton, TT and Carrom' },
-      { time: '5:30 – 6:30 PM', title: 'Professional Meet of Planners', desc: 'Inter-chapter dialogue on sports, wellness and active public spaces' },
-      { time: '6:30 – 8:00 PM', title: 'Closing Ceremony & Prize Distribution', desc: 'Medals, championship trophies, acknowledgements & vote of thanks' },
-      { time: '8:00 PM onwards', title: 'Grand Gala Dinner & Farewell', desc: 'Celebratory farewell evening & musical fellowship' }
+      { time: '6:30 – 7:30 AM', title: 'Breakfast', desc: 'Morning breakfast as per official itinerary' },
+      { time: '7:30 AM – 12:30 PM', title: 'Semi-Finals & Golf Finals', desc: 'Semifinals of Cricket, Badminton, Table Tennis and Carrom; concluding rounds of Chess and championship round of Golf' },
+      { time: '12:30 – 1:30 PM', title: 'Lunch', desc: 'Official fellowship lunch' },
+      { time: '1:30 – 5:00 PM', title: 'Championship Finals', desc: 'Finals of Cricket, Badminton, Table Tennis and Carrom; completion of remaining fixtures' },
+      { time: '5:00 – 5:30 PM', title: 'Tea & Refreshments', desc: 'Evening tea and refreshments' },
+      { time: '5:30 – 6:30 PM', title: 'Professional Meet of Planners', desc: 'Interaction across regional chapters on sports, wellness and active public spaces' },
+      { time: '6:30 – 8:00 PM', title: 'Closing Ceremony & Prize Distribution', desc: 'Presentation of medals, trophies and championship awards; vote of thanks' },
+      { time: '8:00 PM onwards', title: 'Gala Dinner & Fellowship Evening', desc: 'Grand celebratory dinner and fellowship evening' }
     ]
   }
 ];

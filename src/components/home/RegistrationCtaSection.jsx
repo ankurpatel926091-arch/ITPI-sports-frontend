@@ -41,7 +41,7 @@ export default function RegistrationCtaSection() {
   return (
     <section
       id="register"
-      className="relative py-14 sm:py-20 bg-slate-100/70 text-slate-900 border-b-2 border-slate-300 overflow-hidden"
+      className="relative py-9 sm:py-12 bg-slate-100/70 text-slate-900 border-b-2 border-slate-300 overflow-hidden"
     >
       {/* Decorative Background Elements */}
       <div className="pointer-events-none absolute top-0 left-1/4 w-72 h-72 bg-blue-100/40 rounded-full blur-3xl" />
@@ -57,10 +57,10 @@ export default function RegistrationCtaSection() {
         }}
       />
 
-      <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-3 mb-10 sm:mb-14">
+        <div className="max-w-3xl mx-auto text-center space-y-3 mb-6 sm:mb-8">
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-[11px] font-bold uppercase tracking-widest shadow-sm">
             <UserPlus className="w-3.5 h-3.5 text-[#DC2626]" />
@@ -95,7 +95,7 @@ export default function RegistrationCtaSection() {
             return (
               <div
                 key={idx}
-                className={`group relative rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-2xl transition-all duration-500 ring-1 ${accentRing} overflow-hidden flex flex-col`}
+                className={`group relative rounded-lg bg-white border border-slate-200 shadow-sm hover:shadow-2xl transition-all duration-500 ring-1 ${accentRing} overflow-hidden flex flex-col`}
               >
                 {/* Top Accent Bar */}
                 <div

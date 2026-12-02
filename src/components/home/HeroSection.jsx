@@ -32,41 +32,41 @@ export default function HeroSection() {
       {/* Responsive overlays: Soft readable scrim on mobile, natural glow on desktop */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/30 sm:from-black/45 sm:to-black/20 pointer-events-none" />
       {/* Mobile bottom dark gradient so text placed at bottom has high contrast without hiding mascot's head */}
-      <div className="absolute inset-x-0 bottom-0 h-[68%] bg-gradient-to-t from-[#081A3A] via-[#081A3A]/85 to-transparent sm:hidden pointer-events-none" />
+      <div className="absolute inset-x-0 bottom-0 h-[65%] bg-gradient-to-t from-[#081A3A] via-[#081A3A]/85 to-transparent sm:hidden pointer-events-none" />
 
       {/* ========================================================
           2. HERO CONTENT (CLEANLY SCALED FOR MOBILE & DESKTOP)
       ======================================================== */}
-      <div className="relative z-10 w-full max-w-[1300px] mx-auto lg:mx-0 lg:ml-[3.5vw] px-3.5 sm:px-6 lg:px-8 text-center lg:text-left flex flex-col justify-end items-center lg:justify-center lg:items-start lg:w-[48%] lg:max-w-[620px] pt-20 pb-5 sm:py-8 mt-auto lg:my-auto">
+      <div className="relative z-10 w-full max-w-[1300px] mx-auto lg:mx-0 lg:ml-[3.5vw] px-4 sm:px-6 lg:px-8 text-center lg:text-left flex flex-col justify-end items-center lg:justify-center lg:items-start lg:w-[48%] lg:max-w-[620px] pt-20 pb-6 sm:py-8 mt-auto lg:my-auto">
         
-        {/* Top Eyebrow Badge (Compact on mobile) */}
-        <div className="inline-flex items-center px-3 sm:px-4 py-0.5 sm:py-1.5 rounded-full bg-black/60 border border-white/25 backdrop-blur-md text-white text-[9px] xs:text-[10px] sm:text-xs font-bold uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-2 sm:mb-4 shadow-md max-w-full">
-          <span className="hidden sm:inline">Institute of Town Planners, India • UP Lucknow Chapter</span>
-          <span className="sm:hidden font-semibold">ITPI • UP Regional Chapter</span>
+        {/* Top Eyebrow Badge (Desktop only so mobile stays clean with larger fonts) */}
+        <div className="hidden sm:inline-flex items-center px-4 py-1.5 rounded-full bg-black/60 border border-white/25 backdrop-blur-md text-white text-xs font-bold uppercase tracking-[0.18em] mb-4 shadow-md max-w-full">
+          <span>Institute of Town Planners, India • UP Lucknow Chapter</span>
         </div>
 
         {/* Sub-label */}
-        <span className="block text-amber-300 font-extrabold tracking-[0.14em] sm:tracking-[0.2em] uppercase text-[9px] xs:text-[10px] sm:text-xs font-sans mb-2 sm:mb-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">
-          SECOND ITPI NATIONAL SPORTS MEET 2027
+        <span className="block text-amber-300 font-extrabold tracking-[0.14em] sm:tracking-[0.2em] uppercase text-[11px] xs:text-xs font-sans mb-2 sm:mb-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">
+          <span className="sm:hidden">ITPI NATIONAL SPORTS MEET 2027</span>
+          <span className="hidden sm:inline">SECOND ITPI NATIONAL SPORTS MEET 2027</span>
         </span>
 
-        {/* Main Hero Headline (Comfortable font scale for phones) */}
-        <h1 className="font-sans tracking-tight leading-[1.2] sm:leading-[1.18] text-white max-w-[620px] drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] px-1">
-          <span className="block text-[17px] xs:text-[20px] sm:text-3xl md:text-4xl lg:text-[48px] font-black sm:whitespace-nowrap">
+        {/* Main Hero Headline (Larger & bolder on phone view) */}
+        <h1 className="font-sans tracking-tight leading-[1.15] sm:leading-[1.18] text-white max-w-[620px] drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] px-1">
+          <span className="block text-[24px] xs:text-[27px] sm:text-3xl md:text-4xl lg:text-[48px] font-black sm:whitespace-nowrap">
             Uniting Urban Planners Across India,
           </span>
-          <span className="block mt-1.5 sm:mt-3 text-[12px] xs:text-[14px] sm:text-xl md:text-[24px] lg:text-[27px] xl:text-[30px] font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-200 to-amber-100 sm:whitespace-nowrap drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
-            Celebrating Athletic Excellence & Heritage
+          <span className="block mt-1.5 sm:mt-3 text-[16px] xs:text-[18px] sm:text-xl md:text-[24px] lg:text-[27px] xl:text-[30px] font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-200 to-amber-100 sm:whitespace-nowrap drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
+            <span className="hidden sm:inline">Celebrating </span>Athletic Excellence &amp; Heritage
           </span>
         </h1>
 
-        {/* Date & Location: Scaled for phone screens */}
-        <div className="mt-3.5 sm:mt-6">
+        {/* Date & Location: Larger readable text on phone screens */}
+        <div className="mt-4 sm:mt-6">
           {/* Mobile Single Combined Pill */}
-          <div className="sm:hidden inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/60 border border-white/30 backdrop-blur-md text-white text-[10px] font-medium shadow-md">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-3 h-3 text-amber-400 shrink-0" />
-              <span>8th–10th Jan 2027</span>
+          <div className="sm:hidden inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/65 border border-white/30 backdrop-blur-md text-white text-xs font-semibold shadow-md">
+            <div className="flex items-center gap-1.5">
+              <Calendar className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+              <span>8–10 Jan 2027</span>
             </div>
             <span className="text-white/40">•</span>
             <a
@@ -76,7 +76,7 @@ export default function HeroSection() {
               className="flex items-center gap-1 hover:text-amber-300 transition-colors"
               aria-label="View Lucknow on Google Maps"
             >
-              <MapPin className="w-3 h-3 text-[#DC2626] shrink-0" />
+              <MapPin className="w-3.5 h-3.5 text-[#DC2626] shrink-0" />
               <span>Lucknow, UP</span>
             </a>
           </div>
@@ -100,14 +100,14 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Action CTA Buttons (Properly Scaled Single Line Side-by-Side) */}
+        {/* Action CTA Buttons */}
         <div className="mt-4 sm:mt-7 flex flex-row flex-nowrap items-center justify-center lg:justify-start gap-2 sm:gap-4 w-full">
           <Link
             to="/register"
-            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 bg-gradient-to-r from-[#DC2626] to-[#B70D2B] hover:from-red-600 hover:to-red-700 text-white font-extrabold text-[10px] xs:text-[11px] sm:text-sm uppercase tracking-wider px-3 xs:px-4 sm:px-8 py-2 sm:py-3.5 rounded-full shadow-xl shadow-black/80 hover:shadow-red-600/50 hover:-translate-y-0.5 transition-all text-center whitespace-nowrap shrink-0"
+            className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#DC2626] to-[#B70D2B] hover:from-red-600 hover:to-red-700 text-white font-extrabold text-xs xs:text-[13px] sm:text-sm uppercase tracking-wider px-5 sm:px-8 py-2.5 sm:py-3.5 rounded-full shadow-xl shadow-black/80 hover:shadow-red-600/50 hover:-translate-y-0.5 transition-all text-center whitespace-nowrap shrink-0"
           >
             <span>Register State Contingent</span>
-            <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" />
+            <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
           </Link>
 
         </div>

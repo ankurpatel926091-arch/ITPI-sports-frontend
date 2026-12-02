@@ -148,13 +148,13 @@ export default function ContactPage() {
   ];
 
   return (
-    <div className="py-10 sm:py-16 bg-slate-50 text-slate-900">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <div className="py-6 sm:py-9 bg-slate-50 text-slate-900">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* ========================================================
             1. PAGE HEADER
         ======================================================== */}
-        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-4">
+        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-100 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest">
             <Mail className="w-3.5 h-3.5 text-[#DC2626]" />
             <span>Official Organizing Secretariat Desk</span>
@@ -174,10 +174,10 @@ export default function ContactPage() {
         {/* ========================================================
             2. MAIN 2-COLUMN SECTION: FORM (LEFT) & INFO CARDS (RIGHT)
         ======================================================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start mb-16">
           
           {/* LEFT COLUMN: INTERACTIVE CONTACT FORM (7 cols) */}
-          <div className="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-10">
+          <div className="lg:col-span-7 bg-white rounded-xl border border-slate-200 shadow-md p-6 sm:p-10">
             
             {submitted ? (
               <div className="py-10 text-center space-y-5">
@@ -197,7 +197,7 @@ export default function ContactPage() {
                   </p>
                 </div>
 
-                <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 max-w-sm mx-auto text-left text-xs space-y-1">
+                <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 max-w-sm mx-auto text-left text-xs space-y-1">
                   <div><strong>Topic:</strong> {formData.queryTopic}</div>
                   <div><strong>Email:</strong> {formData.email}</div>
                   {formData.phone && <div><strong>Phone:</strong> {formData.phone}</div>}
@@ -397,9 +397,9 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-6">
             
             {/* 1. Office Location Card */}
-            <div className="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4">
+            <div className="p-6 rounded-xl bg-white border border-slate-200 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-2xl bg-red-100 text-[#DC2626] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-lg bg-red-100 text-[#DC2626] flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
@@ -428,7 +428,7 @@ export default function ContactPage() {
             </div>
 
             {/* 2. Direct Channels (Email & Phone) */}
-            <div className="p-6 rounded-3xl bg-gradient-to-br from-[#081A3A] to-[#0F3D8C] text-white shadow-md space-y-5">
+            <div className="p-6 rounded-xl bg-gradient-to-br from-[#081A3A] to-[#0F3D8C] text-white shadow-md space-y-5">
               <div className="border-b border-white/10 pb-4">
                 <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300 block">
                   Official Channels
@@ -481,7 +481,7 @@ export default function ContactPage() {
             </div>
 
             {/* 3. Event Dates & Host Banner */}
-            <div className="p-5 rounded-2xl bg-amber-50 border border-amber-200/80 text-xs text-amber-950 flex items-center gap-3">
+            <div className="p-5 rounded-lg bg-amber-50 border border-amber-200/80 text-xs text-amber-950 flex items-center gap-3">
               <Calendar className="w-5 h-5 text-amber-700 shrink-0" />
               <div>
                 <strong>Second ITPI National Sports Meet 2027</strong>
@@ -497,7 +497,7 @@ export default function ContactPage() {
             3. FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION)
         ======================================================== */}
         
-<div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-white via-slate-50 to-blue-50/60 border border-slate-200/80 shadow-xl shadow-slate-200/40 p-6 sm:p-10 lg:p-12 mb-10">
+<div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-white via-slate-50 to-blue-50/60 border border-slate-200/80 shadow-xl shadow-slate-200/40 p-6 sm:p-10 lg:p-12 mb-10">
 
   {/* Decorative Background */}
   <div className="absolute -top-20 -right-20 w-64 h-64 bg-blue-100/40 rounded-full blur-3xl pointer-events-none" />
@@ -530,7 +530,7 @@ export default function ContactPage() {
       return (
         <div
           key={fIdx}
-          className={`group rounded-2xl border transition-all duration-300 overflow-hidden ${
+          className={`group rounded-lg border transition-all duration-300 overflow-hidden ${
             isOpen
               ? "bg-white border-blue-200 shadow-lg shadow-blue-900/5"
               : "bg-white/80 border-slate-200 hover:border-blue-200 hover:shadow-md"

@@ -272,11 +272,11 @@ export default function GalleryPage() {
   };
 
   return (
-    <div className="py-10 sm:py-16 bg-slate-50 text-slate-900 min-h-screen">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <div className="py-6 sm:py-9 bg-slate-50 text-slate-900 min-h-screen">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Page Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest shadow-sm">
             <Camera className="w-3.5 h-3.5 text-[#DC2626]" />
             <span>Official Media & Moments</span>
@@ -350,7 +350,7 @@ export default function GalleryPage() {
 
         {/* Empty state fallback */}
         {filteredItems.length === 0 && (
-          <div className="text-center py-16 bg-white rounded-2xl border border-slate-200">
+          <div className="text-center py-16 bg-white rounded-lg border border-slate-200">
             <Camera className="w-12 h-12 text-slate-300 mx-auto mb-3" />
             <h3 className="text-base font-bold text-slate-700">No photos in this category</h3>
             <p className="text-xs text-slate-500 mt-1">Please select another category above.</p>
@@ -358,7 +358,7 @@ export default function GalleryPage() {
         )}
 
         {/* Bottom CTA Banner */}
-        <div className="mt-14 sm:mt-18 rounded-3xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="mt-14 sm:mt-18 rounded-xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-2 text-left">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-300 block">
               Media & Press Inquiries

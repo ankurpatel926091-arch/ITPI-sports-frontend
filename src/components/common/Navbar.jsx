@@ -243,7 +243,7 @@ export default function Navbar() {
           1. TOP INFO BAR (Scrolls off naturally with page — NOT sticky)
       ======================================================== */}
       <div id="home" className="w-full bg-white border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex flex-col md:flex-row items-stretch justify-between text-xs">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-stretch justify-between text-xs">
           {/* Left info items */}
           <div className="flex flex-wrap items-center gap-3 sm:gap-6 py-1.5 text-slate-700 text-xs font-medium">
             <a
@@ -294,7 +294,7 @@ export default function Navbar() {
       >
         {/* MIDDLE BRANDING BAR */}
         <div className="bg-white border-b border-slate-200 py-1 sm:py-1.5">
-          <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex items-center justify-between gap-2 sm:gap-4">
+          <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2 sm:gap-4">
             {/* Logo & Institute Branding */}
             <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3.5 group">
               <img
@@ -351,7 +351,7 @@ export default function Navbar() {
 
         {/* NAVIGATION BAR WITH DROPDOWNS (Navy Blue with Red Border) */}
         <div className="w-full bg-[#081A3A] border-b-2 border-[#DC2626]">
-          <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex items-center justify-between">
+          <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
             {/* Desktop Navigation Links with Dropdown Menus */}
             <nav className="hidden lg:flex items-center gap-1">
               {navMenuItems.map((item) => {
@@ -420,7 +420,7 @@ export default function Navbar() {
                             : item.key === "team"
                             ? "w-80 p-2"
                             : "w-64 p-2"
-                        } bg-[#081A3A] border border-blue-900/80 rounded-b-2xl shadow-2xl z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150`}
+                        } bg-[#081A3A] border border-blue-900/80 rounded-b-lg shadow-2xl z-50 backdrop-blur-md animate-in fade-in slide-in-from-top-1 duration-150`}
                         onMouseEnter={() => handleMouseEnter(item.key)}
                         onMouseLeave={handleMouseLeave}
                       >

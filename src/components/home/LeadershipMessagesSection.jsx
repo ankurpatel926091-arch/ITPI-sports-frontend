@@ -39,7 +39,7 @@ export default function LeadershipMessagesSection() {
   ];
 
   return (
-    <section className="relative bg-white text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300 overflow-hidden">
+    <section className="relative bg-white text-slate-900 py-9 sm:py-12 border-b-2 border-slate-300 overflow-hidden">
       {/* Decorative background blurs */}
       <div className="pointer-events-none absolute top-0 left-1/4 w-80 h-80 bg-blue-100/35 rounded-full blur-3xl" />
       <div className="pointer-events-none absolute bottom-0 right-1/4 w-96 h-96 bg-red-100/25 rounded-full blur-3xl" />
@@ -57,7 +57,7 @@ export default function LeadershipMessagesSection() {
       <div className="relative max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-10">
 
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-3 mb-10 sm:mb-14">
+        <div className="max-w-3xl mx-auto text-center space-y-3 mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-[11px] font-bold uppercase tracking-widest shadow-sm">
             <Building2 className="w-3.5 h-3.5 text-[#0F3D8C]" />
             <span>Leadership Desk</span>
@@ -83,7 +83,7 @@ export default function LeadershipMessagesSection() {
             return (
               <div
                 key={idx}
-                className={`group relative rounded-3xl bg-white border border-slate-200 shadow-md hover:shadow-2xl transition-all duration-500 ring-1 ${leader.ringColor} overflow-hidden flex flex-col justify-between`}
+                className={`group relative rounded-xl bg-white border border-slate-200 shadow-md hover:shadow-2xl transition-all duration-500 ring-1 ${leader.ringColor} overflow-hidden flex flex-col justify-between`}
               >
                 {/* Top Colored Accent Stripe */}
                 <div
@@ -99,7 +99,7 @@ export default function LeadershipMessagesSection() {
                   <div className="flex items-center sm:items-start gap-3 sm:gap-5">
                     {/* Portrait Photo Container */}
                     <div className="relative shrink-0">
-                      <div className={`w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-xl sm:rounded-2xl overflow-hidden border-2 border-white shadow-lg ring-2 ${leader.ringColor} bg-slate-900`}>
+                      <div className={`w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-lg overflow-hidden border-2 border-white shadow-lg ring-2 ${leader.ringColor} bg-slate-900`}>
                         <img
                           src={leader.photo}
                           alt={leader.name}
@@ -142,7 +142,7 @@ export default function LeadershipMessagesSection() {
 
                   {/* Highlight Quote Block */}
                   <div
-                    className={`relative p-4 sm:p-5 rounded-2xl bg-gradient-to-br ${leader.lightGradient} border border-slate-200/80 shadow-sm`}
+                    className={`relative p-4 sm:p-5 rounded-lg bg-gradient-to-br ${leader.lightGradient} border border-slate-200/80 shadow-sm`}
                   >
                     <Quote
                       className="absolute -top-3 right-4 w-7 h-7 p-1 rounded-full bg-white border border-slate-200 shadow-sm opacity-80"

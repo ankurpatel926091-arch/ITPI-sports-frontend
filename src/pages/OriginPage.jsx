@@ -68,7 +68,7 @@ export default function OriginPage() {
       {/* ========================================================
           PAGE HERO / BREADCRUMB HEADER
       ======================================================== */}
-      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         {/* Cinematic Background Image Container */}
         <div className="absolute inset-0 pointer-events-none">
           <img
@@ -81,25 +81,25 @@ export default function OriginPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-black/15" />
         </div>
 
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">About</span>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">Origin of ITPI</span>
           </nav>
 
           <div className="max-w-3xl drop-shadow-md">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-900/70 border border-blue-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest mb-3 backdrop-blur-xs">
-              <Landmark className="w-3.5 h-3.5 text-amber-400" />
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-blue-900/70 border border-blue-400/40 text-amber-300 text-[10px] sm:text-xs font-bold uppercase tracking-widest mb-2 sm:mb-3 backdrop-blur-xs">
+              <Landmark className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400" />
               <span>Institutional History &amp; Legacy</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               Origin of Institute of Town Planners, India
             </h1>
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               From a visionary assembly of six town planners in 1947 to India’s apex national statutory institution guiding the spatial transformation of a billion people.
             </p>
           </div>
@@ -109,16 +109,16 @@ export default function OriginPage() {
       {/* ========================================================
           MAIN ORIGIN STORY & HISTORIC BUILDING SECTION
       ======================================================== */}
-      <section className="relative py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="relative py-8 sm:py-10 bg-white border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-center">
             
             {/* Left Column: HQ Image Card */}
             <div className="lg:col-span-5 flex flex-col items-center">
-              <div className="relative w-full max-w-[440px] rounded-3xl bg-gradient-to-b from-slate-100 to-white p-3.5 sm:p-4 shadow-xl border border-slate-200 group">
+              <div className="relative w-full max-w-[440px] rounded-xl bg-gradient-to-b from-slate-100 to-white p-3.5 sm:p-4 shadow-xl border border-slate-200 group">
                 
-                <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-slate-900 shadow-inner">
+                <div className="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-slate-900 shadow-inner">
                   <img
                     src={itpiHqImg}
                     alt="ITPI National Headquarters, New Delhi"
@@ -200,7 +200,7 @@ export default function OriginPage() {
               </div>
 
               {/* Highlight Callout Box: Sports Meet & Fellowship Connection */}
-              <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-blue-50/80 via-slate-50 to-red-50/60 border-l-4 border-l-[#0F3D8C] border border-slate-200">
+              <div className="p-4 sm:p-5 rounded-lg bg-gradient-to-r from-blue-50/80 via-slate-50 to-red-50/60 border-l-4 border-l-[#0F3D8C] border border-slate-200">
                 <div className="flex items-start gap-3">
                   <div className="w-9 h-9 rounded-xl bg-[#0F3D8C] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
                     <Award className="w-4 h-4 text-amber-300" />
@@ -226,10 +226,10 @@ export default function OriginPage() {
       {/* ========================================================
           HISTORICAL MILESTONES TIMELINE
       ======================================================== */}
-      <section className="py-12 sm:py-16 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="py-7 sm:py-10 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
             <span className="text-[11px] font-extrabold text-[#DC2626] uppercase tracking-widest bg-red-50 border border-red-200 px-3 py-1 rounded-full">
               Chronology of Growth
             </span>
@@ -243,7 +243,7 @@ export default function OriginPage() {
             {milestones.map((item, idx) => (
               <div
                 key={idx}
-                className={`relative rounded-2xl p-5 border transition-all duration-300 hover:shadow-lg ${
+                className={`relative rounded-lg p-5 border transition-all duration-300 hover:shadow-lg ${
                   item.highlight
                     ? 'bg-white border-[#0F3D8C]/40 shadow-sm ring-1 ring-[#0F3D8C]/20'
                     : 'bg-white border-slate-200'
@@ -275,10 +275,10 @@ export default function OriginPage() {
       {/* ========================================================
           INSTITUTIONAL OBJECTIVES & CORE PILLARS
       ======================================================== */}
-      <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="py-7 sm:py-10 bg-white border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
             <span className="text-[11px] font-extrabold text-[#0F3D8C] uppercase tracking-widest bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
               Charter Objectives
             </span>
@@ -290,20 +290,22 @@ export default function OriginPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {objectives.map((obj, i) => {
               const Icon = obj.icon;
               return (
                 <div
                   key={i}
-                  className="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-blue-300 hover:bg-white hover:shadow-md transition-all group"
+                  className="p-5 sm:p-6 rounded-lg bg-slate-50 border border-slate-200/90 hover:border-blue-300 hover:bg-white hover:shadow-md transition-all group"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-blue-100 text-[#0F3D8C] flex items-center justify-center mb-4 group-hover:bg-[#0F3D8C] group-hover:text-white transition-colors">
-                    <Icon className="w-5 h-5" />
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-lg bg-blue-100 text-[#0F3D8C] flex items-center justify-center shrink-0 group-hover:bg-[#0F3D8C] group-hover:text-white transition-colors">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-sm font-bold text-slate-900 leading-snug">
+                      {obj.title}
+                    </h3>
                   </div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1.5 leading-snug">
-                    {obj.title}
-                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed text-justify">
                     {obj.desc}
                   </p>
@@ -319,7 +321,7 @@ export default function OriginPage() {
           QUICK NAVIGATION TO LEADERSHIP & MEET
       ======================================================== */}
       <section className="py-10 bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-lg sm:text-xl font-black text-white">
               Explore Leadership Addresses &amp; Sports Meet 2027

@@ -5,6 +5,7 @@ import Footer from './components/common/Footer';
 import FloatingPills from './components/common/FloatingPills';
 import ScrollToTop from './components/common/ScrollToTop';
 import ScrollToTopBar from './components/common/ScrollToTopBar';
+import PageTransition from './components/common/PageTransition';
 
 // Pages
 import HomePage from './pages/HomePage';
@@ -37,51 +38,53 @@ export default function App() {
 
         {/* Dynamic Route Pages */}
         <main className="flex-1">
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            
-            {/* About ITPI & Leadership Routes */}
-            <Route path="/about/origin" element={<OriginPage />} />
-            <Route path="/origin" element={<OriginPage />} />
-            <Route path="/about/chairmans-message" element={<ChairmansMessagePage />} />
-            <Route path="/chairmans-message" element={<ChairmansMessagePage />} />
-            <Route path="/about/secretarys-message" element={<SecretarysMessagePage />} />
-            <Route path="/secretarys-message" element={<SecretarysMessagePage />} />
+          <PageTransition>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              
+              {/* About ITPI & Leadership Routes */}
+              <Route path="/about/origin" element={<OriginPage />} />
+              <Route path="/origin" element={<OriginPage />} />
+              <Route path="/about/chairmans-message" element={<ChairmansMessagePage />} />
+              <Route path="/chairmans-message" element={<ChairmansMessagePage />} />
+              <Route path="/about/secretarys-message" element={<SecretarysMessagePage />} />
+              <Route path="/secretarys-message" element={<SecretarysMessagePage />} />
 
-            
-            {/* Team ITPI Routes */}
-            <Route path="/team-itpi/national-office-bearers" element={<NationalOfficeBearersPage />} />
-            <Route path="/team/national-office-bearers" element={<NationalOfficeBearersPage />} />
-            <Route path="/national-office-bearers" element={<NationalOfficeBearersPage />} />
-            <Route path="/team-itpi/national-sports-committee" element={<NationalSportsCommitteePage />} />
-            <Route path="/team/national-sports-committee" element={<NationalSportsCommitteePage />} />
-            <Route path="/national-sports-committee" element={<NationalSportsCommitteePage />} />
-            <Route path="/team-itpi/organising-committee-uprc" element={<OrganisingCommitteePage />} />
-            <Route path="/team/organising-committee" element={<OrganisingCommitteePage />} />
-            <Route path="/organising-committee" element={<OrganisingCommitteePage />} />
-            <Route path="/team-itpi" element={<NationalOfficeBearersPage />} />
-            <Route path="/team" element={<NationalOfficeBearersPage />} />
+              
+              {/* Team ITPI Routes */}
+              <Route path="/team-itpi/national-office-bearers" element={<NationalOfficeBearersPage />} />
+              <Route path="/team/national-office-bearers" element={<NationalOfficeBearersPage />} />
+              <Route path="/national-office-bearers" element={<NationalOfficeBearersPage />} />
+              <Route path="/team-itpi/national-sports-committee" element={<NationalSportsCommitteePage />} />
+              <Route path="/team/national-sports-committee" element={<NationalSportsCommitteePage />} />
+              <Route path="/national-sports-committee" element={<NationalSportsCommitteePage />} />
+              <Route path="/team-itpi/organising-committee-uprc" element={<OrganisingCommitteePage />} />
+              <Route path="/team/organising-committee" element={<OrganisingCommitteePage />} />
+              <Route path="/organising-committee" element={<OrganisingCommitteePage />} />
+              <Route path="/team-itpi" element={<NationalOfficeBearersPage />} />
+              <Route path="/team" element={<NationalOfficeBearersPage />} />
 
-            {/* Tournaments Hub & Dedicated Sport Pages */}
-            <Route path="/tournaments" element={<TournamentsHubPage />} />
-            <Route path="/tournaments/:sportId" element={<TournamentDetailPage />} />
-            <Route path="/sports" element={<TournamentsHubPage />} />
-            <Route path="/sports-rules" element={<SportsRulesPage />} />
-            <Route path="/sports/rules" element={<SportsRulesPage />} />
-            <Route path="/experience-lucknow" element={<LucknowGuidePage />} />
-            <Route path="/experience_lucknow" element={<LucknowGuidePage />} />
-            <Route path="/contingents" element={<ContingentsPage />} />
-            <Route path="/state-contingents" element={<ContingentsPage />} />
-            <Route path="/timeline" element={<TimelinePage />} />
-            <Route path="/register" element={<RegistrationPage />} />
-            <Route path="/guidelines" element={<GuidelinesPage />} />
-            <Route path="/gallery" element={<GalleryPage />} />
-            <Route path="/photos" element={<GalleryPage />} />
-            <Route path="/publications" element={<PublicationsPage />} />
-            <Route path="/resources" element={<PublicationsPage />} />
-            <Route path="/contact" element={<ContactPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
+              {/* Tournaments Hub & Dedicated Sport Pages */}
+              <Route path="/tournaments" element={<TournamentsHubPage />} />
+              <Route path="/tournaments/:sportId" element={<TournamentDetailPage />} />
+              <Route path="/sports" element={<TournamentsHubPage />} />
+              <Route path="/sports-rules" element={<SportsRulesPage />} />
+              <Route path="/sports/rules" element={<SportsRulesPage />} />
+              <Route path="/experience-lucknow" element={<LucknowGuidePage />} />
+              <Route path="/experience_lucknow" element={<LucknowGuidePage />} />
+              <Route path="/contingents" element={<ContingentsPage />} />
+              <Route path="/state-contingents" element={<ContingentsPage />} />
+              <Route path="/timeline" element={<TimelinePage />} />
+              <Route path="/register" element={<RegistrationPage />} />
+              <Route path="/guidelines" element={<GuidelinesPage />} />
+              <Route path="/gallery" element={<GalleryPage />} />
+              <Route path="/photos" element={<GalleryPage />} />
+              <Route path="/publications" element={<PublicationsPage />} />
+              <Route path="/resources" element={<PublicationsPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </PageTransition>
         </main>
 
         {/* Persistent Footer */}

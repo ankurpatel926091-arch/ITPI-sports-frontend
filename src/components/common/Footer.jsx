@@ -14,7 +14,7 @@ export default function Footer() {
       {/* ========================================================
           MAIN 4-COLUMN FOOTER CONTAINER
       ======================================================== */}
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 py-7 sm:py-9">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-x-12 xl:gap-x-14">
 
           {/* COLUMN 1: IDENTITY & HISTORY */}
@@ -58,11 +58,8 @@ export default function Footer() {
               <li><Link to="/about/chairmans-message" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Chairman's Message</span></Link></li>
               <li><Link to="/about/secretarys-message" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Secretary's Message</span></Link></li>
               <li><Link to="/guidelines" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Championship Guidelines</span></Link></li>
-              <li><Link to="/tournaments" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Tournaments Hub</span></Link></li>
               <li><Link to="/publications" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Publications &amp; Resources</span></Link></li>
-              <li><Link to="/experience-lucknow" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Experience Lucknow</span></Link></li>
               <li><Link to="/team-itpi/national-office-bearers" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Team ITPI Leadership</span></Link></li>
-              <li><Link to="/contingents" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>State Contingents</span></Link></li>
               <li><Link to="/gallery" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Photo Gallery</span></Link></li>
               <li><Link to="/contact" className="hover:text-amber-300 transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-slate-500" /><span>Contact Secretariat</span></Link></li>
               <li><Link to="/register" className="hover:text-[#DC2626] font-bold transition-colors flex items-center gap-1.5"><ChevronRight className="w-3.5 h-3.5 text-[#DC2626]" /><span className="text-white hover:text-[#DC2626]">Register Team</span></Link></li>
@@ -169,7 +166,7 @@ export default function Footer() {
           BOTTOM COPYRIGHT & CREDITS BAR
       ======================================================== */}
       <div className="border-t border-blue-900/80 bg-gradient-to-r from-[#081A3A] via-[#0B2446] to-[#123B70] py-3 text-xs text-slate-400">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
           <p className="text-center md:text-left">
             &copy; 2027 <strong>Institute of Town Planners, India (ITPI UP Chapter)</strong>. All Rights Reserved.
           </p>

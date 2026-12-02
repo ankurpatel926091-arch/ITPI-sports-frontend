@@ -241,8 +241,8 @@ export default function RegistrationSection() {
   };
 
   return (
-    <section id="register" className="bg-slate-50 text-slate-900 py-10 sm:py-16 border-b border-slate-200">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <section id="register" className="bg-slate-50 text-slate-900 py-6 sm:py-9 border-b border-slate-200">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-2.5">
@@ -295,7 +295,7 @@ export default function RegistrationSection() {
         </div>
 
         {submitted ? (
-          <div className="p-8 sm:p-12 rounded-2xl bg-white border-2 border-emerald-500 shadow-xl text-center space-y-6 max-w-2xl mx-auto">
+          <div className="p-8 sm:p-12 rounded-lg bg-white border-2 border-emerald-500 shadow-xl text-center space-y-6 max-w-2xl mx-auto">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-sm">
               <CheckCircle className="w-8 h-8" />
             </div>
@@ -331,7 +331,7 @@ export default function RegistrationSection() {
             </div>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} noValidate className="p-5 sm:p-10 rounded-2xl bg-white border border-slate-200 shadow-xl space-y-6 sm:space-y-8 max-w-5xl mx-auto">
+          <form onSubmit={handleSubmit} noValidate className="p-5 sm:p-10 rounded-lg bg-white border border-slate-200 shadow-xl space-y-6 sm:space-y-8 max-w-5xl mx-auto">
             
             {/* ========================================================
                 OPTION 1: STATE CHAPTER NOMINATION (CLEAN BACKEND SCHEMA)

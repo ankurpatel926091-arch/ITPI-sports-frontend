@@ -29,7 +29,7 @@ export default function EventOverviewSection() {
 
   return (
     <section id="invitation" className="bg-white text-slate-900 py-10 sm:py-14 border-b border-slate-200">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Header */}
         <div className="max-w-3xl mx-auto text-center space-y-2.5 mb-8 sm:mb-10">
@@ -86,7 +86,7 @@ export default function EventOverviewSection() {
             return (
               <div
                 key={idx}
-                className="p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-300 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between"
+                className="p-4 sm:p-6 rounded-lg bg-slate-50 border border-slate-200 hover:border-blue-300 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between"
               >
                 <div className="space-y-2.5 sm:space-y-3">
                   <div className="flex items-center gap-3 sm:block">
@@ -105,7 +105,7 @@ export default function EventOverviewSection() {
         </div>
 
         {/* Minimal Action Strip */}
-        <div className="mt-6 sm:mt-8 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-red-50/60 via-white to-blue-50/60 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-left sm:text-left">
+        <div className="mt-6 sm:mt-8 p-4 sm:p-5 rounded-lg bg-gradient-to-r from-red-50/60 via-white to-blue-50/60 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-left sm:text-left">
           <div className="space-y-0.5">
             <span className="text-xs font-bold text-[#DC2626] uppercase tracking-wider">
               "Muskuraiye, Aap Lucknow Mein Hain!"

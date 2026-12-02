@@ -14,8 +14,8 @@ export default function ContingentsPage() {
   );
 
   return (
-    <div className="py-10 sm:py-16 bg-slate-50 text-slate-900">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <div className="py-6 sm:py-9 bg-slate-50 text-slate-900">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 space-y-3">
@@ -32,7 +32,7 @@ export default function ContingentsPage() {
         </div>
 
         {/* Search & Action Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm mb-10">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-lg bg-white border border-slate-200 shadow-sm mb-10">
           <div className="relative w-full sm:w-80">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
@@ -65,7 +65,7 @@ export default function ContingentsPage() {
             return (
               <div
                 key={contingent.id}
-                className={`p-5 rounded-2xl border transition-all duration-300 flex flex-col justify-between ${
+                className={`p-5 rounded-lg border transition-all duration-300 flex flex-col justify-between ${
                   isHost
                     ? 'bg-gradient-to-br from-red-50/80 via-white to-blue-50/80 border-[#DC2626]/40 shadow-md ring-1 ring-red-200'
                     : 'bg-white border-slate-200 shadow-xs hover:shadow-md hover:border-[#0F3D8C]/40'
@@ -125,7 +125,7 @@ export default function ContingentsPage() {
         </div>
 
         {/* National Sports Committee Section (Authentic from Page 33 of Brochure) */}
-        <div id="committee" className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8 mb-16 scroll-mt-24">
+        <div id="committee" className="rounded-xl bg-white border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8 mb-16 scroll-mt-24">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
               Brochure Official Secretariat
@@ -141,7 +141,7 @@ export default function ContingentsPage() {
           {/* Core Leadership Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {SPORTS_COMMITTEE.leadership.map((leader, lIdx) => (
-              <div key={lIdx} className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-1.5">
+              <div key={lIdx} className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-center space-y-1.5">
                 <span className="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-blue-100 text-[#0F3D8C]">
                   {leader.role}
                 </span>
@@ -176,7 +176,7 @@ export default function ContingentsPage() {
         </div>
 
         {/* National Office Bearers (Authentic from Page 32 of Brochure) */}
-        <div className="rounded-3xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-6 sm:p-10 shadow-lg space-y-6">
+        <div className="rounded-xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-6 sm:p-10 shadow-lg space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-amber-300">

@@ -54,7 +54,7 @@ export default function MascotPlanveerSection() {
   ];
 
   return (
-    <section className="relative bg-slate-100/70 text-slate-900 py-12 sm:py-16 lg:py-20 border-b-2 border-slate-300 overflow-hidden">
+    <section className="relative bg-slate-100/70 text-slate-900 py-8 sm:py-10 border-b-2 border-slate-300 overflow-hidden">
 
       {/* Decorative Background Blobs */}
       <div className="pointer-events-none absolute -top-24 -left-24 w-80 h-80 bg-blue-200/25 rounded-full blur-3xl" />
@@ -72,10 +72,10 @@ export default function MascotPlanveerSection() {
             <div className="relative w-full max-w-[340px] sm:max-w-[410px] group h-full">
 
               {/* Glow Ring */}
-              <div className="absolute -inset-2 bg-gradient-to-tr from-[#0F3D8C]/20 via-amber-300/20 to-[#DC2626]/20 rounded-3xl blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute -inset-2 bg-gradient-to-tr from-[#0F3D8C]/20 via-amber-300/20 to-[#DC2626]/20 rounded-xl blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-500" />
 
               {/* Mascot Card */}
-              <div className="relative h-full bg-white p-3 sm:p-4 rounded-2xl border border-slate-200/80 shadow-xl group-hover:shadow-2xl transition-all duration-500 flex flex-col justify-between">
+              <div className="relative h-full bg-white p-3 sm:p-4 rounded-lg border border-slate-200/80 shadow-xl group-hover:shadow-2xl transition-all duration-500 flex flex-col justify-between">
 
                 {/* Image (Whole Mascot visible with zero clipping) */}
                 <div className="relative rounded-xl overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100 shadow-inner shrink-0 p-1">

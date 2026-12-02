@@ -34,8 +34,8 @@ export default function SportsGridSection() {
     : SPORTS_LIST.filter(sport => sport.category === filter);
 
   return (
-    <section id="sports" className="bg-slate-100/70 text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <section id="sports" className="bg-slate-100/70 text-slate-900 py-9 sm:py-12 border-b-2 border-slate-300">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
@@ -75,7 +75,7 @@ export default function SportsGridSection() {
           {filteredSports.map((sport) => (
             <div
               key={sport.id}
-              className="group bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-[#DC2626]/40 transition-all duration-300 flex flex-col overflow-hidden"
+              className="group bg-white rounded-lg border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-[#DC2626]/40 transition-all duration-300 flex flex-col overflow-hidden"
             >
               {/* 1. Cinematic Sport Visual Header Banner (Taller, Brighter & Clean - No Tags) */}
               <div className="relative h-44 sm:h-48 md:h-52 w-full overflow-hidden bg-slate-100">

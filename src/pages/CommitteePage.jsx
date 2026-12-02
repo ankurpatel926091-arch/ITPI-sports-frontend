@@ -26,7 +26,7 @@ export default function CommitteePage() {
           {COMMITTEE_MEMBERS.map((member, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-3"
+              className="p-6 rounded-lg bg-slate-900 border border-slate-800 space-y-3"
             >
               <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center">
                 <Award className="w-5 h-5" />
@@ -47,7 +47,7 @@ export default function CommitteePage() {
         </div>
 
         {/* Office Contact Info */}
-        <div className="p-8 rounded-2xl bg-slate-900 border border-slate-800 grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+        <div className="p-8 rounded-lg bg-slate-900 border border-slate-800 grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
           <a
             href={ITPI_OFFICE_MAP_URL}
             target="_blank"

@@ -134,7 +134,7 @@ export default function OrganisingCommitteePage() {
       {/* ========================================================
           HERO BANNER
       ======================================================== */}
-      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <img
             src={organisingCommitteeHero}
@@ -144,29 +144,29 @@ export default function OrganisingCommitteePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#081A3A]/90 via-[#081A3A]/75 to-[#081A3A]/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-[#081A3A]/15" />
         </div>
-        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm flex-wrap">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm flex-wrap">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">Team ITPI</span>
-            <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-white font-bold">Organising Committee UP Regional Chapter</span>
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+            <span className="text-white font-bold truncate">Organising Committee UPRC</span>
           </nav>
 
-          <div className="max-w-3xl drop-shadow-md space-y-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest shadow-md">
-              <Building2 className="w-3.5 h-3.5" />
-              <span>Host Chapter Secretariate &bull; Lucknow 2027</span>
+          <div className="max-w-3xl drop-shadow-md space-y-2 sm:space-y-3">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#DC2626] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-md">
+              <Building2 className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+              <span>Host Chapter Secretariat &bull; Lucknow 2027</span>
             </div>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[46px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               ITPI Organising Committee <br className="hidden sm:inline" />
               <span className="text-amber-400">UP Regional Chapter</span>
             </h1>
             
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               The host operational powerhouse delivering seamless ground logistics, technical governance, sports arenas, Awadhi hospitality, and cultural celebrations for the 2nd ITPI National Sports Meet.
             </p>
           </div>
@@ -177,7 +177,7 @@ export default function OrganisingCommitteePage() {
       {/* ========================================================
           HOST LEADERSHIP SHOWCASE (2 KEY EXECUTIVES)
       ======================================================== */}
-      <section className="py-12 sm:py-16">
+      <section className="py-7 sm:py-10">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8">
           
           <div className="text-center max-w-2xl mx-auto mb-10">
@@ -196,11 +196,11 @@ export default function OrganisingCommitteePage() {
             {hostLeadership.map((leader, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-slate-200 hover:border-[#DC2626] shadow-xl hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
+                className="bg-white rounded-xl p-6 sm:p-8 border-2 border-slate-200 hover:border-[#DC2626] shadow-xl hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                    <div className="w-28 h-28 rounded-2xl overflow-hidden shrink-0 shadow-lg border-2 border-amber-400 bg-slate-100">
+                    <div className="w-28 h-28 rounded-lg overflow-hidden shrink-0 shadow-lg border-2 border-amber-400 bg-slate-100">
                       <img
                         src={leader.image}
                         alt={leader.name}
@@ -265,7 +265,7 @@ export default function OrganisingCommitteePage() {
             {convenors.map((c, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition-shadow space-y-2"
+                className="bg-white rounded-lg p-5 border border-slate-200 shadow-sm hover:shadow-md transition-shadow space-y-2"
               >
                 <div className="flex items-center justify-between">
                   <div className="w-10 h-10 rounded-xl bg-[#081A3A] text-amber-400 font-black flex items-center justify-center text-sm shadow-xs">
@@ -315,7 +315,7 @@ export default function OrganisingCommitteePage() {
               return (
                 <div
                   key={comm.id}
-                  className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between space-y-4"
+                  className="bg-white rounded-lg p-6 border border-slate-200 shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between space-y-4"
                 >
                   <div className="space-y-3">
                     <div className="flex items-start gap-4">
@@ -366,7 +366,7 @@ export default function OrganisingCommitteePage() {
           HOST SECRETARIAT CONTACT & ASSISTANCE CARD
       ======================================================== */}
       <section className="pb-16 max-w-[1200px] mx-auto px-4 sm:px-8">
-        <div className="bg-gradient-to-br from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-blue-800">
+        <div className="bg-gradient-to-br from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white rounded-xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-blue-800">
           
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
             <div className="space-y-3 text-center lg:text-left max-w-xl">
@@ -409,7 +409,7 @@ export default function OrganisingCommitteePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Link
             to="/team-itpi/national-office-bearers"
-            className="flex items-center justify-between p-5 bg-white rounded-2xl border border-slate-200 hover:border-[#0F3D8C] hover:shadow-lg transition-all group"
+            className="flex items-center justify-between p-5 bg-white rounded-lg border border-slate-200 hover:border-[#0F3D8C] hover:shadow-lg transition-all group"
           >
             <div>
               <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Apex Governance</div>
@@ -422,7 +422,7 @@ export default function OrganisingCommitteePage() {
 
           <Link
             to="/team-itpi/national-sports-committee"
-            className="flex items-center justify-between p-5 bg-white rounded-2xl border border-slate-200 hover:border-[#DC2626] hover:shadow-lg transition-all group"
+            className="flex items-center justify-between p-5 bg-white rounded-lg border border-slate-200 hover:border-[#DC2626] hover:shadow-lg transition-all group"
           >
             <div>
               <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">National Sports Board</div>

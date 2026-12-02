@@ -40,7 +40,7 @@ export default function SecretarysMessagePage() {
       {/* ========================================================
           PAGE HERO / BREADCRUMB
       ======================================================== */}
-      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#0F3D8C] overflow-hidden">
+      <section className="relative bg-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#0F3D8C] overflow-hidden">
         {/* Cinematic Background Image Container */}
         <div className="absolute inset-0 pointer-events-none">
           <img
@@ -53,25 +53,25 @@ export default function SecretarysMessagePage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/60 via-transparent to-black/20" />
         </div>
 
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">About</span>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">Secretary's Message</span>
           </nav>
 
           <div className="max-w-3xl drop-shadow-md">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#0F3D8C] border border-blue-400/40 text-amber-300 text-xs font-black uppercase tracking-widest mb-3 shadow-md">
-              <Award className="w-3.5 h-3.5 text-amber-300" />
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#0F3D8C] border border-blue-400/40 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-widest mb-2 sm:mb-3 shadow-md">
+              <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-300" />
               <span>Official Secretariat Address</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               Message from the Secretary
             </h1>
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               Official address by <strong>Mr. Pushpendra</strong>, Secretary, Sports Committee, welcoming state contingents and sports enthusiasts to the Second ITPI National Sports Meet 2027 in Lucknow.
             </p>
           </div>
@@ -81,8 +81,8 @@ export default function SecretarysMessagePage() {
       {/* ========================================================
           MAIN MESSAGE CONTENT SECTION (Strictly from Official Scan)
       ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 space-y-10">
+      <section className="py-8 sm:py-10 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           
           {/* Official Document Ribbon Header Badge */}
           <div className="text-center max-w-2xl mx-auto">
@@ -94,14 +94,14 @@ export default function SecretarysMessagePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
             
             {/* Left Column: Official Profile Card */}
             <div className="lg:col-span-5 lg:sticky lg:top-28 self-start flex flex-col items-center">
-              <div className="relative w-full max-w-[420px] rounded-3xl bg-white p-5 shadow-xl border border-slate-200 group">
+              <div className="relative w-full max-w-[420px] rounded-xl bg-white p-5 shadow-xl border border-slate-200 group">
                 
                 {/* Photo Container */}
-                <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-900 shadow-md border border-slate-100">
+                <div className="relative w-full aspect-square rounded-lg overflow-hidden bg-slate-900 shadow-md border border-slate-100">
                   <img
                     src={leaderPushpendra}
                     alt="Mr. Pushpendra - Secretary Sports Committee"
@@ -129,7 +129,7 @@ export default function SecretarysMessagePage() {
                 </div>
 
                 {/* Brochure Style Badge Card */}
-                <div className="mt-4 p-4 rounded-2xl bg-gradient-to-r from-[#0F3D8C] to-[#1E3A8A] text-white shadow-md flex items-center justify-between">
+                <div className="mt-4 p-4 rounded-lg bg-gradient-to-r from-[#0F3D8C] to-[#1E3A8A] text-white shadow-md flex items-center justify-between">
                   <div>
                     <h4 className="font-black text-sm tracking-wide text-white">
                       Mr. Pushpendra
@@ -146,7 +146,7 @@ export default function SecretarysMessagePage() {
                 </div>
 
                 {/* Profile Details List */}
-                <div className="mt-4 p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+                <div className="mt-4 p-4 rounded-lg bg-slate-50 border border-slate-200 space-y-2.5">
                   <div className="flex items-center justify-between text-xs font-bold text-slate-800">
                     <span className="text-slate-500">Designation:</span>
                     <span className="text-[#0F3D8C]">Secretary, Sports Committee</span>
@@ -172,7 +172,7 @@ export default function SecretarysMessagePage() {
             <div className="lg:col-span-7 space-y-6">
               
               {/* Official Letter Container */}
-              <div className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl space-y-6">
+              <div className="bg-white rounded-xl p-6 sm:p-10 border border-slate-200 shadow-xl space-y-6">
                 
                 {/* Salutation */}
                 <div className="border-b border-slate-100 pb-4">
@@ -209,7 +209,7 @@ export default function SecretarysMessagePage() {
                 </div>
 
                 {/* Core Callout Quote / Motto from Official Scan */}
-                <div className="relative p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#0F3D8C] via-[#1E3A8A] to-[#081A3A] text-white shadow-lg overflow-hidden border border-blue-400/30">
+                <div className="relative p-6 sm:p-7 rounded-lg bg-gradient-to-r from-[#0F3D8C] via-[#1E3A8A] to-[#081A3A] text-white shadow-lg overflow-hidden border border-blue-400/30">
                   <Quote className="absolute right-4 bottom-2 w-20 h-20 text-white/10 pointer-events-none" />
                   <p className="text-base sm:text-lg font-black text-amber-300 italic leading-snug">
                     “Let us play with passion, compete with integrity and celebrate together.”
@@ -266,8 +266,8 @@ export default function SecretarysMessagePage() {
       {/* ========================================================
           SECRETARIAT VALUES SECTION
       ======================================================== */}
-      <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <section className="py-7 sm:py-10 bg-white border-b border-slate-200">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
             <span className="text-[11px] font-extrabold text-[#0F3D8C] uppercase tracking-widest bg-blue-50 border border-blue-200 px-3.5 py-1 rounded-full">
@@ -279,20 +279,22 @@ export default function SecretarysMessagePage() {
             <div className="h-1 w-20 bg-gradient-to-r from-[#0F3D8C] to-[#DC2626] mx-auto rounded-full mt-2" />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {messageCoreValues.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-xs hover:border-blue-300 hover:shadow-md transition-all group"
+                  className="p-5 sm:p-6 rounded-lg bg-slate-50 border border-slate-200 shadow-xs hover:border-blue-300 hover:shadow-md transition-all group"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-blue-100/70 text-[#0F3D8C] flex items-center justify-center mb-4 group-hover:bg-[#0F3D8C] group-hover:text-white transition-colors">
-                    <Icon className="w-5 h-5" />
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-lg bg-blue-100/70 text-[#0F3D8C] flex items-center justify-center shrink-0 group-hover:bg-[#0F3D8C] group-hover:text-white transition-colors">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-sm font-bold text-slate-900 leading-snug">
+                      {item.title}
+                    </h3>
                   </div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1.5 leading-snug">
-                    {item.title}
-                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed text-justify">
                     {item.desc}
                   </p>

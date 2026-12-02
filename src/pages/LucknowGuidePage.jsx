@@ -24,13 +24,13 @@ export default function LucknowGuidePage() {
       </div>
       <ExperienceLucknowSection />
 
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* 4 Cultural Pillars Detailed */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 mt-8 sm:mt-10 mb-10 sm:mb-12">
           
           {/* 1. Heritage & Architecture */}
-          <div className="rounded-3xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div className="rounded-xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
             <div className="relative h-56 sm:h-64 overflow-hidden">
               <img
                 src={monumentsImg}
@@ -61,7 +61,7 @@ export default function LucknowGuidePage() {
           </div>
 
           {/* 2. Kathak & Classical Music */}
-          <div className="rounded-3xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div className="rounded-xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
             <div className="relative h-56 sm:h-64 overflow-hidden">
               <img
                 src={kathakImg}
@@ -91,10 +91,10 @@ export default function LucknowGuidePage() {
           </div>
 
           {/* 3. Royal Awadhi Flavours */}
-          <div className="rounded-3xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div className="rounded-xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
             <div className="p-6 space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-amber-100 flex items-center justify-center text-amber-600">
+                <div className="w-12 h-12 rounded-lg bg-amber-100 flex items-center justify-center text-amber-600">
                   <Utensils className="w-6 h-6" />
                 </div>
                 <div>
@@ -119,7 +119,7 @@ export default function LucknowGuidePage() {
           </div>
 
           {/* 4. Chikankari Craft */}
-          <div className="rounded-3xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div className="rounded-xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
             <div className="relative h-56 sm:h-64 overflow-hidden">
               <img
                 src={chikankariImg}
@@ -151,7 +151,7 @@ export default function LucknowGuidePage() {
         </div>
 
         {/* Travel & Connectivity Guide */}
-        <div className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6 sm:space-y-8">
+        <div className="rounded-xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6 sm:space-y-8">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
               Travel & Logistics
@@ -167,7 +167,7 @@ export default function LucknowGuidePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
             
             {/* Air */}
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-3">
+            <div className="p-5 rounded-lg bg-slate-50 border border-slate-100 space-y-3">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-blue-100 text-[#0F3D8C] flex items-center justify-center shrink-0">
                   <Plane className="w-5 h-5" />
@@ -180,7 +180,7 @@ export default function LucknowGuidePage() {
             </div>
 
             {/* Rail */}
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-3">
+            <div className="p-5 rounded-lg bg-slate-50 border border-slate-100 space-y-3">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-red-100 text-[#DC2626] flex items-center justify-center shrink-0">
                   <Train className="w-5 h-5" />
@@ -193,7 +193,7 @@ export default function LucknowGuidePage() {
             </div>
 
             {/* Weather */}
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-3">
+            <div className="p-5 rounded-lg bg-slate-50 border border-slate-100 space-y-3">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
                   <Sun className="w-5 h-5" />

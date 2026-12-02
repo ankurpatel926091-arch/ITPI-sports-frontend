@@ -6,7 +6,7 @@ import { CONTINGENTS_LIST } from '../../data/eventData';
 export default function ContingentsCounterSection() {
   return (
     <section id="contingents" className="bg-slate-50 text-slate-900 py-10 sm:py-14 border-b border-slate-200">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
@@ -58,7 +58,7 @@ export default function ContingentsCounterSection() {
         </div>
 
         {/* Chapter Manager Callout Box */}
-        <div className="mt-8 sm:mt-10 p-4 sm:p-8 rounded-xl sm:rounded-2xl bg-white border-2 border-[#0F3D8C]/20 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
+        <div className="mt-8 sm:mt-10 p-4 sm:p-8 rounded-lg bg-white border-2 border-[#0F3D8C]/20 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
           <div className="flex items-start gap-3 sm:gap-4 text-left">
             <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-blue-50 border border-blue-200 text-[#0F3D8C] flex items-center justify-center shrink-0 mt-0.5">
               <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-[#DC2626]" />

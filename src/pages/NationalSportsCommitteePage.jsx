@@ -34,7 +34,7 @@ export default function NationalSportsCommitteePage() {
       {/* ========================================================
           HERO BANNER
       ======================================================== */}
-      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-gradient-to-r from-[#081A3A] via-[#0F3D8C] to-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <img
             src={sportsCommitteeHero}
@@ -44,28 +44,28 @@ export default function NationalSportsCommitteePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#081A3A]/90 via-[#081A3A]/75 to-[#081A3A]/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A]/50 via-transparent to-[#081A3A]/15" />
         </div>
-        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+        <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm flex-wrap">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm flex-wrap">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-blue-200">Team ITPI</span>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">National Sports Committee</span>
           </nav>
 
-          <div className="max-w-3xl drop-shadow-md space-y-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest shadow-md">
-              <Trophy className="w-3.5 h-3.5" />
+          <div className="max-w-3xl drop-shadow-md space-y-2 sm:space-y-3">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#DC2626] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-md">
+              <Trophy className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>National Sports Governing Board</span>
             </div>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               ITPI National Sports Committee
             </h1>
             
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               The apex committee orchestrating the Second National Sports Meet 2027, uniting 16 regional chapters through athletic excellence, sportsmanship, and inter-chapter camaraderie.
             </p>
           </div>
@@ -76,15 +76,15 @@ export default function NationalSportsCommitteePage() {
       {/* ========================================================
           BROCHURE DOCUMENT CARD (Verbatim Match to Official Scan)
       ======================================================== */}
-      <div className="py-12 sm:py-16">
+      <div className="py-7 sm:py-10">
         <div className="max-w-[1000px] mx-auto px-4 sm:px-8">
           
           {/* Official Document Wrapper Card */}
-          <div className="bg-[#FCFBF7] rounded-3xl p-6 sm:p-12 border-2 border-slate-300/80 shadow-2xl relative overflow-hidden space-y-10">
+          <div className="bg-[#FCFBF7] rounded-xl p-6 sm:p-12 border-2 border-slate-300/80 shadow-2xl relative overflow-hidden space-y-10">
             
             {/* Top Red Pill Header (Verbatim from Brochure) */}
             <div className="text-center">
-              <div className="inline-block bg-[#A00B18] text-white px-8 sm:px-12 py-3 rounded-2xl font-black uppercase tracking-wider text-base sm:text-xl shadow-md border border-red-700">
+              <div className="inline-block bg-[#A00B18] text-white px-8 sm:px-12 py-3 rounded-lg font-black uppercase tracking-wider text-base sm:text-xl shadow-md border border-red-700">
                 ITPI National Sports Committee
               </div>
             </div>
@@ -242,7 +242,7 @@ export default function NationalSportsCommitteePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Link
             to="/team-itpi/national-office-bearers"
-            className="flex items-center justify-between p-5 bg-white rounded-2xl border border-slate-200 hover:border-[#0F3D8C] hover:shadow-lg transition-all group"
+            className="flex items-center justify-between p-5 bg-white rounded-lg border border-slate-200 hover:border-[#0F3D8C] hover:shadow-lg transition-all group"
           >
             <div>
               <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Apex Governance</div>
@@ -255,7 +255,7 @@ export default function NationalSportsCommitteePage() {
 
           <Link
             to="/team-itpi/organising-committee-uprc"
-            className="flex items-center justify-between p-5 bg-white rounded-2xl border border-slate-200 hover:border-[#DC2626] hover:shadow-lg transition-all group"
+            className="flex items-center justify-between p-5 bg-white rounded-lg border border-slate-200 hover:border-[#DC2626] hover:shadow-lg transition-all group"
           >
             <div>
               <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Host State Chapter</div>

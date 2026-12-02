@@ -29,7 +29,7 @@ export default function TournamentsHubPage() {
       {/* ========================================================
           HERO BANNER
       ======================================================== */}
-      <section className="relative bg-[#081A3A] text-white py-14 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
+      <section className="relative bg-[#081A3A] text-white py-7 sm:py-20 border-b-4 border-[#DC2626] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <img
             src={guidelinesHeroBanner}
@@ -40,22 +40,22 @@ export default function TournamentsHubPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#081A3A] via-transparent to-black/20" />
         </div>
 
-        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
-          <nav className="flex items-center gap-2 text-xs font-semibold text-blue-200/90 mb-4 drop-shadow-sm">
+        <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+          <nav className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold text-blue-200/90 mb-2 sm:mb-4 drop-shadow-sm">
             <Link to="/" className="hover:text-amber-300 transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
+            <ChevronRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
             <span className="text-white font-bold">Tournaments</span>
           </nav>
 
           <div className="max-w-3xl drop-shadow-md">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626] text-white text-xs font-black uppercase tracking-widest mb-3 shadow-md">
-              <Trophy className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full bg-[#DC2626] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest mb-2 sm:mb-3 shadow-md">
+              <Trophy className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>Official Brochure Disciplines</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl lg:text-[48px] font-black text-white tracking-tight leading-tight drop-shadow-lg">
               Championship Tournaments
             </h1>
-            <p className="mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
+            <p className="hidden sm:block mt-3 text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
               Complete tournament guidelines, age quotas, ball specifications, and schedule rosters for all games at the Second ITPI National Sports Meet 2027 in Lucknow.
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function TournamentsHubPage() {
           SEARCH BAR
       ======================================================== */}
       <section className="bg-white border-b border-slate-200 sticky top-16 md:top-20 z-20 shadow-xs">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 py-3.5">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
           <div className="relative max-w-2xl">
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
             <input
@@ -74,7 +74,7 @@ export default function TournamentsHubPage() {
               placeholder="Search game or rules (e.g. Cricket, Badminton, Table Tennis, Chess)..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="w-full pl-10 pr-10 py-2.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0F3D8C] focus:bg-white focus:border-transparent transition shadow-inner"
+              className="w-full pl-10 pr-10 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0F3D8C] focus:bg-white focus:border-transparent transition shadow-inner"
             />
             {searchTerm && (
               <button
@@ -93,11 +93,11 @@ export default function TournamentsHubPage() {
       {/* ========================================================
           TOURNAMENTS GRID
       ======================================================== */}
-      <div className="py-12 sm:py-16">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14 space-y-8">
+      <div className="py-7 sm:py-10">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           
           {/* Quota Callout Box From Official Brochure Scan */}
-          <div className="p-5 rounded-2xl bg-blue-50 border border-blue-200 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="p-5 rounded-lg bg-blue-50 border border-blue-200 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-start gap-3">
               <ShieldCheck className="w-5 h-5 text-[#0F3D8C] shrink-0 mt-0.5" />
               <div>
@@ -124,7 +124,7 @@ export default function TournamentsHubPage() {
             {filteredTournaments.map((t) => (
               <div
                 key={t.id}
-                className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group"
+                className="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group"
               >
                 {/* Image Banner */}
                 <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">

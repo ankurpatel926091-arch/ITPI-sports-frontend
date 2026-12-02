@@ -55,17 +55,17 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about-itpi" className="relative w-full bg-white text-slate-900 py-14 sm:py-20 border-b-2 border-slate-300 overflow-hidden font-sans">
+    <section id="about-itpi" className="relative w-full bg-white text-slate-900 py-10 sm:py-12 border-b-2 border-slate-300 overflow-hidden font-sans">
       {/* Decorative subtle background accents */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-50/60 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-red-50/50 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
 
-      <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+      <div className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* ========================================================
             1. SECTION TOP HEADER (Unified ITPI + National Meet)
         ======================================================== */}
-        <div className="flex flex-col items-center text-center mb-10 sm:mb-14">
+        <div className="flex flex-col items-center text-center mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0F3D8C] text-xs font-bold uppercase tracking-widest shadow-2xs">
             <Building2 className="w-3.5 h-3.5 text-[#DC2626]" />
             <span> National Sports Meet 2027</span>
@@ -89,14 +89,14 @@ export default function AboutSection() {
         {/* ========================================================
             2. UPPER GRID: Left HQ Card & Right Origin Story
         ======================================================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12 sm:mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-center mb-8 sm:mb-10">
           
           {/* LEFT COLUMN: ITPI HQ Building Photo with Architectural Frame */}
           <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative w-full max-w-[420px] rounded-3xl bg-gradient-to-b from-slate-100 to-white p-3.5 sm:p-4 shadow-xl border border-slate-200 group">
+            <div className="relative w-full max-w-[420px] rounded-xl bg-gradient-to-b from-slate-100 to-white p-3.5 sm:p-4 shadow-xl border border-slate-200 group">
               
               {/* Image Container */}
-              <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-slate-900 shadow-inner">
+              <div className="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-slate-900 shadow-inner">
                 <img
                   src={itpiHqImg}
                   alt="ITPI HQ Building, New Delhi"
@@ -163,7 +163,7 @@ export default function AboutSection() {
               </p>
 
               {/* Callout Box Connecting Profession & Sports Meet */}
-              <div className="bg-gradient-to-r from-red-50/70 via-slate-50 to-blue-50/70 p-4 sm:p-5 rounded-2xl border-l-4 border-l-[#DC2626] border border-slate-200 text-xs sm:text-sm text-slate-800 font-medium text-justify leading-relaxed shadow-2xs">
+              <div className="bg-gradient-to-r from-red-50/70 via-slate-50 to-blue-50/70 p-4 sm:p-5 rounded-lg border-l-4 border-l-[#DC2626] border border-slate-200 text-xs sm:text-sm text-slate-800 font-medium text-justify leading-relaxed shadow-2xs">
                 <strong className="text-[#DC2626] block font-bold text-sm mb-1 flex items-center gap-2">
                   <Trophy className="w-4 h-4 text-[#DC2626]" />
                   Bridging Profession &amp; Sportsmanship:
@@ -177,12 +177,14 @@ export default function AboutSection() {
               {highlights.map((h, i) => {
                 const Icon = h.icon;
                 return (
-                  <div key={i} className="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-blue-300 transition-all">
-                    <div className="w-8 h-8 rounded-lg bg-red-50 text-[#DC2626] flex items-center justify-center mb-2">
-                      <Icon className="w-4 h-4" />
+                  <div key={i} className="p-3.5 rounded-lg bg-white border border-slate-200 shadow-2xs hover:border-blue-300 transition-all">
+                    <div className="flex items-center gap-2.5 mb-2">
+                      <div className="w-8 h-8 rounded-lg bg-red-50 text-[#DC2626] flex items-center justify-center shrink-0">
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <h4 className="font-bold text-xs text-slate-900 leading-snug">{h.title}</h4>
                     </div>
-                    <h4 className="font-bold text-xs text-slate-900 leading-snug">{h.title}</h4>
-                    <p className="text-[11px] text-slate-500 mt-1 leading-relaxed">{h.desc}</p>
+                    <p className="text-[11px] text-slate-500 leading-relaxed">{h.desc}</p>
                   </div>
                 );
               })}
@@ -195,28 +197,28 @@ export default function AboutSection() {
         {/* ========================================================
             3. EVENT METRICS STRIP (4 High-Impact Counters)
         ======================================================== */}
-        <div className="relative mb-8 sm:mb-10">
+        <div className="relative mb-6 sm:mb-7">
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-blue-300 transition-all">
+            <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-blue-300 transition-all">
               <span className="block text-2xl sm:text-3xl font-black text-[#0F3D8C]">16+</span>
               <span className="text-xs font-bold text-slate-800">State Chapters</span>
               <span className="block text-[10px] text-slate-500 mt-0.5">Across India</span>
             </div>
 
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-red-300 transition-all">
+            <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-red-300 transition-all">
               <span className="block text-2xl sm:text-3xl font-black text-[#DC2626]">9</span>
               <span className="text-xs font-bold text-slate-800">Sports &amp; Games</span>
               <span className="block text-[10px] text-slate-500 mt-0.5">Formal &amp; Informal</span>
             </div>
 
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-blue-300 transition-all">
+            <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-blue-300 transition-all">
               <span className="block text-2xl sm:text-3xl font-black text-[#0F3D8C]">3 Days</span>
               <span className="text-xs font-bold text-slate-800">Sports &amp; Culture</span>
               <span className="block text-[10px] text-slate-500 mt-0.5">8th – 10th Jan 2027</span>
             </div>
 
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-red-300 transition-all">
+            <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-left sm:text-center shadow-xs hover:border-red-300 transition-all">
               <span className="block text-2xl sm:text-3xl font-black text-[#DC2626]">Pan-India</span>
               <span className="text-xs font-bold text-slate-800">Town Planners</span>
               <span className="block text-[10px] text-slate-500 mt-0.5">Fellowship &amp; Unity</span>
@@ -227,13 +229,13 @@ export default function AboutSection() {
         {/* ========================================================
             4. FOUR CORE OBJECTIVES (4 Clean Cards)
         ======================================================== */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-8 sm:mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 mb-6 sm:mb-7">
           {objectives.map((item, idx) => {
             const Icon = item.icon;
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-300 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between"
+                className="p-5 rounded-lg bg-slate-50 border border-slate-200 hover:border-blue-300 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between"
               >
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
@@ -256,7 +258,7 @@ export default function AboutSection() {
         {/* ========================================================
             5. UNIFIED ACTION STRIP & INVITATION CALLOUT
         ======================================================== */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-red-50/70 via-white to-blue-50/70 border border-slate-200 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 shadow-sm">
+        <div className="p-5 sm:p-6 rounded-lg bg-gradient-to-r from-red-50/70 via-white to-blue-50/70 border border-slate-200 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 shadow-sm">
           <div className="space-y-1">
             <span className="text-xs font-black text-[#DC2626] uppercase tracking-wider block">
               "Muskuraiye, Aap Lucknow Mein Hain!"

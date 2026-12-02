@@ -329,8 +329,8 @@ export default function SportsRulesPage() {
   });
 
   return (
-    <div className="py-8 sm:py-16 bg-slate-50 text-slate-900">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-14">
+    <div className="py-6 sm:py-9 bg-slate-50 text-slate-900">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* ========================================================
             1. HERO PAGE HEADER
@@ -368,10 +368,10 @@ export default function SportsRulesPage() {
         {/* ========================================================
             2. COMMON CHAMPIONSHIP GUIDELINES BANNER (FROM PAGE 14)
         ======================================================== */}
-        <div className="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-4 sm:p-8 shadow-lg mb-8 sm:mb-10 space-y-4 sm:space-y-5">
+        <div className="rounded-lg sm:rounded-xl bg-gradient-to-r from-[#081A3A] to-[#0F3D8C] text-white p-4 sm:p-8 shadow-lg mb-8 sm:mb-10 space-y-4 sm:space-y-5">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-5">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-[#DC2626] flex items-center justify-center text-white shrink-0 shadow-md">
+              <div className="w-10 h-10 rounded-lg bg-[#DC2626] flex items-center justify-center text-white shrink-0 shadow-md">
                 <AlertCircle className="w-5 h-5" />
               </div>
               <div>
@@ -394,7 +394,7 @@ export default function SportsRulesPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-            <div className="p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
+            <div className="p-4 rounded-lg bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
               <span className="font-extrabold text-amber-300 block uppercase tracking-wider text-[11px]">
                 1. Three Sport Categories
               </span>
@@ -403,7 +403,7 @@ export default function SportsRulesPage() {
               </p>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
+            <div className="p-4 rounded-lg bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
               <span className="font-extrabold text-amber-300 block uppercase tracking-wider text-[11px]">
                 2. Max 1 Game per Category
               </span>
@@ -412,7 +412,7 @@ export default function SportsRulesPage() {
               </p>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
+            <div className="p-4 rounded-lg bg-white/10 border border-white/10 backdrop-blur-xs space-y-1.5">
               <span className="font-extrabold text-amber-300 block uppercase tracking-wider text-[11px]">
                 3. Chapter Team Identity
               </span>
@@ -426,7 +426,7 @@ export default function SportsRulesPage() {
         {/* ========================================================
             3. FILTER BAR & REAL-TIME SEARCH
         ======================================================== */}
-        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-xs mb-8">
+        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 p-4 rounded-lg bg-white border border-slate-200 shadow-xs mb-8">
           
           {/* Category Pills */}
           <div className="flex flex-wrap items-center gap-1.5 w-full lg:w-auto">
@@ -474,13 +474,13 @@ export default function SportsRulesPage() {
         {/* ========================================================
             4. COMPREHENSIVE SPORTS RULEBOOK CARDS (SPLIT LAYOUT)
         ======================================================== */}
-        <div className="space-y-6 sm:space-y-10 mb-12 sm:mb-16">
+        <div className="space-y-6 sm:space-y-10 mb-7 sm:mb-9">
           {filteredSports.map((sport) => {
             return (
               <div
                 key={sport.id}
                 id={sport.id}
-                className="rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all overflow-hidden"
+                className="rounded-xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all overflow-hidden"
               >
                 {/* ----------------------------------------------------
                     TOP SECTION: SPLIT (Photo Left + Primary Specs Right)
@@ -538,7 +538,7 @@ export default function SportsRulesPage() {
 
                     {/* 4 Core Quick Metrics (2x2 Grid) */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      <div className="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1">
+                      <div className="p-3.5 rounded-lg bg-white border border-slate-200/90 shadow-2xs space-y-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider text-[#0F3D8C] flex items-center gap-1">
                           <Trophy className="w-3.5 h-3.5 text-[#DC2626]" /> Governing Body
                         </span>
@@ -547,7 +547,7 @@ export default function SportsRulesPage() {
                         </p>
                       </div>
 
-                      <div className="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1">
+                      <div className="p-3.5 rounded-lg bg-white border border-slate-200/90 shadow-2xs space-y-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider text-[#0F3D8C] flex items-center gap-1">
                           <Layers className="w-3.5 h-3.5 text-[#0F3D8C]" /> Match Duration
                         </span>
@@ -556,7 +556,7 @@ export default function SportsRulesPage() {
                         </p>
                       </div>
 
-                      <div className="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1">
+                      <div className="p-3.5 rounded-lg bg-white border border-slate-200/90 shadow-2xs space-y-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider text-[#DC2626] flex items-center gap-1">
                           <Users className="w-3.5 h-3.5 text-[#DC2626]" /> Chapter Squad Limit
                         </span>
@@ -565,7 +565,7 @@ export default function SportsRulesPage() {
                         </p>
                       </div>
 
-                      <div className="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1">
+                      <div className="p-3.5 rounded-lg bg-white border border-slate-200/90 shadow-2xs space-y-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 flex items-center gap-1">
                           <Award className="w-3.5 h-3.5 text-emerald-600" /> Scoring & Points
                         </span>
@@ -599,7 +599,7 @@ export default function SportsRulesPage() {
                 <div className="p-5 sm:p-8 space-y-6 bg-slate-50/40">
                   
                   {/* Detailed Age & Squad Quota Section */}
-                  <div className="p-5 rounded-2xl bg-white border border-blue-200 shadow-xs space-y-3">
+                  <div className="p-5 rounded-lg bg-white border border-blue-200 shadow-xs space-y-3">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
                       <div className="flex items-center gap-2">
                         <Users className="w-4 h-4 text-[#0F3D8C]" />
@@ -631,7 +631,7 @@ export default function SportsRulesPage() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                     
                     {/* Left: Tournament Structure & Ball Equipment */}
-                    <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
+                    <div className="p-5 rounded-lg bg-white border border-slate-200 shadow-xs space-y-3">
                       <h4 className="text-xs font-extrabold uppercase tracking-wider text-slate-900 flex items-center gap-1.5 pb-2 border-b border-slate-100">
                         <Target className="w-4 h-4 text-[#DC2626]" />
                         <span>Format & Equipment Specifications</span>
@@ -669,7 +669,7 @@ export default function SportsRulesPage() {
                     </div>
 
                     {/* Right: Dress Code & Footwear Requirements */}
-                    <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
+                    <div className="p-5 rounded-lg bg-white border border-slate-200 shadow-xs space-y-3">
                       <h4 className="text-xs font-extrabold uppercase tracking-wider text-slate-900 flex items-center gap-1.5 pb-2 border-b border-slate-100">
                         <Shirt className="w-4 h-4 text-[#0F3D8C]" />
                         <span>Dress Code, Footwear & Venue</span>
@@ -702,7 +702,7 @@ export default function SportsRulesPage() {
                   </div>
 
                   {/* Verbatim Brochure Clauses */}
-                  <div className="p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 shadow-2xs space-y-2">
+                  <div className="p-4 sm:p-5 rounded-lg bg-amber-50/80 border border-amber-200 shadow-2xs space-y-2">
                     <span className="text-[10px] font-extrabold uppercase tracking-wider text-amber-900 block flex items-center gap-1.5">
                       <ShieldCheck className="w-4 h-4 text-amber-700" />
                       <span>Official Rules & Disciplinary Clauses (From Brochure Pages 14–23)</span>
@@ -727,7 +727,7 @@ export default function SportsRulesPage() {
         {/* ========================================================
             5. MASTER COMPARISON MATRIX TABLE (ALL 9 SPORTS AT A GLANCE)
         ======================================================== */}
-        <div className="rounded-3xl bg-white border border-slate-200 shadow-md p-6 sm:p-10 mb-16 space-y-6">
+        <div className="rounded-xl bg-white border border-slate-200 shadow-md p-6 sm:p-10 mb-16 space-y-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-5">
             <div className="space-y-1">
               <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
