@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import lucknowBanner from '../../assets/images/lucknow_landmarks_banner.jpg';
+import lucknowBanner from '../../assets/images/lucknow_landmarks_banner.webp';
 
 export default function ExperienceLucknowSection() {
   return (

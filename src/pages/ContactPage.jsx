@@ -8,7 +8,9 @@ import {
 import { 
   ITPI_OFFICE_MAP_URL, 
   LUCKNOW_MAP_URL, 
-  ITPI_PHONE_LINK 
+  ITPI_PHONE_LINK,
+  ITPI_PHONE_NUMBER,
+  ITPI_WHATSAPP_LINK
 } from '../constants/contactLinks';
 
 export default function ContactPage() {
@@ -184,7 +186,6 @@ export default function ContactPage() {
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-md">
                   <CheckCircle2 className="w-9 h-9" />
                 </div>
-                
                 <div className="space-y-2">
                   <span className="text-xs font-bold uppercase tracking-wider text-emerald-600">
                     Inquiry Received Successfully
@@ -221,7 +222,6 @@ export default function ContactPage() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} noValidate className="space-y-5">
-                
                 <div className="border-b border-slate-100 pb-4">
                   <span className="text-xs font-bold uppercase tracking-wider text-[#DC2626]">
                     Direct Secretariat Inquiry Form
@@ -280,7 +280,6 @@ export default function ContactPage() {
                           ? 'border-red-500 bg-red-50/50 focus:border-red-600 focus:ring-1 focus:ring-red-500'
                           : 'border-slate-200 bg-slate-50 focus:border-[#0F3D8C]'
                       }`}
-                      
                     />
                     {touched.email && errors.email && (
                       <p role="alert" className="text-[11px] font-semibold text-red-600 flex items-center gap-1 mt-1">
@@ -452,8 +451,28 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                
-
+                {/* Call & WhatsApp Helpline */}
+                <div className="flex items-start gap-3">
+                  <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                    <Phone className="w-4 h-4 text-emerald-300" />
+                  </div>
+                  <div className="space-y-1">
+                    <span className="text-white/60 block text-[10px] uppercase font-bold">Call &amp; WhatsApp Helpline</span>
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <a href={ITPI_PHONE_LINK} className="text-white font-bold hover:text-amber-300 transition">
+                        {ITPI_PHONE_NUMBER}
+                      </a>
+                      <a
+                        href={ITPI_WHATSAPP_LINK}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#25D366] text-white text-[10px] font-extrabold uppercase tracking-wider hover:brightness-110 transition"
+                      >
+                        WhatsApp
+                      </a>
+                    </div>
+                  </div>
+                </div>
                 {/* Timing */}
                 <div className="flex items-start gap-3">
                   <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0">

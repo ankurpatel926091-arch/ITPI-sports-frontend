@@ -5,7 +5,7 @@ import {
   ChevronRight, Activity, CircleDot, Crown, Target, Footprints
 } from 'lucide-react';
 import codeCrafterLogo from '../../assets/images/CodeCrafterLogo.png';
-import { ITPI_OFFICE_MAP_URL, ITPI_PHONE_LINK } from '../../constants/contactLinks';
+import { ITPI_OFFICE_MAP_URL, ITPI_PHONE_LINK, ITPI_PHONE_NUMBER, ITPI_WHATSAPP_LINK } from '../../constants/contactLinks';
 import logo from '../../assets/images/logo.png';
 
 export default function Footer() {
@@ -43,6 +43,37 @@ export default function Footer() {
 
             <div className="pt-0.5 text-xs sm:text-[13px] text-amber-300 font-semibold italic">
               "Muskuraiye, Aap Lucknow Mein Hain!"
+            </div>
+
+            {/* Social Media & WhatsApp Links */}
+            <div className="pt-1 flex items-center gap-2.5">
+              <a
+                href="https://www.instagram.com/itpisports/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow ITPI Sports on Instagram"
+                title="Instagram"
+                className="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white flex items-center justify-center transition-transform duration-200 hover:-translate-y-0.5 shadow-sm"
+              >
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+
+              <a
+                href={ITPI_WHATSAPP_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat on WhatsApp (+91 98719 87360)"
+                title="WhatsApp: +91 98719 87360"
+                className="w-9 h-9 rounded-lg bg-[#25D366] text-white flex items-center justify-center transition-transform duration-200 hover:-translate-y-0.5 shadow-sm"
+              >
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.14L2 22l5-1.31A9.95 9.95 0 1 0 12.03 2Zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.12 0-1.48.78-2.21 1.06-2.51.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.12.07.72-.18 1.42Z" />
+                </svg>
+              </a>
             </div>
           </div>
 
@@ -135,7 +166,7 @@ export default function Footer() {
 
               <a href={ITPI_PHONE_LINK} className="flex items-center gap-2 hover:text-amber-300 hover:underline underline-offset-2 transition-colors">
                 <Phone className="w-4 h-4 text-blue-400 shrink-0" />
-                <span className="text-white font-semibold text-xs sm:text-[13px]">+91 94150 00000</span>
+                <span className="text-white font-semibold text-xs sm:text-[13px]">{ITPI_PHONE_NUMBER}</span>
               </a>
 
               <div className="flex items-center gap-2">

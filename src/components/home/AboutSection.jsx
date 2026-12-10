@@ -5,7 +5,7 @@ import {
   ArrowRight, ShieldCheck, Compass, Trophy, Heart, Target,
   Calendar, CheckCircle2, ChevronRight
 } from 'lucide-react';
-import itpiHqImg from '../../assets/images/itpi_hq_building_hd.jpg';
+import itpiHqImg from '../../assets/images/itpi_hq_building_hd.webp';
 import { EVENT_DETAILS } from '../../data/eventData';
 
 export default function AboutSection() {

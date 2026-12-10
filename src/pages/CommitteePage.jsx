@@ -1,7 +1,7 @@
 import React from 'react';
 import { COMMITTEE_MEMBERS } from '../data/eventData';
 import { Users, Mail, Phone, MapPin, Award } from 'lucide-react';
-import { ITPI_OFFICE_MAP_URL, ITPI_PHONE_LINK } from '../constants/contactLinks';
+import { ITPI_OFFICE_MAP_URL, ITPI_PHONE_LINK, ITPI_PHONE_NUMBER } from '../constants/contactLinks';
 
 export default function CommitteePage() {
   return (
@@ -72,7 +72,7 @@ export default function CommitteePage() {
             <Phone className="w-8 h-8 text-emerald-500 shrink-0" />
             <div>
               <p className="text-xs text-slate-400 font-semibold">Secretariat Phone</p>
-              <p className="text-sm font-bold text-white font-mono">+91 94150 00000</p>
+              <p className="text-sm font-bold text-white font-mono">{ITPI_PHONE_NUMBER}</p>
             </div>
           </a>
         </div>

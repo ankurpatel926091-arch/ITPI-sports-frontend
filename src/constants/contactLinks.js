@@ -6,4 +6,6 @@ export const LUCKNOW_AIRPORT_MAP_URL =
   'https://www.google.com/maps/search/?api=1&query=Chaudhary%20Charan%20Singh%20International%20Airport%20Lucknow';
 export const CHARBAGH_STATION_MAP_URL =
   'https://www.google.com/maps/search/?api=1&query=Charbagh%20Railway%20Station%20Lucknow';
-export const ITPI_PHONE_LINK = 'tel:+919415000000';
+export const ITPI_PHONE_NUMBER = '+91 98719 87360';
+export const ITPI_PHONE_LINK = 'tel:+919871987360';
+export const ITPI_WHATSAPP_LINK = 'https://wa.me/919871987360';

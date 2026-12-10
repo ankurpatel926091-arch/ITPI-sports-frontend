@@ -6,9 +6,9 @@ import {
   Calendar, Clock, HeartPulse, Utensils, Music, Megaphone,
   Briefcase, FileSpreadsheet, Download
 } from 'lucide-react';
-import leaderAnoopKumar from '../assets/images/leader_anoop_kumar.jpg';
-import leaderPushpendraKumar from '../assets/images/leader_pushpendra_kumar.jpg';
-import organisingCommitteeHero from '../assets/images/gallery_opening_ceremony.jpg';
+import leaderAnoopKumar from '../assets/images/leader_anoop_kumar.webp';
+import leaderPushpendraKumar from '../assets/images/leader_pushpendra_kumar.webp';
+import organisingCommitteeHero from '../assets/images/gallery_opening_ceremony.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function OrganisingCommitteePage() {

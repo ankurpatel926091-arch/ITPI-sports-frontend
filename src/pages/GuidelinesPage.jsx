@@ -8,8 +8,8 @@ import {
 } from 'lucide-react';
 import { EVENT_DETAILS } from '../data/eventData';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
-import guidelinesHeroBanner from '../assets/images/guidelines_hero_banner.jpg';
-import guidelinesSpotlight from '../assets/images/guidelines_spotlight.jpg';
+import guidelinesHeroBanner from '../assets/images/guidelines_hero_banner.webp';
+import guidelinesSpotlight from '../assets/images/guidelines_spotlight.webp';
 
 export default function GuidelinesPage() {
   const bank = EVENT_DETAILS.bankDetails;
@@ -127,7 +127,7 @@ export default function GuidelinesPage() {
                     <span className="text-[10px] font-bold text-slate-500 uppercase">Disciplines</span>
                   </div>
                   <div className="p-3 rounded-lg bg-slate-50 border border-slate-200 text-center">
-                    <span className="text-lg font-black text-emerald-600 block">₹ 2,360</span>
+                    <span className="text-lg font-black text-emerald-600 block">₹ 2,000</span>
                     <span className="text-[10px] font-bold text-slate-500 uppercase">Fee per Head</span>
                   </div>
                   <div className="p-3 rounded-lg bg-slate-50 border border-slate-200 text-center">
@@ -226,11 +226,11 @@ export default function GuidelinesPage() {
                       ITPI Member Registration Fee
                     </span>
                     <div className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
-                      ₹ 2,360/-
+                      ₹ 2,000/
                       <span className="text-xs font-normal text-slate-500 ml-1">/ person</span>
                     </div>
                     <p className="text-[11px] text-slate-700 mt-1.5 leading-relaxed text-justify">
-                      <strong>All Playing / Non Playing ITPI members</strong> accompanying the team must register for the event with a charge of <strong>Rs 2000/- plus 18% GST which is 2360/-</strong>. This will not include hotel accommodation on double sharing basis and all meals.
+                      <strong>All Playing / Non Playing ITPI members</strong> accompanying the team must register for the event with a charge of <strong>Rs 2,000/</strong>. This will not include hotel accommodation on double sharing basis and all meals.
                     </p>
                   </div>
 

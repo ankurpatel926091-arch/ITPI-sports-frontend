@@ -8,7 +8,7 @@ import leaderNkPatel from '../assets/images/leader_nk_patel.webp';
 import leaderPradeepKapoor from '../assets/images/leader_pradeep_kapoor.webp';
 import leaderDevenderReddy from '../assets/images/leader_devender_reddy.webp';
 import leaderVpKulshrestha from '../assets/images/leader_vp_kulshrestha.webp';
-import officeBearersHero from '../assets/images/origin_hero_banner.jpg';
+import officeBearersHero from '../assets/images/origin_hero_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function NationalOfficeBearersPage() {

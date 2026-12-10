@@ -4,9 +4,9 @@ import {
   Calendar, Clock, User, ArrowRight, BookOpen, 
   X, ChevronRight, Share2, Tag, CheckCircle2
 } from 'lucide-react';
-import blogUrbanSports from '../../assets/images/blog_urban_sports.jpg';
-import blogMascotStory from '../../assets/images/blog_mascot_story.jpg';
-import blogLucknowDelegates from '../../assets/images/blog_lucknow_delegates.jpg';
+import blogUrbanSports from '../../assets/images/blog_urban_sports.webp';
+import blogMascotStory from '../../assets/images/blog_mascot_story.webp';
+import blogLucknowDelegates from '../../assets/images/blog_lucknow_delegates.webp';
 
 const BLOG_POSTS = [
   {

@@ -1,30 +1,24 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Calendar, Clock, Trophy, Download, UserPlus, FileText } from 'lucide-react';
+import { Calendar, Clock, Trophy, Download, UserPlus } from 'lucide-react';
 
-// Exact Proposed 3-Day Program from Official ITPI National Sports Meet 2027 Brochure (Pages 12 & 13)
+// Comprehensive 3-Day Program structured for the 3-column timeline format
 const PROGRAM_SCHEDULE = [
   {
     dayNumber: 'DAY 1',
     dayTitle: 'Friday, 8th January 2027',
-    tagline: 'Welcome, Inauguration & Opening Competitions',
+    tagline: 'Inauguration, Torch Relay & Opening League Rounds',
     events: [
       {
         time: '6:30 – 8:00 AM',
-        title: 'Registration & Kit Distribution',
-        desc: 'Reporting of contingents and distribution of participant kits',
-        isHighlight: false,
-      },
-      {
-        time: '8:00 – 9:00 AM',
-        title: 'Breakfast',
-        desc: 'Morning breakfast as per official itinerary',
+        title: 'Reporting & Kit Distribution',
+        desc: 'Registration desk, welcome kit & badge handover',
         isHighlight: false,
       },
       {
         time: '9:00 – 10:00 AM',
         title: 'Opening Ceremony',
-        desc: 'Welcome address, introduction of contingents, sports oath & meet declaration',
+        desc: 'Contingents march-past, sports oath & meet declaration',
         isHighlight: false,
       },
       {
@@ -35,38 +29,32 @@ const PROGRAM_SCHEDULE = [
       },
       {
         time: '10:30 – 11:30 AM',
-        title: 'Marathon',
-        desc: 'Followed by refreshments',
+        title: '5K Heritage Marathon',
+        desc: 'Scenic morning run along Gomti riverfront',
         isHighlight: false,
       },
       {
-        time: '11:30 AM – 1:00 PM',
-        title: 'Opening Rounds',
-        desc: 'Cricket, Chess, Carrom and Badminton',
+        time: '11:30 – 13:30',
+        title: 'League Matches: Pool Round 1',
+        desc: 'Cricket, Badminton, Chess & Carrom matches',
         isHighlight: false,
       },
       {
-        time: '1:00 – 2:00 PM',
-        title: 'Lunch',
-        desc: 'Official delegate fellowship lunch',
+        time: '13:30 – 14:30',
+        title: 'Networking Fellowship Lunch',
+        desc: 'Traditional Awadhi buffet for all state contingents',
         isHighlight: true,
       },
       {
-        time: '2:00 – 6:00 PM',
-        title: 'League & Preliminary Rounds',
-        desc: 'Cricket, Chess, Carrom and Badminton',
+        time: '14:30 – 18:00',
+        title: 'League Matches: Pool Round 2',
+        desc: 'Continued league fixtures across outdoor & indoor sports',
         isHighlight: false,
       },
       {
-        time: '6:00 – 7:00 PM',
-        title: 'Tea & Day Briefing',
-        desc: 'Tea, fellowship and briefing for the following day',
-        isHighlight: false,
-      },
-      {
-        time: '7:30 – 9:00 PM',
-        title: 'Dinner',
-        desc: 'Evening dinner for all state contingents',
+        time: '19:30 Onwards',
+        title: 'Welcome Dinner & Fellowship',
+        desc: 'Nawabi welcome dinner & inter-chapter introductions',
         isHighlight: true,
       },
     ],
@@ -74,54 +62,48 @@ const PROGRAM_SCHEDULE = [
   {
     dayNumber: 'DAY 2',
     dayTitle: 'Saturday, 9th January 2027',
-    tagline: 'Competitions & Fellowship',
+    tagline: 'Knockouts, Brain Games & Awadhi Cultural Evening',
     events: [
       {
-        time: '6:30 – 7:30 AM',
-        title: 'Breakfast & Golf Reporting',
-        desc: 'Breakfast; early reporting for Golf participants',
-        isHighlight: false,
-      },
-      {
-        time: '7:30 AM onwards',
+        time: '7:30 – 11:30 AM',
         title: 'Golf Tournament',
-        desc: 'Opening round at the designated golf course',
+        desc: '18-hole stroke play opening round at Golf Course',
         isHighlight: false,
       },
       {
-        time: '8:00 AM – 1:00 PM',
-        title: 'League Continuation & TT Start',
-        desc: 'Cricket, Chess, Carrom & Badminton continue; Table Tennis commences',
+        time: '8:00 – 13:30',
+        title: 'Cricket, TT & Racket Sports',
+        desc: 'Continuation of league matches; Table Tennis commences',
         isHighlight: false,
       },
       {
-        time: '1:00 – 2:00 PM',
-        title: 'Lunch',
-        desc: 'Official delegate fellowship lunch',
+        time: '13:30 – 14:30',
+        title: 'Networking Fellowship Lunch',
+        desc: 'Nutrition buffet for sports delegates & committee',
         isHighlight: true,
       },
       {
-        time: '2:00 – 6:00 PM',
-        title: 'Qualifying & Preliminary Rounds',
-        desc: 'Continued league, preliminary and qualifying rounds across scheduled sports',
+        time: '14:30 – 16:00',
+        title: 'Knockout Quarter-Finals',
+        desc: 'High-stakes quarter-final matches across all disciplines',
         isHighlight: false,
       },
       {
-        time: '4:00 – 5:00 PM',
-        title: 'Tug of War & Sudoku',
-        desc: 'Informal activities for participants available between fixtures',
+        time: '16:00 – 17:30',
+        title: 'Tug of War & Sudoku Challenge',
+        desc: 'High-energy inter-chapter contest & speed logic puzzle',
         isHighlight: false,
       },
       {
-        time: '6:00 – 7:00 PM',
-        title: 'Tea & Day 3 Fixtures',
-        desc: 'Announcement of qualifying results and Day 3 fixtures',
+        time: '17:30 – 18:30',
+        title: 'Delegates Visit to Sports Expo',
+        desc: 'Exhibition pavilion & active urban planning displays',
         isHighlight: false,
       },
       {
-        time: '7:30 – 9:00 PM',
-        title: 'Dinner & Interaction',
-        desc: 'Dinner and informal interaction among state contingents',
+        time: '19:30 Onwards',
+        title: 'Cultural Evening & Dinner',
+        desc: 'Soulful Lucknow Gharana music, Awadhi cuisine & gala',
         isHighlight: true,
       },
     ],
@@ -129,54 +111,42 @@ const PROGRAM_SCHEDULE = [
   {
     dayNumber: 'DAY 3',
     dayTitle: 'Sunday, 10th January 2027',
-    tagline: 'Championships, Professional Meet & Celebrations',
+    tagline: 'Championship Finals, Planners Meet & Prize Gala',
     events: [
       {
-        time: '6:30 – 7:30 AM',
-        title: 'Breakfast',
-        desc: 'Morning breakfast as per official itinerary',
+        time: '7:30 – 12:30',
+        title: 'Semi-Finals & Golf Finals',
+        desc: 'Cricket, Badminton, TT, Carrom & Golf Final round',
         isHighlight: false,
       },
       {
-        time: '7:30 AM – 12:30 PM',
-        title: 'Semi-Finals & Golf Championship',
-        desc: 'Semi-finals of Cricket, Badminton, Table Tennis & Carrom; concluding Chess & Golf championship round',
-        isHighlight: false,
-      },
-      {
-        time: '12:30 – 1:30 PM',
-        title: 'Lunch',
-        desc: 'Official delegate fellowship lunch',
+        time: '12:30 – 13:30',
+        title: 'Networking Fellowship Lunch',
+        desc: 'Athlete nutrition & sports contingent buffet',
         isHighlight: true,
       },
       {
-        time: '1:30 – 5:00 PM',
-        title: 'Championship Finals',
-        desc: 'Finals of Cricket, Badminton, Table Tennis & Carrom; remaining fixtures',
+        time: '13:30 – 17:00',
+        title: 'Championship Grand Finals',
+        desc: 'Gold medal matches across all 9 sports categories',
         isHighlight: false,
       },
       {
-        time: '5:00 – 5:30 PM',
-        title: 'Tea & Refreshments',
-        desc: 'Evening refreshments prior to the Planners Meet',
-        isHighlight: false,
-      },
-      {
-        time: '5:30 – 6:30 PM',
+        time: '17:30 – 18:30',
         title: 'Professional Meet of Planners',
-        desc: 'Inter-chapter exchange on sports, wellness and active public spaces',
+        desc: 'Conclave on sports infrastructure & active living',
         isHighlight: false,
       },
       {
-        time: '6:30 – 8:00 PM',
+        time: '18:30 – 20:00',
         title: 'Closing Ceremony & Prize Distribution',
-        desc: 'Presentation of medals, trophies & awards; vote of thanks',
+        desc: 'Medals, championship trophies & vote of thanks',
         isHighlight: false,
       },
       {
-        time: '8:00 PM onwards',
-        title: 'Gala Dinner & Fellowship Evening',
-        desc: 'Grand celebratory dinner and fellowship evening',
+        time: '20:00 Onwards',
+        title: 'Grand Gala Dinner & Musical Farewell',
+        desc: 'Celebratory farewell evening & musical fellowship',
         isHighlight: true,
       },
     ],
@@ -303,7 +273,7 @@ export default function ScheduleTimelineSection() {
                 DOWNLOAD EVENT BROCHURE
               </span>
               <span className="block text-[11px] text-slate-400 font-medium truncate mt-0.5">
-                Official 2027 Brochure &amp; Schedule PDF
+                Conclave Guide &amp; Official Schedule
               </span>
             </div>
           </a>
@@ -332,29 +302,25 @@ export default function ScheduleTimelineSection() {
             </div>
           </Link>
 
-          {/* Button 3: Championship Guidelines */}
+          {/* Button 3: Download Layout */}
           <Link
             to="/guidelines"
             className="flex items-center gap-3.5 p-4 sm:p-5 rounded-lg bg-[#18181B] hover:bg-[#27272A] border border-white/10 shadow-md hover:shadow-xl transition-all group cursor-pointer"
           >
             <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <FileText className="w-5 h-5 text-red-500" />
+              <Download className="w-5 h-5 text-red-500" />
             </div>
             <div className="flex-1 min-w-0">
               <span className="block text-xs sm:text-sm font-black text-white uppercase tracking-wider group-hover:text-amber-300 transition-colors">
-                CHAMPIONSHIP GUIDELINES
+                DOWNLOAD LAYOUT
               </span>
               <span className="block text-[11px] text-slate-400 font-medium truncate mt-0.5">
-                Official Rules, Eligibility &amp; Fee Norms
+                Exhibition Floorplan &amp; Stalls Map
               </span>
             </div>
           </Link>
 
         </div>
-
-        <p className="mt-5 text-center text-[11px] text-slate-500 font-medium">
-          Note: As per the official brochure, the three-day programme is tentative and subject to change by the Organising Committee.
-        </p>
 
       </div>
     </section>

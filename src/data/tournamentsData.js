@@ -1,7 +1,7 @@
 // Comprehensive authentic data extracted from the official 36-page brochure of 2nd ITPI National Sports Meet 2027
 
 import sportCricket from '../assets/images/sport_cricket.webp';
-import galleryCricketAction from '../assets/images/gallery_cricket_action.jpg';
+import galleryCricketAction from '../assets/images/gallery_cricket_action.webp';
 import sportBadminton from '../assets/images/sport_badminton.webp';
 import sportTableTennis from '../assets/images/sport_table_tennis.webp';
 import sportChess from '../assets/images/sport_chess.webp';

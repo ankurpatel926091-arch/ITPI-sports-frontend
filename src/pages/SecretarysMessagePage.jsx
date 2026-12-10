@@ -6,8 +6,8 @@ import {
   Building2, Users, Trophy, Activity, Footprints,
   HeartPulse, Compass, Smile
 } from 'lucide-react';
-import leaderPushpendra from '../assets/images/leader_pushpendra_kumar.jpg';
-import secretaryHeroBanner from '../assets/images/secretary_hero_banner.jpg';
+import leaderPushpendra from '../assets/images/leader_pushpendra_kumar.webp';
+import secretaryHeroBanner from '../assets/images/secretary_hero_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function SecretarysMessagePage() {

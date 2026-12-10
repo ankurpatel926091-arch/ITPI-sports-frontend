@@ -26,6 +26,7 @@ import PublicationsPage from './pages/PublicationsPage';
 import NationalOfficeBearersPage from './pages/NationalOfficeBearersPage';
 import NationalSportsCommitteePage from './pages/NationalSportsCommitteePage';
 import OrganisingCommitteePage from './pages/OrganisingCommitteePage';
+import UpOrganisingCommitteePage from './pages/UpOrganisingCommitteePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 export default function App() {
@@ -59,6 +60,8 @@ export default function App() {
               <Route path="/team/national-sports-committee" element={<NationalSportsCommitteePage />} />
               <Route path="/national-sports-committee" element={<NationalSportsCommitteePage />} />
               <Route path="/team-itpi/organising-committee-uprc" element={<OrganisingCommitteePage />} />
+              <Route path="/team-itpi/organising-committee-members" element={<UpOrganisingCommitteePage />} />
+              <Route path="/team-itpi/up-chapter-members" element={<UpOrganisingCommitteePage />} />
               <Route path="/team/organising-committee" element={<OrganisingCommitteePage />} />
               <Route path="/organising-committee" element={<OrganisingCommitteePage />} />
               <Route path="/team-itpi" element={<NationalOfficeBearersPage />} />

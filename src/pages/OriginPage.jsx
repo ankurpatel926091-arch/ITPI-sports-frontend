@@ -5,8 +5,8 @@ import {
   ArrowRight, ShieldCheck, Compass, CheckCircle2,
   Calendar, FileText, ChevronRight, Landmark, BookOpen
 } from 'lucide-react';
-import itpiHqImg from '../assets/images/itpi_hq_building_hd.jpg';
-import originHeroBanner from '../assets/images/origin_hero_banner.jpg';
+import itpiHqImg from '../assets/images/itpi_hq_building_hd.webp';
+import originHeroBanner from '../assets/images/origin_hero_banner.webp';
 import { ITPI_OFFICE_MAP_URL } from '../constants/contactLinks';
 
 export default function OriginPage() {

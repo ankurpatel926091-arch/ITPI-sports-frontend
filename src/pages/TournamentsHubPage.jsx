@@ -5,7 +5,7 @@ import {
   ShieldCheck, CheckCircle2, Search, Filter, Award, X
 } from 'lucide-react';
 import { TOURNAMENTS_LIST } from '../data/tournamentsData';
-import guidelinesHeroBanner from '../assets/images/guidelines_hero_banner.jpg';
+import guidelinesHeroBanner from '../assets/images/guidelines_hero_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function TournamentsHubPage() {

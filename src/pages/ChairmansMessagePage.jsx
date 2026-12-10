@@ -5,8 +5,8 @@ import {
   ArrowRight, ChevronRight, CheckCircle2, ShieldCheck,
   Building2, Users, HeartHandshake, FileText
 } from 'lucide-react';
-import leaderAnoop from '../assets/images/leader_anoop_kumar.jpg';
-import chairmanHeroBanner from '../assets/images/chairman_hero_banner.jpg';
+import leaderAnoop from '../assets/images/leader_anoop_kumar.webp';
+import chairmanHeroBanner from '../assets/images/chairman_hero_banner.webp';
 
 
 export default function ChairmansMessagePage() {

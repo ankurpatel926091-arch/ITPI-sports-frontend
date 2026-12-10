@@ -28,7 +28,7 @@ import {
 import { LUCKNOW_MAP_URL } from "../../constants/contactLinks";
 import logo from "../../assets/images/logo.png";
 import sportCricket from "../../assets/images/sport_cricket.webp";
-import galleryCricketAction from "../../assets/images/gallery_cricket_action.jpg";
+import galleryCricketAction from "../../assets/images/gallery_cricket_action.webp";
 import sportBadminton from "../../assets/images/sport_badminton.webp";
 import sportTableTennis from "../../assets/images/sport_table_tennis.webp";
 import sportChess from "../../assets/images/sport_chess.webp";
@@ -215,8 +215,14 @@ export default function Navbar() {
           path: "/team-itpi/national-sports-committee",
           icon: Trophy,
         },
+        
         {
-          name: "ITPI Organising Committee UP Regional Chapter",
+          name: "ITPI Organising Committee UP Chapter",
+          path: "/team-itpi/organising-committee-members",
+          icon: Users,
+        },
+        {
+          name: " UPRC Host Operations & Committees",
           path: "/team-itpi/organising-committee-uprc",
           icon: Building2,
         },

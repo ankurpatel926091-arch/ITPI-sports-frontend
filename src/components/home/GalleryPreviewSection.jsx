@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Camera, ChevronLeft, ChevronRight, X } from 'lucide-react';
-import galleryOpeningCeremony from '../../assets/images/gallery_opening_ceremony.jpg';
-import galleryCricketAction from '../../assets/images/gallery_cricket_action.jpg';
-import galleryAwardGala from '../../assets/images/gallery_award_gala.jpg';
-import galleryCulturalKathak from '../../assets/images/gallery_cultural_kathak.jpg';
-import blogLucknowDelegates from '../../assets/images/blog_lucknow_delegates.jpg';
-import lucknowLandmarksBanner from '../../assets/images/lucknow_landmarks_banner.jpg';
+import galleryOpeningCeremony from '../../assets/images/gallery_opening_ceremony.webp';
+import galleryCricketAction from '../../assets/images/gallery_cricket_action.webp';
+import galleryAwardGala from '../../assets/images/gallery_award_gala.webp';
+import galleryCulturalKathak from '../../assets/images/gallery_cultural_kathak.webp';
+import blogLucknowDelegates from '../../assets/images/blog_lucknow_delegates.webp';
+import lucknowLandmarksBanner from '../../assets/images/lucknow_landmarks_banner.webp';
 
 const GALLERY_PREVIEW = [
   {

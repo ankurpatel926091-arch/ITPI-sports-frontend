@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Quote, ChevronDown, ChevronUp, Award, MapPin, CheckCircle2, Building2 } from 'lucide-react';
 import { LEADERSHIP_MESSAGES } from '../../data/eventData';
-import leaderAnoop from '../../assets/images/leader_anoop_kumar.jpg';
-import leaderPushpendra from '../../assets/images/leader_pushpendra_kumar.jpg';
+import leaderAnoop from '../../assets/images/leader_anoop_kumar.webp';
+import leaderPushpendra from '../../assets/images/leader_pushpendra_kumar.webp';
 
 export default function LeadershipMessagesSection() {
   const [expanded, setExpanded] = useState({ 0: false, 1: false });

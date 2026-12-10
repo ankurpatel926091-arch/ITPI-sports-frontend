@@ -7,14 +7,14 @@ import {
 import { Link } from 'react-router-dom';
 
 // Import All High-Resolution Event & Gallery Assets
-import galleryOpeningCeremony from '../assets/images/gallery_opening_ceremony.jpg';
-import galleryCricketAction from '../assets/images/gallery_cricket_action.jpg';
-import galleryAwardGala from '../assets/images/gallery_award_gala.jpg';
-import galleryCulturalKathak from '../assets/images/gallery_cultural_kathak.jpg';
-import blogUrbanSports from '../assets/images/blog_urban_sports.jpg';
-import blogMascotStory from '../assets/images/blog_mascot_story.jpg';
-import blogLucknowDelegates from '../assets/images/blog_lucknow_delegates.jpg';
-import lucknowLandmarksBanner from '../assets/images/lucknow_landmarks_banner.jpg';
+import galleryOpeningCeremony from '../assets/images/gallery_opening_ceremony.webp';
+import galleryCricketAction from '../assets/images/gallery_cricket_action.webp';
+import galleryAwardGala from '../assets/images/gallery_award_gala.webp';
+import galleryCulturalKathak from '../assets/images/gallery_cultural_kathak.webp';
+import blogUrbanSports from '../assets/images/blog_urban_sports.webp';
+import blogMascotStory from '../assets/images/blog_mascot_story.webp';
+import blogLucknowDelegates from '../assets/images/blog_lucknow_delegates.webp';
+import lucknowLandmarksBanner from '../assets/images/lucknow_landmarks_banner.webp';
 import posterMascot from '../assets/images/poster_mascot.webp';
 import lucknowChikankari from '../assets/images/lucknow_chikankari.webp';
 import sportBadminton from '../assets/images/sport_badminton.webp';
@@ -403,7 +403,7 @@ export default function GalleryPage() {
             {/* Download button */}
             <a
               href={activeImage.src}
-              download={`ITPI_Sports_Meet_${activeImage.id}.jpg`}
+              download={`ITPI_Sports_Meet_${activeImage.id}.webp`}
               aria-label="Download high resolution image"
               className="p-2.5 rounded-full bg-white/20 hover:bg-white/35 text-white backdrop-blur-md transition-colors"
               title="Download image"

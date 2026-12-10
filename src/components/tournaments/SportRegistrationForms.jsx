@@ -406,10 +406,7 @@ export default function SportRegistrationForms({ sport }) {
     if (type === 'team') {
       const tableRowsHtml = config.groups
         .map((group) => {
-          const banner = group.label
-            ? `<tr><td colspan="${config.hasAgeColumn ? 5 : 4}" style="background:#fde68a;color:#08295E;font-weight:800;text-align:center;padding:6px;border:1px solid #1e3a8a;">${esc(group.label)}</td></tr>`
-            : '';
-          const rows = group.slots
+          return group.slots
             .map((sl) => {
               const r = rosterRows[sl] || {};
               return `
@@ -423,7 +420,6 @@ export default function SportRegistrationForms({ sport }) {
               `;
             })
             .join('');
-          return banner + rows;
         })
         .join('');
 
@@ -693,17 +689,6 @@ export default function SportRegistrationForms({ sport }) {
               <tbody className="divide-y divide-blue-900/20 text-xs">
                 {config.groups.map((group, gIdx) => (
                   <React.Fragment key={gIdx}>
-                    {group.label && (
-                      <tr>
-                        <td
-                          colSpan={config.hasAgeColumn ? 5 : 4}
-                          className={`py-1.5 px-3 sm:py-2 sm:px-4 text-center font-black text-[11px] sm:text-sm border-y border-blue-900/30 ${group.bannerBg}`}
-                        >
-                          {group.label}
-                        </td>
-                      </tr>
-                    )}
-
                     {group.slots.map((sl) => {
                       const row = rosterRows[sl] || { name: '', membershipNo: '', city: '', age: '' };
                       return (
@@ -762,11 +747,11 @@ export default function SportRegistrationForms({ sport }) {
 
           {/* Official Signature Preview & Actions */}
           <div className="pt-3 sm:pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div className="hidden sm:flex items-center gap-6 text-[11px] font-bold text-slate-500">
+            {/* <div className="hidden sm:flex items-center gap-6 text-[11px] font-bold text-slate-500">
               <span>Signature of Captain</span>
               <span>&bull;</span>
               <span>Signature of the Chapter Chairman with seal</span>
-            </div>
+            </div> */}
 
             <div className="flex flex-wrap items-center justify-between sm:justify-end gap-2.5 w-full sm:w-auto">
               <button

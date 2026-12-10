@@ -4,13 +4,13 @@ import {
   BookOpen, Download, FileText, ChevronRight, Trophy,
   CheckCircle2, ExternalLink, ArrowRight, Users, CalendarDays
 } from 'lucide-react';
-import brochureCover from '../assets/images/gallery_opening_ceremony.jpg';
+import brochureCover from '../assets/images/gallery_opening_ceremony.webp';
 import publicationsHeroBanner from '../assets/images/publications_hero_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function PublicationsPage() {
   const brochureUrl =
-    '/ITPI_Sports_Meet_Brochure_Edited_compressed%20(1).pdf';
+    '/ITPI_Sports_Meet.pdf';
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
