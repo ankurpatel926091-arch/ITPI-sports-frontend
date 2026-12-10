@@ -20,6 +20,7 @@ import mayankSinghImg from '../assets/ITPI Org commitee/Mayank Singh.jpg';
 import radhaKrishanImg from '../assets/ITPI Org commitee/Radha Krishan.jpg';
 import hiteshKumarImg from '../assets/ITPI Org commitee/Hitesh Kumar.jpg';
 import manojYadavImg from '../assets/ITPI Org commitee/Manoj Kumar Yadav.jpg';
+import vijaySinghImg from '../assets/ITPI Org commitee/Vijay Singh.webp';
 import varshaImg from '../assets/ITPI Org commitee/Varsha.jpg';
 import alokVermaImg from '../assets/ITPI Org commitee/Alok Verma.jpg';
 import vinayVishwakarmaImg from '../assets/ITPI Org commitee/Vinay Vishwakarma.jpg';
@@ -52,7 +53,7 @@ const COMMITTEE_MEMBERS = [
   { name: 'Radha Krishan', initials: 'RK', image: radhaKrishanImg, imageScale: 0.94, imageFit: 'contain' },
   { name: 'Hitesh Kumar', initials: 'HK', image: hiteshKumarImg },
   { name: 'Manoj Kumar Yadav', initials: 'MY', image: manojYadavImg },
-  { name: 'Vijay Singh', initials: 'VS', image: null },
+  { name: 'Vijay Singh', initials: 'VS', image: vijaySinghImg },
   { name: 'Varsha', initials: 'V', image: varshaImg, imageScale: 1.5 },
   { name: 'Alok Verma', initials: 'AV', image: alokVermaImg },
   { name: 'Vinay Vishwakarma', initials: 'VV', image: vinayVishwakarmaImg },

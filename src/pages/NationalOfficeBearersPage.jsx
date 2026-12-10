@@ -310,6 +310,7 @@ export default function NationalOfficeBearersPage() {
                     src={leaderDevenderReddy}
                     alt="TPr. S. Devender Reddy - Vice President"
                     className="w-full h-full object-cover object-top rounded-full bg-slate-100"
+                    style={{ filter: 'brightness(1.1) contrast(1.08) saturate(1.04)' }}
                   />
                 </div>
                 <div className="mt-3 inline-block bg-[#0F3D8C] text-white text-[11px] font-black px-4 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
@@ -327,6 +328,7 @@ export default function NationalOfficeBearersPage() {
                     src={leaderVpKulshrestha}
                     alt="TPr. V. P. Kulshrestha - Secretary General"
                     className="w-full h-full object-cover object-top rounded-full bg-slate-100"
+                    style={{ filter: 'brightness(1.1) contrast(1.08) saturate(1.04)' }}
                   />
                 </div>
                 <div className="mt-3 inline-block bg-[#0F3D8C] text-white text-[11px] font-black px-4 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
