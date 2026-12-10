@@ -49,11 +49,11 @@ const COMMITTEE_MEMBERS = [
   { name: 'Vaibhav Prateek Srivastava', initials: 'VS', image: vaibhavImg },
   { name: 'Anshu Singh', initials: 'AS', image: anshuSinghImg },
   { name: 'Mayank Singh', initials: 'MS', image: mayankSinghImg },
-  { name: 'Radha Krishan', initials: 'RK', image: radhaKrishanImg },
+  { name: 'Radha Krishan', initials: 'RK', image: radhaKrishanImg, imageScale: 0.94, imageFit: 'contain' },
   { name: 'Hitesh Kumar', initials: 'HK', image: hiteshKumarImg },
   { name: 'Manoj Kumar Yadav', initials: 'MY', image: manojYadavImg },
   { name: 'Vijay Singh', initials: 'VS', image: null },
-  { name: 'Varsha', initials: 'V', image: varshaImg },
+  { name: 'Varsha', initials: 'V', image: varshaImg, imageScale: 1.5 },
   { name: 'Alok Verma', initials: 'AV', image: alokVermaImg },
   { name: 'Vinay Vishwakarma', initials: 'VV', image: vinayVishwakarmaImg },
   { name: 'Ghanshyam Yadav', initials: 'GY', image: ghanshyamYadavImg },
@@ -62,7 +62,15 @@ const COMMITTEE_MEMBERS = [
   { name: 'Rajesh Pandey', initials: 'RP', image: rajeshPandeyImg },
 ];
 
-function PortraitAvatar({ name, image, initials, size = 'md' }) {
+function PortraitAvatar({
+  name,
+  image,
+  initials,
+  size = 'md',
+  imageScale = 1,
+  imagePosition = 'top',
+  imageFit = 'cover',
+}) {
   const sizeClass =
     size === 'lg'
       ? 'w-28 h-28 sm:w-32 sm:h-32'
@@ -73,12 +81,21 @@ function PortraitAvatar({ name, image, initials, size = 'md' }) {
       <div
         className={`${sizeClass} rounded-full p-1 bg-gradient-to-tr from-[#A00B18] via-amber-400 to-[#0F3D8C] shadow-lg mx-auto shrink-0`}
       >
-        <img
-          src={image}
-          alt={name}
-          loading="lazy"
-          className="w-full h-full object-cover object-top rounded-full bg-white group-hover:scale-105 transition-transform duration-300"
-        />
+        <div className="w-full h-full overflow-hidden rounded-full bg-white">
+          <img
+            src={image}
+            alt={name}
+            loading="lazy"
+            className={`w-full h-full object-cover rounded-full transition-transform duration-300 ${
+              imageScale === 1 ? 'group-hover:scale-105' : ''
+            }`}
+            style={{
+              objectFit: imageFit,
+              objectPosition: imagePosition,
+              ...(imageScale === 1 ? {} : { transform: `scale(${imageScale})` }),
+            }}
+          />
+        </div>
       </div>
     );
   }
@@ -214,6 +231,9 @@ export default function UpOrganisingCommitteePage() {
                     image={member.image}
                     initials={member.initials}
                     size="md"
+                    imageScale={member.imageScale}
+                    imagePosition={member.imagePosition}
+                    imageFit={member.imageFit}
                   />
                   <div className="space-y-0.5">
                     <h4 className="text-xs sm:text-sm font-black text-[#A00B18] tracking-tight leading-snug">
