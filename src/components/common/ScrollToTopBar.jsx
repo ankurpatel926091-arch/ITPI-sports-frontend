@@ -56,7 +56,7 @@ export default function ScrollToTopBar() {
 
       {/* 2. FLOATING SIDE SCROLL TO TOP BUTTON (Bottom-Right) */}
       <div
-        className={`fixed bottom-[10.25rem] right-4 sm:bottom-[11.25rem] sm:right-8 z-40 transition-all duration-300 ${
+        className={`fixed bottom-4 right-0 sm:bottom-6 sm:right-0 z-40 transition-all duration-300 ${
           isVisible
             ? 'opacity-100 translate-y-0 pointer-events-auto scale-100'
             : 'opacity-0 translate-y-6 pointer-events-none scale-75'
