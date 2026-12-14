@@ -1,9 +1,14 @@
 import React from 'react';
-import { Landmark, Music, Utensils, Palette, MapPin, Sun, Navigation, Plane, Train, Compass, ExternalLink } from 'lucide-react';
+import { Landmark, Music, Utensils, Palette, MapPin, Sun, Navigation, Plane, Train, Compass, ExternalLink, Building2, Wifi, Waves, Dumbbell, Sparkles } from 'lucide-react';
 import { LUCKNOW_MAP_URL } from '../constants/contactLinks';
 import chikankariImg from '../assets/images/lucknow_chikankari.webp';
 import monumentsImg from '../assets/images/lucknow_monuments.webp';
 import kathakImg from '../assets/images/lucknow_kathak.webp';
+import ramadaDayImg from '../assets/images/ramada_day.webp';
+import ramadaNightImg from '../assets/images/ramada_night.webp';
+import ramadaBanquetImg from '../assets/images/ramada_banquet.webp';
+import ramadaConferenceImg from '../assets/images/ramada_conference.webp';
+import ramadaQrImg from '../assets/images/ramada_location_qr.webp';
 import ExperienceLucknowSection from '../components/home/ExperienceLucknowSection';
 
 export default function LucknowGuidePage() {
@@ -148,6 +153,109 @@ export default function LucknowGuidePage() {
             </div>
           </div>
 
+        </div>
+
+        {/* Official Hospitality & Stay: Hotel Ramada (Brochure Page 7) */}
+        <div className="rounded-xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm mb-10 sm:mb-12 space-y-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-100 pb-5">
+            <div>
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#DC2626]">
+                <Building2 className="w-3.5 h-3.5" />
+                <span>Official Delegate Accommodation</span>
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
+                Your Stay at Hotel Ramada
+              </h2>
+              <p className="text-xs sm:text-sm font-bold text-[#0F3D8C] mt-0.5">
+                Ramada by Wyndham Lucknow
+              </p>
+            </div>
+            <div className="text-xs text-slate-600 bg-slate-50 px-3.5 py-2 rounded-lg border border-slate-200">
+              <span className="font-bold text-slate-900 block">Official Address</span>
+              Junabganj, Lucknow–Kanpur Road, Lucknow, Uttar Pradesh – 226401
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            {/* Left Photo Collage */}
+            <div className="lg:col-span-8 space-y-3">
+              <div className="rounded-xl overflow-hidden border border-slate-200 shadow-xs aspect-[21/9]">
+                <img
+                  src={ramadaDayImg}
+                  alt="Ramada by Wyndham Lucknow Exterior"
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className="rounded-lg overflow-hidden border border-slate-200 aspect-[16/10]">
+                  <img
+                    src={ramadaNightImg}
+                    alt="Ramada Lucknow Evening View"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="rounded-lg overflow-hidden border border-slate-200 aspect-[16/10]">
+                  <img
+                    src={ramadaBanquetImg}
+                    alt="Ramada Banquet Dining Hall"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="rounded-lg overflow-hidden border border-slate-200 aspect-[16/10]">
+                  <img
+                    src={ramadaConferenceImg}
+                    alt="Ramada Conference & Event Space"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            {/* Right Amenities & Location QR */}
+            <div className="lg:col-span-4 space-y-4 flex flex-col justify-between h-full">
+              <div className="p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  Set on the Lucknow–Kanpur Road, the property offers comfortable air-conditioned rooms, free Wi-Fi, an outdoor infinity pool, spa, fitness centre and large banquet and conference spaces.
+                </p>
+                <div className="grid grid-cols-2 gap-2 pt-2 text-[11px] font-semibold text-slate-700">
+                  <span className="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-lg border border-slate-200">
+                    <Wifi className="w-3.5 h-3.5 text-[#0F3D8C]" /> Free Wi-Fi &amp; AC
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-lg border border-slate-200">
+                    <Waves className="w-3.5 h-3.5 text-[#0F3D8C]" /> Infinity Pool
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-lg border border-slate-200">
+                    <Sparkles className="w-3.5 h-3.5 text-[#DC2626]" /> Spa &amp; Lounge
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-lg border border-slate-200">
+                    <Dumbbell className="w-3.5 h-3.5 text-[#DC2626]" /> Fitness Centre
+                  </span>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-xl bg-gradient-to-br from-[#081A3A] to-[#0F3D8C] text-white flex items-center gap-4 shadow-md">
+                <div className="w-20 h-20 rounded-lg bg-white p-1.5 shrink-0">
+                  <img
+                    src={ramadaQrImg}
+                    alt="Scan QR code for Hotel Ramada location"
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+                <div className="space-y-1 text-xs">
+                  <span className="font-bold text-amber-300 uppercase tracking-wider text-[10px] block">
+                    Hotel Navigation
+                  </span>
+                  <p className="font-semibold text-white leading-snug">
+                    Scan the QR code for the Hotel Ramada location on Google Maps.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Travel & Connectivity Guide */}

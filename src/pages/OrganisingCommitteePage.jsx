@@ -17,7 +17,7 @@ export default function OrganisingCommitteePage() {
   // Core Host Leadership
   const hostLeadership = [
     {
-      name: 'TPr. Anoop Kumar Shrivastava',
+      name: 'TPr. Anoop Kumar Srivastava',
       designation: 'Patron & Host Chairman',
       subTitle: 'Chairman, ITPI UP Regional Chapter',
       image: leaderAnoopKumar,
@@ -32,31 +32,25 @@ export default function OrganisingCommitteePage() {
     }
   ];
 
-  // Key Co-Convenors & Advisors
+  // Key Convenor & Co-Convenors (Brochure Page 26)
   const convenors = [
     {
-      name: 'Dr. Raj Kumar Udayan',
-      role: 'Co-Convenor & Technical In-Charge',
-      chapter: 'Executive Member, ITPI UPRC',
-      tag: 'Technical'
+      name: 'Dr. R. K. Udayan',
+      role: 'Convenor',
+      chapter: 'ITPI Uttar Pradesh Regional Chapter',
+      tag: 'Convenor'
     },
     {
-      name: 'TPr. Prem Prakash Singh',
-      role: 'Co-Convenor & Hospitality Head',
-      chapter: 'Senior Member, ITPI UPRC',
-      tag: 'Hospitality'
+      name: 'Sanjeev Kashyap',
+      role: 'Co-Convenor',
+      chapter: 'ITPI Uttar Pradesh Regional Chapter',
+      tag: 'Co-Convenor'
     },
     {
-      name: 'Prof. Dr. Ashwani Luthra',
-      role: 'Chief Academic & Tournament Advisor',
-      chapter: 'Council Member, ITPI',
-      tag: 'Governance'
-    },
-    {
-      name: 'TPr. Akash Dhirendra Jha',
-      role: 'Co-Convenor & Venue Operations',
-      chapter: 'Executive Member, ITPI UPRC',
-      tag: 'Logistics'
+      name: 'Devesh Mani Tripathi',
+      role: 'Co-Convenor',
+      chapter: 'ITPI Uttar Pradesh Regional Chapter',
+      tag: 'Co-Convenor'
     }
   ];
 
@@ -253,7 +247,7 @@ export default function OrganisingCommitteePage() {
                 Host Steering Team
               </span>
               <h2 className="text-xl sm:text-2xl font-black text-[#081A3A] tracking-tight">
-                Co-Convenors & Senior Advisory Board
+                Convenor &amp; Co-Convenors
               </h2>
             </div>
             <span className="text-xs text-slate-600 font-medium">
@@ -261,7 +255,7 @@ export default function OrganisingCommitteePage() {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {convenors.map((c, idx) => (
               <div
                 key={idx}

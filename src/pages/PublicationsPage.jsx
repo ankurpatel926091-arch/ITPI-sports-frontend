@@ -145,7 +145,7 @@ export default function PublicationsPage() {
               <div className="mt-7 flex flex-col gap-3 border-t border-slate-100 pt-5 sm:flex-row">
                 <a
                   href={brochureUrl}
-                  download="ITPI_Sports_Meet_Brochure_Edited_compressed (1).pdf"
+                  download="ITPI_Sports_Meet_Brochure_v16.pdf"
                   className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#081A3A] px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-white shadow-md transition-all hover:bg-[#DC2626]"
                 >
                   <Download className="h-4 w-4" />

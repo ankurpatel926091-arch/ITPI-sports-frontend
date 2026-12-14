@@ -6,27 +6,36 @@ import {
 } from 'lucide-react';
 import leaderAnoopKumar from '../assets/images/leader_anoop_kumar.webp';
 import leaderPushpendraKumar from '../assets/images/leader_pushpendra_kumar.webp';
+import leaderRahulKumar from '../assets/images/leader_rahul_kumar.webp';
 import leaderRajKumarUdayan from '../assets/ITPI Org commitee/Raj Kumar Udayan (Co-convener.jpg';
 import sportsCommitteeHero from '../assets/images/cricket_stadium_action.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function NationalSportsCommitteePage() {
-  // 14 Verbatim State Members from Official Brochure Scan
+  // 22 Verbatim State & HQ Members from Official Brochure (v16, Page 25)
   const stateMembers = [
+    { name: 'TPr. Reena Kanojiya', role: 'Member', chapter: 'ITPI Headquarters', code: 'HQ' },
+    { name: 'Dr. D. Srinivas', role: 'Member', chapter: 'Andhra Pradesh Regional Chapter', code: 'AP' },
     { name: 'TPr. Pradeep Kumar Kori', role: 'Member', chapter: 'Bihar Regional Chapter', code: 'BR' },
+    { name: 'Sh. Saumye Khanna', role: 'Member', chapter: 'Delhi Regional Chapter', code: 'DL' },
+    { name: 'TPr. Sanjay A. Halornekar', role: 'Member', chapter: 'Goa Regional Chapter', code: 'GA' },
     { name: 'TPr. Rasik Sharma', role: 'Member', chapter: 'Himachal Pradesh Regional Chapter', code: 'HP' },
+    { name: 'TPr. Shyanil Patel', role: 'Member', chapter: 'Gujarat Regional Chapter', code: 'GJ' },
     { name: 'TPr. Yajan Chaudhary', role: 'Member', chapter: 'Haryana Regional Chapter', code: 'HR' },
     { name: 'TPr. Raashid Aslam Moghal', role: 'Member', chapter: 'Jammu and Kashmir Regional Chapter', code: 'JK' },
     { name: 'TPr. Avishek Kumar Singh', role: 'Member', chapter: 'Jharkhand Regional Chapter', code: 'JH' },
     { name: 'TPr. Prakash R', role: 'Member', chapter: 'Karnataka Regional Chapter', code: 'KA' },
+    { name: 'Sri. Vineesh Vidyadharan', role: 'Member', chapter: 'Kerala Regional Chapter', code: 'KL' },
     { name: 'TPr. Jai Singh', role: 'Member', chapter: 'Madhya Pradesh Regional Chapter', code: 'MP' },
+    { name: 'TPr. Deepti Gawde', role: 'Member', chapter: 'Maharashtra (Mumbai) Regional Chapter', code: 'MH' },
+    { name: 'TPr. Amit S. Shirpurkar', role: 'Member', chapter: 'Maharashtra (Nagpur) Regional Chapter', code: 'MH' },
     { name: 'TPr. Subhadeep Bhattacharjee', role: 'Member', chapter: 'North East Regional Chapter', code: 'NE' },
+    { name: 'TPr. Shreyash Subudhi', role: 'Member', chapter: 'Odisha Regional Chapter', code: 'OD' },
     { name: 'TPr. Subash Chandra Sharma', role: 'Member', chapter: 'Rajasthan Regional Chapter', code: 'RJ' },
     { name: 'TPr. Sudarsana Murthy', role: 'Member', chapter: 'Tamil Nadu Regional Chapter', code: 'TN' },
     { name: 'TPr. B. Jeevan Babu', role: 'Member', chapter: 'Telangana Regional Chapter', code: 'TS' },
     { name: 'TPr. Preeti Saini', role: 'Member', chapter: 'Uttarakhand Regional Chapter', code: 'UK' },
-    { name: 'TPr. Sayan Acharjee', role: 'Member', chapter: 'West Bengal Regional Chapter', code: 'WB' },
-    { name: 'TPr. Sanjay A. Halornekar', role: 'Member', chapter: 'Goa Regional Chapter', code: 'GA' }
+    { name: 'TPr. Sayan Acharjee', role: 'Member', chapter: 'West Bengal Regional Chapter', code: 'WB' }
   ];
 
   return (
@@ -103,7 +112,7 @@ export default function NationalSportsCommitteePage() {
                     <div className="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#A00B18] via-amber-400 to-[#0F3D8C] shadow-lg mb-1">
                       <img
                         src={leaderAnoopKumar}
-                        alt="TPr. Anoop Kumar Shrivastava"
+                        alt="TPr. Anoop Kumar Srivastava"
                         className="w-full h-full object-cover object-top rounded-full"
                       />
                     </div>
@@ -112,7 +121,7 @@ export default function NationalSportsCommitteePage() {
                     </div>
                     <div>
                       <h3 className="text-lg sm:text-xl font-black text-[#A00B18] tracking-tight">
-                        TPr. Anoop Kumar Shrivastava
+                        TPr. Anoop Kumar Srivastava
                       </h3>
                       <p className="text-xs sm:text-sm font-bold text-slate-800 mt-0.5">
                         UP Regional Chapter
@@ -144,10 +153,12 @@ export default function NationalSportsCommitteePage() {
 
                   {/* Bottom Left: CO-CHAIRMAN */}
                   <div className="flex flex-col items-center text-center space-y-3 pt-4 md:pt-6 border-t md:border-t-0 border-slate-200">
-                    <div className="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#08295E] to-blue-500 shadow-lg flex items-center justify-center bg-white mb-1">
-                      <div className="w-full h-full rounded-full bg-slate-100 flex flex-col items-center justify-center text-slate-700">
-                        <span className="text-2xl font-black text-[#08295E]">RK</span>
-                      </div>
+                    <div className="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#A00B18] via-amber-400 to-[#0F3D8C] shadow-lg mb-1">
+                      <img
+                        src={leaderRahulKumar}
+                        alt="TPr. Rahul Kumar"
+                        className="w-full h-full object-cover object-top rounded-full bg-white"
+                      />
                     </div>
                     <div className="inline-block bg-[#08295E] text-white px-6 py-1 rounded-md text-xs font-black uppercase tracking-widest shadow-xs">
                       CO-CHAIRMAN
@@ -189,33 +200,38 @@ export default function NationalSportsCommitteePage() {
                 {/* Horizontal Line before State Members */}
                 <div className="w-full h-[1.5px] bg-slate-300 my-4"></div>
 
-                {/* 14 State Members List (Matching Official Red Curved Tick Mark Style) */}
+                {/* 22 State & HQ Members List (2 Explicit Columns matching Brochure Page 25) */}
                 <div className="space-y-4 px-1 sm:px-3">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
-                    {stateMembers.map((member, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 py-0.5 group">
-                        <div className="w-4 h-4 mt-0.5 shrink-0 flex items-center justify-center">
-                          <svg viewBox="0 0 24 24" fill="none" className="w-4 h-4">
-                            <path
-                              d="M4 12L9 17L20 6"
-                              stroke="#A00B18"
-                              strokeWidth="3.5"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                            />
-                          </svg>
-                        </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                    {[stateMembers.slice(0, 11), stateMembers.slice(11)].map((columnMembers, colIdx) => (
+                      <div key={colIdx} className="space-y-3.5">
+                        {columnMembers.map((member, idx) => (
+                          <div key={idx} className="flex items-start gap-2.5 py-0.5 group">
+                            <div className="w-4 h-4 mt-1 shrink-0 flex items-center justify-center">
+                              <svg viewBox="0 0 24 24" fill="none" className="w-4 h-4">
+                                <path
+                                  d="M4 12L9 17L20 6"
+                                  stroke="#A00B18"
+                                  strokeWidth="3.5"
+                                  strokeLinecap="round"
+                                  strokeLinejoin="round"
+                                />
+                              </svg>
+                            </div>
 
-                        <div className="text-sm leading-snug">
-                          <span className="font-bold text-slate-900 group-hover:text-[#A00B18] transition-colors">
-                            {member.name}
-                          </span>{' '}
-                          <span className="font-semibold text-slate-700">({member.role})</span>{' '}
-                          <span className="text-slate-400">|</span>{' '}
-                          <span className="font-medium text-slate-800">
-                            {member.chapter}
-                          </span>
-                        </div>
+                            <div className="text-sm leading-snug">
+                              <div>
+                                <span className="font-bold text-slate-900 group-hover:text-[#A00B18] transition-colors">
+                                  {member.name}
+                                </span>{' '}
+                                <span className="font-semibold text-slate-600">({member.role})</span>
+                              </div>
+                              <div className="text-xs sm:text-[13px] font-medium text-slate-700 mt-0.5">
+                                {member.chapter}
+                              </div>
+                            </div>
+                          </div>
+                        ))}
                       </div>
                     ))}
                   </div>

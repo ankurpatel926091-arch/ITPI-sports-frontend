@@ -12,13 +12,13 @@ import officeBearersHero from '../assets/images/origin_hero_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 export default function NationalOfficeBearersPage() {
-  // Verbatim 27 Council Members from Official Brochure Scan (3 Columns)
+  // Verbatim 27 Council Members from Official Brochure (v16, Page 24) (3 Columns)
   const column1Members = [
-    'TPr. Jitendra L. Bhople',
     'Dr. R. K. Udayan',
     'Prof. Dr. Ashwani Luthra',
     'TPr. S. B. Honnur',
     'TPr. Rajesh PN.',
+    'TPr. Jitendra L. Bhople',
     'Prof. Dr. Sejal Patel',
     'Prof. Dr. Indrani Dhar',
     'TPr. Kiran Raut',
@@ -40,8 +40,8 @@ export default function NationalOfficeBearersPage() {
   const column3Members = [
     'TPr. Satish Kumar Shrimali',
     'TPr. Pankaj Bawa',
-    'Prof. U. C. Gadkari',
     'TPr. Jitendra Sarma Kakoty',
+    'Prof. U. C. Gadkari',
     'Prof. Dr. N. Sridharan',
     'TPr. Jagdeep Kumar Kapoor',
     'TPr. Gajanand Ram',
@@ -262,47 +262,30 @@ export default function NationalOfficeBearersPage() {
               </p>
             </div>
 
-            {/* 1. PATRON (Centered at Top) */}
+            {/* 1. PRESIDENT (Centered at Top matching Brochure Page 24) */}
             <div className="flex flex-col items-center">
               <div className="relative group text-center flex flex-col items-center">
                 <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-[#DC2626] via-amber-400 to-[#0F3D8C] shadow-xl group-hover:scale-105 transition-transform duration-300">
-                  <img
-                    src={leaderNkPatel}
-                    alt="TPr. N K Patel - Patron"
-                    className="w-full h-full object-cover object-top rounded-full bg-slate-100"
-                  />
-                </div>
-                
-                <div className="mt-3.5 inline-block bg-[#081A3A] text-amber-300 text-xs font-black px-5 py-1 rounded-full uppercase tracking-widest shadow-sm">
-                  PATRON
-                </div>
-                
-                <h3 className="font-sans font-black text-xl sm:text-2xl text-slate-900 mt-1.5 tracking-tight">
-                  TPr. N K Patel
-                </h3>
-              </div>
-            </div>
-
-            {/* 2. THREE EXECUTIVE LEADERS (President, Vice President, Secretary General) */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-6 border-t border-slate-100">
-              
-              {/* President */}
-              <div className="flex flex-col items-center text-center group">
-                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-[#DC2626] to-[#0F3D8C] shadow-lg group-hover:scale-105 transition-transform duration-300">
                   <img
                     src={leaderPradeepKapoor}
                     alt="TPr. Pradeep Kapoor - President"
                     className="w-full h-full object-cover object-top rounded-full bg-slate-100"
                   />
                 </div>
-                <div className="mt-3 inline-block bg-[#0F3D8C] text-white text-[11px] font-black px-4 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
+                
+                <div className="mt-3.5 inline-block bg-[#081A3A] text-white text-xs font-black px-5 py-1 rounded-md tracking-wide shadow-sm">
                   President
                 </div>
-                <h4 className="font-sans font-black text-base sm:text-lg text-slate-900 mt-1">
+                
+                <h3 className="font-sans font-black text-xl sm:text-2xl text-[#A00B18] mt-1.5 tracking-tight">
                   TPr. Pradeep Kapoor
-                </h4>
+                </h3>
               </div>
+            </div>
 
+            {/* 2. THREE EXECUTIVE LEADERS (Vice President, PATRON, Secretary General) */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-6 border-t border-slate-100">
+              
               {/* Vice President */}
               <div className="flex flex-col items-center text-center group">
                 <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-[#DC2626] to-[#0F3D8C] shadow-lg group-hover:scale-105 transition-transform duration-300">
@@ -313,11 +296,28 @@ export default function NationalOfficeBearersPage() {
                     style={{ filter: 'brightness(1.1) contrast(1.08) saturate(1.04)' }}
                   />
                 </div>
-                <div className="mt-3 inline-block bg-[#0F3D8C] text-white text-[11px] font-black px-4 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
+                <div className="mt-3 inline-block bg-[#081A3A] text-white text-[11px] font-black px-4 py-1 rounded-md tracking-wider shadow-xs">
                   Vice President
                 </div>
-                <h4 className="font-sans font-black text-base sm:text-lg text-slate-900 mt-1">
+                <h4 className="font-sans font-black text-base sm:text-lg text-[#A00B18] mt-1.5">
                   TPr. S. Devender Reddy
+                </h4>
+              </div>
+
+              {/* PATRON */}
+              <div className="flex flex-col items-center text-center group">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-[#DC2626] via-amber-400 to-[#0F3D8C] shadow-lg group-hover:scale-105 transition-transform duration-300">
+                  <img
+                    src={leaderNkPatel}
+                    alt="TPr. N K Patel - Patron"
+                    className="w-full h-full object-cover object-top rounded-full bg-slate-100"
+                  />
+                </div>
+                <div className="mt-3 inline-block bg-[#081A3A] text-white text-[11px] font-black px-5 py-1 rounded-md uppercase tracking-widest shadow-xs">
+                  PATRON
+                </div>
+                <h4 className="font-sans font-black text-base sm:text-lg text-[#A00B18] mt-1.5">
+                  TPr. N K Patel
                 </h4>
               </div>
 
@@ -331,58 +331,17 @@ export default function NationalOfficeBearersPage() {
                     style={{ filter: 'brightness(1.1) contrast(1.08) saturate(1.04)' }}
                   />
                 </div>
-                <div className="mt-3 inline-block bg-[#0F3D8C] text-white text-[11px] font-black px-4 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
+                <div className="mt-3 inline-block bg-[#081A3A] text-white text-[11px] font-black px-4 py-1 rounded-md tracking-wider shadow-xs">
                   Secretary General
                 </div>
-                <h4 className="font-sans font-black text-base sm:text-lg text-slate-900 mt-1">
+                <h4 className="font-sans font-black text-base sm:text-lg text-[#A00B18] mt-1.5">
                   TPr. V. P. Kulshrestha
                 </h4>
               </div>
 
             </div>
 
-            <section className="pt-6 border-t border-slate-100">
-              <div className="mb-5 text-center sm:text-left">
-                <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#DC2626]">
-                  Institutional mandate
-                </span>
-                <h2 className="mt-1 text-xl font-black text-slate-900 sm:text-2xl">
-                  The work behind national leadership
-                </h2>
-                <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-600 sm:text-sm">
-                  ITPI advances the town planning profession through research,
-                  sustainable development, professional standards, and policy
-                  guidance.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {nationalMandate.map((item) => {
-                  const Icon = item.icon;
-
-                  return (
-                    <article
-                      key={item.title}
-                      className="flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50/80 p-4 transition-colors hover:border-blue-200 hover:bg-white"
-                    >
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-white text-[#0F3D8C] shadow-sm">
-                        <Icon className="h-4 w-4" />
-                      </div>
-                      <div>
-                        <h3 className="text-sm font-extrabold leading-snug text-slate-900">
-                          {item.title}
-                        </h3>
-                        <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                          {item.description}
-                        </p>
-                      </div>
-                    </article>
-                  );
-                })}
-              </div>
-            </section>
-
-            {/* 3. NATIONAL COUNCIL MEMBERS (3-Column Grid Matching Scan) */}
+            {/* 3. NATIONAL COUNCIL MEMBERS (3-Column Grid Directly Under Leadership, Matching Brochure Page 24) */}
             <div className="pt-6 border-t-2 border-slate-200 space-y-6">
               
               {/* Blue Ribbon Header for Members */}
@@ -428,6 +387,47 @@ export default function NationalOfficeBearersPage() {
               </div>
 
             </div>
+
+            <section className="pt-6 border-t border-slate-100">
+              <div className="mb-5 text-center sm:text-left">
+                <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#DC2626]">
+                  Institutional mandate
+                </span>
+                <h2 className="mt-1 text-xl font-black text-slate-900 sm:text-2xl">
+                  The work behind national leadership
+                </h2>
+                <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-600 sm:text-sm">
+                  ITPI advances the town planning profession through research,
+                  sustainable development, professional standards, and policy
+                  guidance.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {nationalMandate.map((item) => {
+                  const Icon = item.icon;
+
+                  return (
+                    <article
+                      key={item.title}
+                      className="flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50/80 p-4 transition-colors hover:border-blue-200 hover:bg-white"
+                    >
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-white text-[#0F3D8C] shadow-sm">
+                        <Icon className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <h3 className="text-sm font-extrabold leading-snug text-slate-900">
+                          {item.title}
+                        </h3>
+                        <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                          {item.description}
+                        </p>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
 
             {/* Quick Switcher Buttons to Other Committees */}
             <div className="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">

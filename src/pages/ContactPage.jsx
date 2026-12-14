@@ -137,7 +137,7 @@ export default function ContactPage() {
     },
     {
       q: 'Can non-playing members or families accompany the team?',
-      a: 'Yes, all playing and non-playing members accompanying the delegation must register with the delegate fee of ₹2,000 + 18% GST (₹2,360 total), which covers all meals and social evenings. Hotel accommodation on twin-sharing is ₹2,500/day.',
+      a: 'Yes, all playing and non-playing ITPI members accompanying the team must register with a charge of ₹2,000/- per person. Hotel accommodation on twin-sharing basis is ₹2,500/day. A member attending with their spouse pays an additional ₹4,000 registration fee plus ₹2,500/day for 4 days.',
     },
     {
       q: 'Where will the sports tournaments take place?',

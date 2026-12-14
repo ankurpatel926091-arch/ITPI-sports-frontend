@@ -25,7 +25,7 @@ export default function RegistrationCtaSection() {
     {
       step: '03',
       title: 'Submit Online & Confirm Pass',
-      desc: 'Complete digital nomination, confirm delegate fee (₹2,360 incl. GST), jersey sizes, and hotel bookings.',
+      desc: 'Complete digital nomination, confirm registration fee (₹2,000/-), jersey sizes, and hotel bookings.',
       badge: 'Delegate Kit & Pass',
       icon: Award,
     },
@@ -34,7 +34,7 @@ export default function RegistrationCtaSection() {
   const perks = [
     { icon: Utensils, label: 'All Meals & Nawabi Banquet Included' },
     { icon: Hotel, label: 'Twin-Sharing Hotel Booking (₹2,500/day)' },
-    { icon: CreditCard, label: 'Delegate Fee: ₹2,000 + 18% GST (₹2,360)' },
+    { icon: CreditCard, label: 'Registration Fee: ₹2,000/- per member' },
     { icon: Award, label: 'Official Accreditation Badge & Welcome Kit' },
   ];
 

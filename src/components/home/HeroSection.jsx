@@ -11,8 +11,8 @@ export default function HeroSection() {
     { prefix: 'Venue — ', highlight: 'Lucknow, Uttar Pradesh' },
     { prefix: 'Muskuraiye, Aap Lucknow Mein Hain!', highlight: null },
     { prefix: '16 State Contingents Participating Across India', highlight: null },
-    { prefix: 'Formal Sports: ', highlight: 'Cricket, Badminton, TT, Chess, Carrom, Golf' },
-    { prefix: 'Informal Events: ', highlight: 'Tug of War, Sudoku, 5K Marathon' },
+    { prefix: 'Formal Sports: ', highlight: 'Cricket, Badminton, Table Tennis, Chess, Carrom' },
+    { prefix: 'Informal Events: ', highlight: 'Golf, Tug of War, Sudoku, Marathon' },
   ];
 
   return (

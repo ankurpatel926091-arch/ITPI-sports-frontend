@@ -89,7 +89,7 @@ export default function GuidelinesPage() {
                   {/* Floating Badge */}
                   <div className="absolute top-3 left-3 bg-[#0F3D8C]/90 backdrop-blur-md text-white border border-white/20 px-3 py-1 rounded-full text-[10px] font-extrabold tracking-wider uppercase flex items-center gap-1.5 shadow-md">
                     <ShieldCheck className="w-3.5 h-3.5 text-amber-300" />
-                    <span>Official Page 14 Directive</span>
+                    <span>Official Brochure Directive</span>
                   </div>
 
                   {/* Bottom Caption Pill */}
@@ -246,6 +246,18 @@ export default function GuidelinesPage() {
                       The hotel accommodation charge will be <strong>2500/- per person per day on twin sharing basis</strong>.
                     </p>
                   </div>
+
+                  <div className="p-4 rounded-lg bg-amber-50/70 border border-amber-200/80 space-y-1.5">
+                    <span className="text-xs font-bold text-amber-800 uppercase block">
+                      Spouse &amp; Children Participation Policy
+                    </span>
+                    <p className="text-[11px] text-slate-700 leading-relaxed text-justify">
+                      <strong>Spouse Fee:</strong> Any member attending with their spouse shall pay an additional registration fee of <strong>₹4,000</strong>, along with <strong>₹2,500 per day for 4 days</strong> towards the spouse's participation.
+                    </p>
+                    <p className="text-[11px] text-slate-700 leading-relaxed text-justify">
+                      <strong>Children Policy:</strong> Only one room will be allotted to the couple; any additional room expenses for children shall be borne entirely by the couple.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -371,14 +383,18 @@ export default function GuidelinesPage() {
                       <span className="font-semibold text-slate-200">{bank.bank}, {bank.branch}</span>
                     </div>
 
-                    <div className="grid grid-cols-2 gap-3 pt-1">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+                      <div>
+                        <span className="text-white/60 block text-[10px] uppercase">PAN Number</span>
+                        <span className="font-mono text-[11px] text-slate-200">{bank.pan}</span>
+                      </div>
                       <div>
                         <span className="text-white/60 block text-[10px] uppercase">GSTIN / UAN</span>
                         <span className="font-mono text-[11px] text-slate-200">{bank.gstUan}</span>
                       </div>
                       <div>
-                        <span className="text-white/60 block text-[10px] uppercase">Receipt Submission</span>
-                        <span className="font-mono text-[11px] text-slate-200">{bank.emailForReceipts}</span>
+                        <span className="text-white/60 block text-[10px] uppercase">Receipt Mail</span>
+                        <span className="font-mono text-[11px] text-slate-200 break-all">{bank.emailForReceipts}</span>
                       </div>
                     </div>
                   </div>

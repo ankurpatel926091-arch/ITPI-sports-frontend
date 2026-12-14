@@ -12,10 +12,12 @@ import heroBanner from '../assets/images/lucknow_landmarks_banner.webp';
 import HeritageCtaSection from '../components/common/HeritageCtaSection';
 
 // Images directly from ITPI Org commitee folder
+import rajKumarUdayanImg from '../assets/ITPI Org commitee/Raj Kumar Udayan (Co-convener.jpg';
 import sanjeevKashyapImg from '../assets/ITPI Org commitee/Sanjeev Kashyap.jpg';
 import deveshManiTripathiImg from '../assets/ITPI Org commitee/Devesh Mani Tripathi.jpg';
 import vaibhavImg from '../assets/ITPI Org commitee/Vaibhav Prateek Srivastava.jpg';
 import anshuSinghImg from '../assets/ITPI Org commitee/Anshu Singh.jpg';
+import sandeepNegiImg from '../assets/ITPI Org commitee/Sandeep Negi.webp';
 import mayankSinghImg from '../assets/ITPI Org commitee/Mayank Singh.jpg';
 import radhaKrishanImg from '../assets/ITPI Org commitee/Radha Krishan.jpg';
 import hiteshKumarImg from '../assets/ITPI Org commitee/Hitesh Kumar.jpg';
@@ -26,10 +28,18 @@ import alokVermaImg from '../assets/ITPI Org commitee/Alok Verma.jpg';
 import vinayVishwakarmaImg from '../assets/ITPI Org commitee/Vinay Vishwakarma.jpg';
 import ghanshyamYadavImg from '../assets/ITPI Org commitee/Ghanshyam Yadav.jpg';
 import sumitWadheraImg from '../assets/ITPI Org commitee/Prof Sumit wadhera.jpg';
+import arbabAhamadImg from '../assets/ITPI Org commitee/Arbab Ahamad.webp';
 import rajarshiImg from '../assets/ITPI Org commitee/Rajarshi.jpg';
 import rajeshPandeyImg from '../assets/ITPI Org commitee/Rajesh Pandey.jpg';
 
-const CO_CONVENORS = [
+const LEADERSHIP_ROSTER = [
+  {
+    name: 'Dr. R. K. Udayan',
+    role: 'CONVENOR',
+    chapter: 'UP Regional Chapter',
+    initials: 'RU',
+    image: rajKumarUdayanImg,
+  },
   {
     name: 'Sanjeev Kashyap',
     role: 'CO-CONVENOR',
@@ -47,20 +57,22 @@ const CO_CONVENORS = [
 ];
 
 const COMMITTEE_MEMBERS = [
-  { name: 'Vaibhav Prateek Srivastava', initials: 'VS', image: vaibhavImg },
   { name: 'Anshu Singh', initials: 'AS', image: anshuSinghImg },
-  { name: 'Mayank Singh', initials: 'MS', image: mayankSinghImg },
-  { name: 'Radha Krishan', initials: 'RK', image: radhaKrishanImg, imageScale: 0.94, imageFit: 'contain' },
+  { name: 'Sandeep Negi', initials: 'SN', image: sandeepNegiImg },
   { name: 'Hitesh Kumar', initials: 'HK', image: hiteshKumarImg },
+  { name: 'Alok Verma', initials: 'AV', image: alokVermaImg },
   { name: 'Manoj Kumar Yadav', initials: 'MY', image: manojYadavImg },
   { name: 'Vijay Singh', initials: 'VS', image: vijaySinghImg },
-  { name: 'Varsha', initials: 'V', image: varshaImg, imageScale: 1.5 },
-  { name: 'Alok Verma', initials: 'AV', image: alokVermaImg },
-  { name: 'Vinay Vishwakarma', initials: 'VV', image: vinayVishwakarmaImg },
-  { name: 'Ghanshyam Yadav', initials: 'GY', image: ghanshyamYadavImg },
   { name: 'Prof. Sumit Wadhera', initials: 'SW', image: sumitWadheraImg },
-  { name: 'Rajarshi', initials: 'R', image: rajarshiImg },
+  { name: 'Varsha Singh', initials: 'VS', image: varshaImg, imageScale: 1.5 },
   { name: 'Rajesh Pandey', initials: 'RP', image: rajeshPandeyImg },
+  { name: 'Vinay Vishwakarma', initials: 'VV', image: vinayVishwakarmaImg },
+  { name: 'Radha Krishan', initials: 'RK', image: radhaKrishanImg, imageScale: 0.94, imageFit: 'contain' },
+  { name: 'Mayank Singh', initials: 'MS', image: mayankSinghImg },
+  { name: 'Vaibhav Prateek Srivastava', initials: 'VS', image: vaibhavImg },
+  { name: 'Arbab Ahamad', initials: 'AA', image: arbabAhamadImg },
+  { name: 'Ghanshyam', initials: 'G', image: ghanshyamYadavImg },
+  { name: 'Rajarshi', initials: 'R', image: rajarshiImg },
 ];
 
 function PortraitAvatar({
@@ -160,7 +172,7 @@ export default function UpOrganisingCommitteePage() {
             </h1>
 
             <p className="hidden sm:block text-slate-200 text-sm sm:text-base leading-relaxed drop-shadow-md">
-              Co-Convenors and Organising Committee Members of the Institute of Town Planners, India — Uttar Pradesh Regional Chapter hosting Lucknow 2027.
+              Convenor, Co-Convenors, and Organising Committee Members of the Institute of Town Planners, India — Uttar Pradesh Regional Chapter hosting Lucknow 2027.
             </p>
           </div>
         </div>
@@ -180,12 +192,12 @@ export default function UpOrganisingCommitteePage() {
               </div>
             </div>
 
-            {/* Tier 1: Co-Convenors (2 centered items matching official layout) */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12 max-w-2xl mx-auto pt-2">
-              {CO_CONVENORS.map((person, idx) => (
+            {/* Tier 1: Convenor & Co-Convenors (3 centered items matching brochure Page 26) */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-7 sm:gap-10 max-w-4xl mx-auto pt-2">
+              {LEADERSHIP_ROSTER.map((person, idx) => (
                 <div
                   key={idx}
-                  className="group flex flex-col items-center text-center space-y-3 sm:px-4"
+                  className="group flex flex-col items-center text-center space-y-2.5 sm:px-4"
                 >
                   <PortraitAvatar
                     name={person.name}
@@ -193,14 +205,14 @@ export default function UpOrganisingCommitteePage() {
                     initials={person.initials}
                     size="lg"
                   />
-                  <div className="inline-block bg-[#08295E] text-white px-5 py-1 rounded-md text-[11px] font-black uppercase tracking-widest shadow-xs">
-                    {person.role}
-                  </div>
-                  <div>
-                    <h3 className="text-base sm:text-lg font-black text-[#A00B18] tracking-tight leading-snug">
+                  <div className="space-y-1">
+                    <h3 className="text-base sm:text-lg font-black text-[#08295E] tracking-tight leading-snug">
                       {person.name}
                     </h3>
-                    <p className="text-xs font-bold text-slate-800 mt-0.5">
+                    <div className="inline-block bg-[#A00B18] text-white px-4 py-0.5 rounded-md text-[11px] font-black uppercase tracking-widest shadow-xs">
+                      {person.role}
+                    </div>
+                    <p className="text-xs font-semibold text-slate-600 pt-0.5">
                       {person.chapter}
                     </p>
                   </div>

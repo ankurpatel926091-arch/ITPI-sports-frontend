@@ -348,7 +348,7 @@ export default function TournamentDetailPage() {
                 </div>
 
                 <div className="pt-2 border-t border-white/10 text-[11px] text-blue-200 flex items-center justify-between">
-                  <span>Fee: ₹2,360 / head</span>
+                  <span>Fee: ₹2,000 / head</span>
                   <Link to="/guidelines" className="underline hover:text-white">
                     View Guidelines
                   </Link>

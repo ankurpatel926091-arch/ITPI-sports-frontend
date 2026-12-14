@@ -103,11 +103,11 @@ export default function MeetInvitationSection() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0F3D8C] shrink-0" />
-                    <span><strong>Formal Sports:</strong> Cricket, Badminton, TT, Chess, Carrom, Golf</span>
+                    <span><strong>Formal Sports:</strong> Cricket, Badminton, TT, Chess, Carrom</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#DC2626] shrink-0" />
-                    <span><strong>Informal Activities:</strong> Tug of War, Sudoku, Marathon</span>
+                    <span><strong>Informal Events:</strong> Golf, Tug of War, Sudoku, Marathon</span>
                   </div>
                 </div>
               </div>

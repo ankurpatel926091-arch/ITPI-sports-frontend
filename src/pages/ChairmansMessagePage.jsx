@@ -182,26 +182,34 @@ export default function ChairmansMessagePage() {
                 </div>
               </div>
 
-              {/* Complete Address Text from Brochure */}
+              {/* Complete Address Text from Brochure (Page 8) */}
               <div className="space-y-4 text-slate-700 text-sm sm:text-[15px] leading-relaxed text-justify">
                 <p>
-                  <strong>Dear Fellow Urban Planners, Esteemed Delegates, and Sports Enthusiasts,</strong>
+                  <strong>Dear Fellow Planners and Sports Enthusiasts,</strong>
                 </p>
 
                 <p>
-                  On behalf of the <strong>Institute of Town Planners, India, Uttar Pradesh Regional Chapter</strong>, I warmly welcome you to Lucknow for the <strong>Second ITPI National Sports Meet</strong>, scheduled from <strong>8th to 10th January 2027</strong>. It is an immense privilege to bring our national planning fraternity together in this grand celebration of athletic sportsmanship, enduring friendship, and shared institutional purpose.
+                  On behalf of the <strong>Institute of Town Planners, India, Uttar Pradesh Regional Chapter</strong>, I warmly welcome you to Lucknow for the <strong>Second ITPI National Sports Meet, from 8–10 January 2027</strong>. It is a pleasure to bring our planning fraternity together in a celebration of sportsmanship, friendship and shared purpose.
                 </p>
 
                 <p>
-                  Lucknow welcomes you with its legendary warmth and gracious hospitality. For us as urban and regional planners, Lucknow also offers an unparalleled opportunity to reflect on how a historic, growing metropolis can embrace dynamic infrastructural change while conscientiously preserving its invaluable architectural and cultural heritage.
+                  Lucknow, the City of Nawabs, welcomes you with its gracious hospitality and timeless charm. From the architectural splendour of the Bara Imambara and Rumi Darwaza to the serene banks of the Gomti, the city offers a beautiful confluence of heritage, culture and contemporary urban life. Its gardens, chikankari craftsmanship, celebrated cuisine and distinctive tehzeeb make every visit memorable. For us as planners, Lucknow also offers an opportunity to reflect on how a growing city can embrace change while preserving its identity.
                 </p>
 
                 <p>
-                  As planners responsible for shaping the physical fabric and socio-economic life of Indian cities, our professional lives are filled with rigorous intellectual deliberations, spatial modeling, and policy formulation. Making active sports an integral dimension of our lives rekindles physical well-being, strengthens focus, and revitalizes our energy.
+                  Our profession calls upon us to envision healthier, more inclusive and vibrant communities. Amid demanding schedules, consultations and responsibilities, we must also make space for our own well-being. Sports bring physical activity, renewed energy and balance into our lives. They strengthen qualities that serve us equally well in planning: teamwork, discipline, strategic thinking, adaptability and respect for others.
                 </p>
 
                 <p>
-                  Every sporting contest reminds us that individual brilliance finds its true meaning through collective teamwork, and that fair play matters as much as the final score on the scoreboard. Under our theme, <span className="italic font-bold text-[#0F3D8C]">"Same Spirit, Different Fields"</span>, let us play with passion, compete with dignity, and build lasting friendships.
+                  This meet is an opportunity to renew old friendships, build connections across regional chapters and enjoy the fellowship of our profession. Every match reminds us that individual effort gains meaning through collective spirit, and that fair play matters as much as the final score.
+                </p>
+
+                <p>
+                  I extend my best wishes to all participants and my sincere appreciation to the organising team, volunteers and supporters. May these three days bring spirited competition, warm conversations and lasting memories.
+                </p>
+
+                <p className="font-bold text-[#0F3D8C]">
+                  Welcome to Lucknow. Welcome to the Second ITPI National Sports Meet 2027!
                 </p>
               </div>
 
