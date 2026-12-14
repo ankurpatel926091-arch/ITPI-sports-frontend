@@ -377,11 +377,11 @@ export default function OrganisingCommitteePage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full lg:w-auto">
               <a
-                href="mailto:sports@itpi-up.org"
+                href="mailto:itpisports27@gmail.com"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-[#081A3A] font-bold text-sm shadow-md hover:bg-amber-300 transition-all"
               >
                 <Mail className="w-4 h-4 text-[#DC2626]" />
-                <span>sports@itpi-up.org</span>
+                <span>itpisports27@gmail.com</span>
               </a>
 
               <Link

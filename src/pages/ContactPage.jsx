@@ -133,7 +133,7 @@ export default function ContactPage() {
   const faqs = [
     {
       q: 'How does our Regional Chapter officially submit participant entries?',
-      a: 'All state contingent rosters must be authorized by the respective State Chapter Chairperson and Regional Sports Coordinator, then submitted through the online Register Team portal or via official email to sports@itpi-up.org.',
+      a: 'All state contingent rosters must be authorized by the respective State Chapter Chairperson and Regional Sports Coordinator, then submitted through the online Register Team portal or via official email to itpisports27@gmail.com.',
     },
     {
       q: 'Can non-playing members or families accompany the team?',
@@ -445,8 +445,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-white/60 block text-[10px] uppercase font-bold">Email Desk</span>
-                    <a href="mailto:sports@itpi-up.org" className="text-white font-bold hover:text-amber-300 transition">
-                      sports@itpi-up.org
+                    <a href="mailto:itpisports27@gmail.com" className="text-white font-bold hover:text-amber-300 transition">
+                      itpisports27@gmail.com
                     </a>
                   </div>
                 </div>

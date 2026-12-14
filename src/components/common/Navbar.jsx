@@ -275,10 +275,10 @@ export default function Navbar() {
             <div className="hidden md:flex items-center gap-1.5">
               <Mail className="w-3.5 h-3.5 text-[#0F3D8C] shrink-0" />
               <a
-                href="mailto:sports@itpi-up.org"
+                href="mailto:itpisports27@gmail.com"
                 className="hover:text-[#DC2626] transition-colors font-semibold"
               >
-                sports@itpi-up.org
+                itpisports27@gmail.com
               </a>
             </div>
           </div>

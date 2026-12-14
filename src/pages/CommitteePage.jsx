@@ -65,7 +65,7 @@ export default function CommitteePage() {
             <Mail className="w-8 h-8 text-blue-500 shrink-0" />
             <div>
               <p className="text-xs text-slate-400 font-semibold">Email Desk</p>
-              <p className="text-sm font-bold text-white font-mono">sports@itpi-up.org</p>
+              <p className="text-sm font-bold text-white font-mono">itpisports27@gmail.com</p>
             </div>
           </div>
           <a href={ITPI_PHONE_LINK} className="flex items-center gap-3 justify-center md:justify-start hover:text-amber-300 hover:underline underline-offset-2 transition-colors">

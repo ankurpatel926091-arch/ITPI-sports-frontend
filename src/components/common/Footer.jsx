@@ -171,7 +171,7 @@ export default function Footer() {
 
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-blue-400 shrink-0" />
-                <a href="mailto:sports@itpi-up.org" className="hover:text-amber-300 font-semibold text-blue-200 transition-colors text-xs sm:text-[13px]">sports@itpi-up.org</a>
+                <a href="mailto:itpisports27@gmail.com" className="hover:text-amber-300 font-semibold text-blue-200 transition-colors text-xs sm:text-[13px]">itpisports27@gmail.com</a>
               </div>
 
               <div className="flex items-center gap-2">

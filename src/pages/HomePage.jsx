@@ -6,6 +6,7 @@ import LeadershipMessagesSection from '../components/home/LeadershipMessagesSect
 import SportsGridSection from '../components/home/SportsGridSection';
 import ScheduleTimelineSection from '../components/home/ScheduleTimelineSection';
 import ExperienceLucknowSection from '../components/home/ExperienceLucknowSection';
+import HotelRamadaSection from '../components/home/HotelRamadaSection';
 import GalleryPreviewSection from '../components/home/GalleryPreviewSection';
 import PublicationsSection from '../components/home/PublicationsSection';
 import LatestBlogSection from '../components/home/LatestBlogSection';
@@ -37,6 +38,9 @@ export default function HomePage() {
 
       {/* 7. EXPERIENCE LUCKNOW (HERITAGE, KATHAK & AWADHI CUISINE) */}
       <ExperienceLucknowSection />
+
+      {/* 7B. OFFICIAL ACCOMMODATION: HOTEL RAMADA (BROCHURE PAGE 7) */}
+      <HotelRamadaSection showCta />
 
       {/* 8. PHOTO GALLERY PREVIEW */}
       <GalleryPreviewSection />
